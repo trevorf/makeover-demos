@@ -1,0 +1,8 @@
+Business: Brownstone Walling & Landscapes Ltd (Cirencester)
+Website: https://brownstonewalls.co.uk
+Logo: none on the site (name is plain text)
+Photos found (only one of their own; the galleries load by script and the site refuses connections from the cloud run):
+https://img1.wsimg.com/isteam/ip/2444ad7b-d1c8-49b6-9967-9cf27ab3afc1/cotswold-dry-stone-wall.jpg
+Please also save 4-6 of their dry stone walling / landscaping photos from https://brownstonewalls.co.uk/walling-galleries (or their Facebook page https://www.facebook.com/177311678802819).
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

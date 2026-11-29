@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. All photos taken from Corsham Patios & Fencing's own website (the site has no logo of its own, so the name is set as text):
+  hero.jpg <- https://www.corshampatiosandfencing.com/uploads/8/8/9/8/88987120/2018-12-07-12-30-44-1c_orig.jpg
+  patio.jpg <- https://www.corshampatiosandfencing.com/uploads/8/8/9/8/88987120/hp-patio_1_orig.jpg
+  close-board.jpg <- https://www.corshampatiosandfencing.com/uploads/8/8/9/8/88987120/corsham-patio-and-fencing-fence-buttons-3_1_orig.jpg
+  post-and-rail.jpg <- https://www.corshampatiosandfencing.com/uploads/8/8/9/8/88987120/corsham-patio-and-fencing-fence-buttons-5_1_orig.jpg
+  gravel-board.jpg <- https://www.corshampatiosandfencing.com/uploads/8/8/9/8/88987120/corsham-patio-and-fencing-fence-buttons-4_1.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Corsham Patios &amp; Fencing – website concept</title>
+<meta name="description" content="Concept website for Corsham Patios &amp; Fencing Ltd: close board fencing, gates, decking and patios across Wiltshire since 2007.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#1E2A31;--deep:#141D22;--oak:#B9783E;--oakdk:#94592A;--pale:#F5EFE6;--ink:#1b2328;--muted:#5a646b;--line:#e3ddd3;
+--fh:'Archivo',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.6;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:800;line-height:1.05;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(2rem,3.6vw,2.8rem);color:var(--slate)}
+.kicker{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--oakdk);margin-bottom:12px}
+header.top{background:var(--slate);color:#fff;position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:var(--fh);font-weight:800;font-size:1.45rem;letter-spacing:-.01em}
+.brand b span{color:var(--oak)}
+.brand small{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.7);font-weight:600;margin-top:5px}
+nav.main{display:flex;gap:26px;font-weight:600}
+nav.main a{text-decoration:none;color:rgba(255,255,255,.88)}nav.main a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:54px;padding:0 24px;border-radius:6px;font-weight:700;text-decoration:none;font-size:1.02rem;border:2px solid transparent;cursor:pointer;font-family:var(--fb);white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--oak);color:#fff}
+.btn-call:hover{background:var(--oakdk)}
+.btn-line{border-color:var(--slate);color:var(--slate)}
+.btn-line:hover{background:var(--slate);color:#fff}
+.btn-dark{background:var(--slate);color:#fff}
+.hero{background:var(--pale)}
+.hero .wrap{display:grid;grid-template-columns:6fr 6fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero-inner{display:grid;gap:22px}
+.hero h1{font-size:clamp(2.5rem,5vw,4rem);color:var(--slate)}
+.hero h1 em{font-style:normal;color:var(--oakdk)}
+.hero p{font-size:1.13rem;margin:0;color:var(--muted);max-width:32em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;height:auto;aspect-ratio:1100/772;object-fit:cover;border-radius:10px;box-shadow:18px 18px 0 var(--oak)}
+.since{position:absolute;left:-18px;bottom:-18px;background:var(--slate);color:#fff;padding:16px 20px;border-radius:8px;font-family:var(--fh);font-weight:800;line-height:1.05}
+.since b{display:block;font-size:2rem;color:var(--oak)}
+.trust{background:var(--slate);color:#fff}
+.trust ul{list-style:none;margin:0 auto;padding:24px;max-width:var(--max);display:grid;grid-template-columns:repeat(4,1fr);gap:14px 28px}
+.trust li{font-weight:600;line-height:1.3;padding-left:16px;border-left:3px solid var(--oak)}
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.head p{max-width:34em;margin:0;color:var(--muted);font-size:1.08rem}
+.svcs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.svc{border:1px solid var(--line);border-radius:10px;padding:26px 24px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.svc .ic{width:46px;height:46px;border-radius:10px;background:var(--pale);color:var(--oakdk);display:grid;place-items:center}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:1.4rem;color:var(--slate)}
+.svc p{margin:0;color:var(--muted);font-size:.98rem}
+.svc ul{margin:0;padding-left:18px;color:var(--muted);font-size:.95rem}
+.supply{margin-top:22px;background:var(--slate);color:#fff;border-radius:10px;padding:26px 28px;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}
+.supply h3{font-size:1.4rem;margin-bottom:4px}
+.supply p{margin:0;color:rgba(255,255,255,.82);max-width:46em}
+.work{background:var(--pale)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#d8d0c3}
+.gallery img{width:100%;height:300px;object-fit:cover}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;color:#fff;font-weight:600;background:linear-gradient(transparent,rgba(20,29,34,.82))}
+.how .grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.how .lead{font-size:1.15rem;color:var(--muted);margin:18px 0 0}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:64px 1fr;gap:2px 16px;padding:20px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--fh);font-weight:800;font-size:2.1rem;line-height:1;color:var(--oak);grid-row:span 2}
+.steps h3{font-size:1.25rem;color:var(--slate)}
+.steps p{margin:0;color:var(--muted)}
+.reviews{background:var(--deep);color:#fff}
+.reviews h2{color:#fff}.reviews .kicker{color:var(--oak)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+blockquote{margin:0;padding:28px 26px;background:rgba(255,255,255,.06);border-top:4px solid var(--oak);border-radius:8px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+blockquote p{margin:0;font-size:1.02rem;line-height:1.6}
+cite{font-style:normal;font-weight:700;color:#e0b98f}
+.area .grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center}
+.area p{color:var(--muted);font-size:1.1rem;margin:16px 0 0}
+.towns{display:grid;grid-template-columns:1fr 1fr;gap:14px;list-style:none;margin:0;padding:0}
+.towns li{font-family:var(--fh);font-weight:700;font-size:1.45rem;color:var(--slate);padding:20px 22px;border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;gap:12px}
+.towns svg{width:22px;height:22px;color:var(--oak);flex:none}
+.contact{background:var(--pale)}
+.contact .grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.lines{list-style:none;padding:0;margin:26px 0}
+.lines li{margin:0 0 18px}
+.lines small{display:block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lines a{font-family:var(--fh);font-weight:800;font-size:1.85rem;color:var(--slate);text-decoration:none;line-height:1.2;overflow-wrap:anywhere}
+.lines .em{font-size:1.35rem}
+.addr{color:var(--muted);margin:0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;padding:32px;border-radius:10px;border-top:4px solid var(--oak);box-shadow:0 1px 3px rgba(20,29,34,.1)}
+form .full{grid-column:1/-1}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea,select{font:inherit;padding:12px 14px;border:1.5px solid #cbc4b8;border-radius:6px;width:100%;background:#fff;color:var(--ink)}
+textarea{min-height:130px;resize:vertical}
+.formnote{font-size:.92rem;color:var(--muted);margin:0}
+footer{background:var(--deep);color:rgba(255,255,255,.78);font-size:.92rem;padding:0 0 40px}
+footer p{margin:0 0 6px}footer a{color:#fff}
+.concept{background:var(--oak);color:#fff;text-align:center;font-size:.95rem;font-weight:600;padding:12px 16px}
+.concept a{color:#fff}
+.dock{display:none}
+@media (max-width:980px){
+ nav.main{display:none}
+ .svcs,.gallery{grid-template-columns:1fr 1fr}
+ .quotes{grid-template-columns:1fr 1fr}
+ .trust ul{grid-template-columns:1fr 1fr}
+ .hero .wrap{grid-template-columns:1fr;gap:44px}
+}
+@media (max-width:720px){
+ body{font-size:16px}
+ .wrap{padding:0 16px}
+ header.top .wrap{min-height:68px}
+ .brand b{font-size:1.12rem}.brand small{font-size:.6rem}
+ header.top .btn-call span{display:none}header.top .btn-call{padding:0 15px;min-height:48px}
+ .hero .wrap{padding-top:36px;padding-bottom:52px}
+ .hero figure img{box-shadow:10px 10px 0 var(--oak)}
+ .since{left:auto;right:18px;bottom:-14px;padding:10px 14px}.since b{font-size:1.5rem}
+ .ctas .btn{flex:1 1 100%}
+ .trust ul{grid-template-columns:1fr;padding:22px 16px}
+ section{padding:64px 0}
+ .svcs,.quotes{grid-template-columns:1fr}
+ .gallery{gap:10px}.gallery img{height:200px}
+ .how .grid,.area .grid,.contact .grid{grid-template-columns:1fr;gap:32px}
+ .towns{gap:10px}.towns li{font-size:1.15rem;padding:14px}
+ form{grid-template-columns:1fr;padding:22px}
+ .lines a{font-size:1.6rem}.lines .em{font-size:1.15rem}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.14);z-index:30}
+ .dock .btn{padding:0 10px}
+ footer{padding-bottom:100px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#" aria-label="Corsham Patios &amp; Fencing home"><b>Corsham <span>Patios &amp; Fencing</span></b><small>Est. 2007 · Wiltshire</small></a>
+ <nav class="main" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#how">Why us</a><a href="#reviews">Reviews</a><a href="#quote">Contact</a></nav>
+ <a class="btn btn-call" href="tel:+441225811359" aria-label="Call 01225 811359"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>01225 811359</span></a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+ <div class="hero-inner">
+  <span class="kicker" style="margin:0">Fencing · Gates · Decking · Patios</span>
+  <h1>Fences and patios <em>built to outlast the weather</em></h1>
+  <p>Close board fencing specialists, patio layers and deck builders based in Corsham, working across Wiltshire since 2007. Deeper post holes, full mortar beds and a tidy garden when we leave.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:+441225811359"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 01225 811359</a><a class="btn btn-line" href="#quote">Get a free quote</a></div>
+ </div>
+ <figure><img src="img/hero.jpg" alt="New close board fence with capping behind a planted border, installed by Corsham Patios &amp; Fencing" width="1100" height="772" fetchpriority="high"><div class="since"><b>2007</b>Established</div></figure>
+</div></div>
+<div class="trust"><ul><li>Close board fencing specialists</li><li>FSC &amp; PEFC certified timber</li><li>15-year guarantee on UC4 treated ground-contact timber</li><li>We clear up and leave your garden tidy</li></ul></div>
+
+<section id="services"><div class="wrap">
+ <div class="head"><div><span class="kicker">What we do</span><h2>Fencing, gates, decking &amp; patios</h2></div><p>Not sure what you need? We&rsquo;re happy to visit and help you make the right decision.</p></div>
+ <div class="svcs">
+  <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 21V6l2-2 2 2v15M10 21V6l2-2 2 2v15M16 21V6l2-2 2 2v15M2 10h20M2 16h20"/></svg></div><h3>Fencing</h3><p>Close board specialists, plus a full installation service for:</p><ul><li>Post &amp; rail and picket</li><li>Hit &amp; miss and Venetian</li><li>Lap and close board panels</li></ul></article>
+  <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 21V4M21 21V4M3 7h18M3 18h18M3 18L21 7"/></svg></div><h3>Gates</h3><p>Timber side gates and five bar gates, made and hung to match your fencing.</p></article>
+  <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 10h18M3 14h18M3 18h18M6 18v3M18 18v3"/></svg></div><h3>Decking</h3><p>Timber and composite decks, including raised decks on legs for sloping gardens. Composite boards carry a 25-year guarantee.</p></article>
+  <article class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v5H3zM13 4h8v5h-8zM3 11h5v5H3zM10 11h11v5H10zM3 18h11v3H3zM16 18h5v3h-5z"/></svg></div><h3>Patios &amp; paths</h3><p>Patios, driveways, paths and steps in Indian sandstone, Fired York and riven slabs, laid on a full bed of mortar.</p></article>
+ </div>
+ <div class="supply"><div><h3>Building it yourself?</h3><p>We supply the materials. Email us the length and height of your fence and we&rsquo;ll send the calculations, a materials list, prices and a how-to guide. Free delivery within 10 miles of SN13 9RG (excluding the Bath CAZ).</p></div><a class="btn btn-call" href="mailto:info@cpafltd.com?subject=Supply-only%20fencing%20materials">Ask about materials</a></div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <div class="head"><div><span class="kicker">Our work</span><h2>Recent jobs</h2></div><p>Sheds, pergolas, raised beds and planters are built to your own specification too.</p></div>
+ <div class="gallery">
+  <figure><img src="img/patio.jpg" alt="New sandstone patio with a raised edge beside a house, with fencing and a shed behind" width="1066" height="800" loading="lazy"><figcaption>Sandstone patio</figcaption></figure>
+  <figure><img src="img/close-board.jpg" alt="Close board fence with concrete posts and caps along a lawn" width="794" height="800" loading="lazy"><figcaption>Close board fencing</figcaption></figure>
+  <figure><img src="img/post-and-rail.jpg" alt="Timber post and rail fence with stock netting across a paddock" width="788" height="800" loading="lazy"><figcaption>Post &amp; rail with stock netting</figcaption></figure>
+  <figure><img src="img/gravel-board.jpg" alt="Close board fence finished with a timber gravel board" width="331" height="334" loading="lazy"><figcaption>Gravel boards as standard</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="how" id="how"><div class="wrap grid">
+ <div><span class="kicker">Why choose us</span><h2>The details other firms skip</h2>
+  <p class="lead">Our team is friendly, professional and growing, along with our reputation, thanks to recommendations from customers. We work to your deadline without compromising on quality.</p></div>
+ <ol class="steps">
+  <li><h3>Deeper post holes</h3><p>For a 6ft fence we dig 2ft post holes, where others might dig 1ft, so posts don&rsquo;t sway or snap in storms.</p></li>
+  <li><h3>Gravel boards and capping</h3><p>Added as standard to stop the end-grain soaking up water from the ground and the air.</p></li>
+  <li><h3>Quality, sustainable timber</h3><p>Pressure treated, FSC and PEFC certified timber, supplied from a Royal Warrant-holding timber store.</p></li>
+  <li><h3>Patios on a full bed of mortar</h3><p>No voids under the slabs for ants and mice to break up, and joints pointed with a tried and tested sand and cement mix that won&rsquo;t wash away.</p></li>
+  <li><h3>Your garden left tidy</h3><p>We clear the area ourselves before we start, and remove all waste when we finish.</p></li>
+ </ol>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+ <div class="head"><div><span class="kicker">Testimonials</span><h2>What our customers say</h2></div></div>
+ <div class="quotes">
+  <blockquote><p>&ldquo;The job is really superb and nothing was too much trouble. If ever anyone went the extra mile, these were the guys. We are both really pleased with the fence. It&rsquo;s beyond our expectations.&rdquo;</p><cite>Simon T., May 2026</cite></blockquote>
+  <blockquote><p>&ldquo;Really pleased with our new decking and pergola. Mike always considered exactly what we required during the construction and did a superb job. After-sales service was also excellent. Would recommend Corsham Patios and Fencing.&rdquo;</p><cite>David C., May 2026</cite></blockquote>
+  <blockquote><p>&ldquo;Highly recommended. Very professional team. The job was done quickly to high standards and the workers are very friendly and polite. Very pleased with the result.&rdquo;</p><cite>Rosy E., April 2026</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="area" id="area"><div class="wrap grid">
+ <div><span class="kicker">Where we work</span><h2>Corsham, Box and across Wiltshire</h2><p>From our yard on the Fiveways Industrial Estate in Corsham, we&rsquo;ve been building fences, decks and patios throughout Wiltshire since 2007.</p></div>
+ <ul class="towns">
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Corsham</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Box</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Chippenham</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Across Wiltshire</li>
+ </ul>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap grid">
+ <div><span class="kicker">Free quote</span><h2>Get a free quote</h2>
+  <p>Tell us what you need, and add photos of the area if you can: it helps us quote quicker.</p>
+  <ul class="lines">
+   <li><small>Phone</small><a href="tel:+441225811359">01225 811359</a></li>
+   <li><small>Email</small><a class="em" href="mailto:info@cpafltd.com">info@cpafltd.com</a></li>
+  </ul>
+  <p class="addr">Corsham Patios and Fencing Ltd<br>Unit L, Fiveways Industrial Estate<br>Corsham, Wiltshire SN13 9RG</p>
+ </div>
+ <form id="qf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>Town or postcode<input name="where" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="svc"><option>Fencing</option><option>Gates</option><option>Decking</option><option>Patio, path or driveway</option><option>Shed, pergola or planters</option><option>Supply-only materials</option><option>Something else</option></select></label>
+  <label class="full">Tell us about the job (sizes help)<textarea name="msg" required></textarea></label>
+  <div class="full"><button class="btn btn-dark" type="submit">Email my enquiry</button></div>
+  <p class="formnote full">This opens your email app with your enquiry addressed to info@cpafltd.com, ready for you to send (you can attach photos there). Nothing is sent until you press send. Or call 01225 811359.</p>
+ </form>
+</div></section>
+</main>
+<footer>
+ <div class="concept">Concept preview prepared for Corsham Patios &amp; Fencing by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+ <div class="wrap" style="padding-top:22px"><p>&copy; Corsham Patios &amp; Fencing Limited. Company number 08475348.</p><p>Unit L, Fiveways Industrial Estate, Corsham SN13 9RG · <a href="tel:+441225811359">01225 811359</a> · <a href="mailto:info@cpafltd.com">info@cpafltd.com</a></p></div>
+</footer>
+<nav class="dock" aria-label="Quick contact"><a class="btn btn-call" href="tel:+441225811359">Call now</a><a class="btn btn-dark" href="#quote">Free quote</a></nav>
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target,v=function(n){return f.elements[n].value.trim()};
+var body='Name: '+v('name')+'\nPhone: '+v('phone')+'\nLocation: '+v('where')+'\nService: '+v('svc')+'\n\n'+v('msg');
+location.href='mailto:info@cpafltd.com?subject='+encodeURIComponent(v('svc')+' quote request from '+(v('name')||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>

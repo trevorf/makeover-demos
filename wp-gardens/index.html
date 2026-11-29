@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. All photos taken from W P Gardens & Landscapes' own website (no logo on the site, so the name is set as text):
+  hero.jpg, hero-mobile.jpg <- https://wpgardens.co.uk/wp-content/uploads/2022/03/PXL_20220325_114408126.MP_-scaled.jpg
+  stone-wall.jpg <- https://wpgardens.co.uk/wp-content/uploads/2021/06/Cotswold-Stone-Wall-and-Crazy-Paving.jpg
+  sandstone-steps.jpg <- https://wpgardens.co.uk/wp-content/uploads/2021/06/Full-Garden-2-After-2.jpg
+  patio-lighting.jpg <- https://wpgardens.co.uk/wp-content/uploads/2022/03/PXL_20211223_171635508-scaled.jpg
+  chestnut-fence.jpg <- https://wpgardens.co.uk/wp-content/uploads/2022/03/PXL_20220114_095359195-scaled.jpg
+  porcelain-patio.jpg <- https://wpgardens.co.uk/wp-content/uploads/2021/06/Porceline-Paving-with-Limestone-Bullnose-Step-scaled.jpg
+  block-paving.jpg <- https://wpgardens.co.uk/wp-content/uploads/2021/06/Block-Paving-Gate-Fence-Sleeper-Retaining-Wall.jpg
+  decking.jpg <- https://wpgardens.co.uk/wp-content/uploads/2021/06/Raised-Decking-and-Gazebo.jpg
+  planting.jpg <- https://wpgardens.co.uk/wp-content/uploads/2021/06/Border-Planting-1-1.jpeg
+  water-feature.jpg <- https://wpgardens.co.uk/wp-content/uploads/2021/09/PXL_20210929_152637225-scaled.jpg
+  team.jpg <- https://wpgardens.co.uk/wp-content/uploads/2021/04/The-Team.jpeg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>W P Gardens &amp; Landscapes – website concept</title>
+<meta name="description" content="Concept website for W P Gardens &amp; Landscapes: family-run garden design, landscaping and gardening in Blunsdon, Highworth and Swindon.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1F3A2B;--deep:#14261C;--moss:#5D7B45;--sand:#C9A46A;--sanddk:#A9844B;--cream:#F6F1E7;--ink:#1d2420;--muted:#5c665f;--line:#e2dccf;
+--fh:'Fraunces',Georgia,serif;--fb:'Figtree',system-ui,sans-serif;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.6;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,3.6vw,2.9rem);color:var(--forest)}
+.kicker{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--moss);margin-bottom:12px}
+header.top{background:var(--cream);position:sticky;top:0;z-index:20;box-shadow:0 1px 0 var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:84px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--forest)}
+.mono{width:48px;height:48px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;font-family:var(--fh);font-weight:600;font-size:1.15rem;flex:none}
+.brand b{font-family:var(--fh);font-weight:600;font-size:1.35rem;line-height:1.05;display:block}
+.brand small{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);font-weight:700}
+nav.main{display:flex;gap:26px;font-weight:600;color:var(--forest)}
+nav.main a{text-decoration:none}nav.main a:hover{color:var(--moss)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:54px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.02rem;border:2px solid transparent;cursor:pointer;font-family:var(--fb);white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--sand);color:var(--deep)}
+.btn-call:hover{background:var(--sanddk);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.85);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--forest)}
+.btn-dark{background:var(--forest);color:#fff}
+.hero{position:relative;min-height:620px;display:flex;align-items:flex-end;color:#fff;background:var(--deep);overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,38,28,.9) 0%,rgba(20,38,28,.66) 45%,rgba(20,38,28,.05) 80%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:80px;padding-bottom:80px}
+.hero-inner{max-width:610px;display:grid;gap:22px}
+.hero .kicker{color:#e3c897;margin:0}
+.hero h1{font-size:clamp(2.5rem,5.2vw,4.2rem)}
+.hero h1 em{font-style:italic;color:#e3c897}
+.hero p{font-size:1.15rem;margin:0;max-width:32em;opacity:.95}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.trust{background:var(--forest);color:#fff}
+.trust ul{list-style:none;margin:0 auto;padding:24px;max-width:var(--max);display:grid;grid-template-columns:repeat(4,1fr);gap:14px 28px}
+.trust li{font-weight:600;line-height:1.3;padding-left:16px;border-left:3px solid var(--sand)}
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.head p{max-width:34em;margin:0;color:var(--muted);font-size:1.08rem}
+.svcs{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.svc{display:grid;grid-template-columns:5fr 6fr;background:var(--cream);border-radius:14px;overflow:hidden}
+.svc img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.svc div{padding:30px 28px}
+.svc h3{font-size:1.75rem;color:var(--forest);margin-bottom:10px}
+.svc p{margin:0 0 14px;color:var(--muted)}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.9rem;font-weight:600;color:var(--forest)}
+.work{background:var(--cream)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
+.gallery figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#d9d2c3}
+.gallery figure.big{grid-column:span 2;grid-row:span 2}
+.gallery figure.tall{grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;color:#fff;font-weight:600;font-size:.95rem;background:linear-gradient(transparent,rgba(15,28,20,.8))}
+.about .grid{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:center}
+.about p{color:var(--muted);font-size:1.08rem}
+.about .lead{font-family:var(--fh);font-size:1.4rem;line-height:1.4;color:var(--forest);margin:18px 0}
+.about img{border-radius:14px;width:100%;height:auto}
+.badge{display:inline-flex;gap:10px;align-items:center;margin-top:8px;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;font-weight:700;color:var(--forest)}
+.badge svg{width:22px;height:22px;color:var(--moss)}
+.reviews{background:var(--deep);color:#fff}
+.reviews h2{color:#fff}.reviews .kicker{color:#e3c897}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+blockquote{margin:0;padding:28px 26px;background:rgba(255,255,255,.06);border-radius:14px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+blockquote p{margin:0;font-size:1.03rem;line-height:1.6}
+blockquote p::before{content:"\201C";font-family:var(--fh);font-size:3rem;line-height:.6;display:block;color:var(--sand);margin-bottom:8px}
+cite{font-style:normal;font-weight:700;color:#e3c897}
+.area .grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center}
+.towns{display:grid;grid-template-columns:1fr 1fr;gap:14px;list-style:none;margin:0;padding:0}
+.towns li{font-family:var(--fh);font-weight:600;font-size:1.55rem;color:var(--forest);padding:20px 22px;border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;gap:12px}
+.towns svg{width:22px;height:22px;color:var(--moss);flex:none}
+.area p{color:var(--muted);font-size:1.1rem;margin:16px 0 0}
+.contact{background:var(--cream)}
+.contact .grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.lines{list-style:none;padding:0;margin:26px 0}
+.lines li{margin:0 0 18px}
+.lines small{display:block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lines a{font-family:var(--fh);font-weight:600;font-size:1.85rem;color:var(--forest);text-decoration:none;line-height:1.2;overflow-wrap:anywhere}
+.lines .em{font-size:1.35rem}
+.addr{color:var(--muted);margin:0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;padding:32px;border-radius:14px;box-shadow:0 1px 3px rgba(20,38,28,.1)}
+form .full{grid-column:1/-1}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea,select{font:inherit;padding:12px 14px;border:1.5px solid #cfc8b8;border-radius:10px;width:100%;background:#fff;color:var(--ink)}
+textarea{min-height:130px;resize:vertical}
+.formnote{font-size:.92rem;color:var(--muted);margin:0}
+footer{background:var(--deep);color:rgba(255,255,255,.78);font-size:.92rem;padding:0 0 40px}
+footer p{margin:0 0 6px}footer a{color:#fff}
+.concept{background:var(--sand);color:var(--deep);text-align:center;font-size:.95rem;font-weight:600;padding:12px 16px}
+.concept a{color:var(--deep)}
+.dock{display:none}
+@media (max-width:980px){
+ nav.main{display:none}
+ .svcs{grid-template-columns:1fr}
+ .quotes{grid-template-columns:1fr 1fr}
+ .trust ul{grid-template-columns:1fr 1fr}
+ .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:720px){
+ body{font-size:16px}
+ .wrap{padding:0 16px}
+ header.top .wrap{min-height:70px}
+ .mono{width:42px;height:42px;font-size:1rem}.brand b{font-size:1.1rem}.brand small{font-size:.64rem}
+ header.top .btn-call span{display:none}header.top .btn-call{padding:0 15px;min-height:48px}
+ .hero{min-height:0;display:block}
+ .hero picture{position:relative;display:block;aspect-ratio:4/3;height:auto}
+ .hero picture img{position:absolute}
+ .hero::after{display:none}
+ .hero .wrap{padding-top:32px;padding-bottom:40px;background:var(--deep)}
+ .ctas .btn{flex:1 1 100%}
+ .trust ul{grid-template-columns:1fr;padding:22px 16px}
+ section{padding:64px 0}
+ .svc{grid-template-columns:1fr}.svc img{min-height:0;height:230px}
+ .quotes{grid-template-columns:1fr}
+ .gallery{grid-auto-rows:180px;gap:10px}
+ .gallery figure.big{grid-column:span 2;grid-row:span 2}
+ .gallery figure.tall{grid-row:span 2}
+ .about .grid,.area .grid,.contact .grid{grid-template-columns:1fr;gap:32px}
+ .towns{grid-template-columns:1fr 1fr;gap:10px}.towns li{font-size:1.2rem;padding:14px}
+ form{grid-template-columns:1fr;padding:22px}
+ .lines a{font-size:1.6rem}.lines .em{font-size:1.15rem}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.14);z-index:30}
+ .dock .btn{padding:0 10px}
+ footer{padding-bottom:100px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#" aria-label="W P Gardens &amp; Landscapes home"><span class="mono" aria-hidden="true">WP</span><span><b>W P Gardens</b><small>&amp; Landscapes</small></span></a>
+ <nav class="main" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#quote">Contact</a></nav>
+ <a class="btn btn-call" href="tel:+447783643319" aria-label="Call 07783 643319"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>07783 643319</span></a>
+</div></header>
+<main>
+<div class="hero">
+ <picture>
+  <source media="(max-width:720px)" srcset="img/hero-mobile.jpg" width="1000" height="750">
+  <img src="img/hero.jpg" alt="Grey porcelain patio with a timber gazebo over a hot tub, sleeper planters, new turf and fencing, landscaped by W P Gardens" width="1600" height="900" fetchpriority="high">
+ </picture>
+ <div class="wrap"><div class="hero-inner">
+  <p class="kicker">Family run · Blunsdon, Highworth &amp; Swindon</p>
+  <h1>Beautiful gardens <em>that work for you</em></h1>
+  <p>Patios, fencing, decking, stone walls and planting, from low-maintenance modern spaces and busy play zones to traditional English cottage gardens. Share your ideas and we&rsquo;ll turn them into reality.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:+447783643319"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 07783 643319</a><a class="btn btn-ghost" href="#quote">Get a free quote</a></div>
+ </div></div>
+</div>
+<div class="trust"><ul><li>Family run business</li><li>Tobermore Approved Contractor</li><li>From first design chat to finishing touches</li><li>Landscaping and garden care</li></ul></div>
+
+<section id="services"><div class="wrap">
+ <div class="head"><div><span class="kicker">What we do</span><h2>Landscaping &amp; gardening</h2></div><p>A fully comprehensive service, whether you need a whole garden redesigned or a hand keeping it looking its best.</p></div>
+ <div class="svcs">
+  <article class="svc"><img src="img/porcelain-patio.jpg" alt="Grey porcelain patio with a limestone bullnose step and a spiral topiary" width="1000" height="750" loading="lazy"><div><h3>Landscaping</h3><p>Hard landscaping built to last and designed around how you use your garden.</p>
+   <ul class="tags"><li>Patios</li><li>Decking</li><li>Fencing</li><li>Block paving</li><li>Stone walls</li><li>Retaining walls</li><li>Steps</li><li>Gazebos</li><li>Decorative gravel</li><li>Sheds</li></ul></div></article>
+  <article class="svc"><img src="img/planting.jpg" alt="Colourful border planting along a timber fence and lawn" width="600" height="800" loading="lazy"><div><h3>Gardening</h3><p>Planting and care that keeps your garden healthy and tidy through the seasons.</p>
+   <ul class="tags"><li>Planting</li><li>Pruning</li><li>Turf laying</li><li>Lawn care</li><li>Tree care</li><li>Hedge trimming</li><li>Rockeries</li><li>Leaf clearing</li><li>Weeding</li></ul></div></article>
+ </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <div class="head"><div><span class="kicker">Previous projects</span><h2>Recent gardens</h2></div><p>A few of the gardens we&rsquo;ve built and planted around Blunsdon, Highworth and Swindon.</p></div>
+ <div class="gallery">
+  <figure class="big"><img src="img/stone-wall.jpg" alt="Curved Cotswold stone wall with crazy paving patio and lawn" width="1000" height="750" loading="lazy"><figcaption>Cotswold stone wall &amp; crazy paving</figcaption></figure>
+  <figure class="tall"><img src="img/sandstone-steps.jpg" alt="Sandstone patio and curved brick-edged steps leading up to a lawn" width="600" height="800" loading="lazy"><figcaption>Sandstone patio &amp; steps</figcaption></figure>
+  <figure class="tall"><img src="img/decking.jpg" alt="Raised timber deck with steps and a pergola beside trellis fencing" width="600" height="800" loading="lazy"><figcaption>Raised decking &amp; pergola</figcaption></figure>
+  <figure><img src="img/patio-lighting.jpg" alt="Sandstone patio at night with built-in lighting and a pergola" width="1000" height="750" loading="lazy"><figcaption>Patio with lighting</figcaption></figure>
+  <figure><img src="img/chestnut-fence.jpg" alt="Cleft chestnut post and rail fence running beside a river" width="1000" height="750" loading="lazy"><figcaption>Cleft chestnut fence</figcaption></figure>
+  <figure><img src="img/block-paving.jpg" alt="Block paved driveway with timber gate, fencing and sleeper retaining wall" width="1000" height="750" loading="lazy"><figcaption>Block paving, gate &amp; sleepers</figcaption></figure>
+  <figure><img src="img/water-feature.jpg" alt="Rock water feature with slate chippings and planting in a sleeper bed" width="1000" height="750" loading="lazy"><figcaption>Water feature garden</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap grid">
+ <div><span class="kicker">About us</span><h2>A family business with a love of the outdoors</h2>
+  <p class="lead">We are a family run business, striving to create beautiful gardens that work for your needs.</p>
+  <p>Having spent time in southern Africa, America and the UK working on small and large gardens, schools and playgrounds, farms and wildlife reserves, we have a real passion for making the outside world accessible and enjoyable.</p>
+  <p>We offer a fully comprehensive service, from initial design discussions to finishing touches, and can accommodate most requests.</p>
+  <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>Tobermore Approved Contractor</span>
+ </div>
+ <img src="img/team.jpg" alt="The W P Gardens team on site with a cement mixer and wheelbarrow" width="865" height="632" loading="lazy">
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+ <div class="head"><div><span class="kicker">Client feedback</span><h2>What our customers say</h2></div></div>
+ <div class="quotes">
+  <blockquote><p>Thanks ever so much for re-laying our patio. We are very pleased with the result. It looks great. We were impressed by the way you approached the job and by your attention to detail. We would be happy to recommend you to anyone looking for a landscaping professional.</p><cite>M. G &amp; J. G, Blunsdon</cite></blockquote>
+  <blockquote><p>WP Gardens was a great help in supporting us to redesign our front and back garden space. We were pretty inexperienced with gardening and Warrick was able to provide us with advice and guidance as to how to achieve the most value and maximize our investment. He was extremely reliable, generated a great rapport with us and we&rsquo;re over the moon with the results a year on.</p><cite>A. R. M., Redhouse</cite></blockquote>
+  <blockquote><p>Just wanted to say thanks for the work you recently did on my garden. I have had various complements regarding the fence and steps with everyone saying what a good job you had done. Your attention to detail does you credit.</p><cite>Y. K., Blunsdon</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="area" id="area"><div class="wrap grid">
+ <div><span class="kicker">Where we work</span><h2>Blunsdon, Highworth, Swindon and nearby</h2><p>Based in Blunsdon, we look after gardens across north Swindon and the surrounding villages.</p></div>
+ <ul class="towns">
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Blunsdon</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Highworth</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Swindon</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Redhouse</li>
+ </ul>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap grid">
+ <div><span class="kicker">Free quote</span><h2>Tell us about your garden</h2>
+  <p>Share your ideas and we&rsquo;ll get back to you as soon as we can.</p>
+  <ul class="lines">
+   <li><small>Phone</small><a href="tel:+447783643319">07783 643319</a></li>
+   <li><small>Email</small><a class="em" href="mailto:info@wpgardens.co.uk">info@wpgardens.co.uk</a></li>
+  </ul>
+  <p class="addr">W P Gardens &amp; Landscapes<br>Blunsdon, Swindon SN26 7AZ</p>
+ </div>
+ <form id="qf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>Town or postcode<input name="where" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="svc"><option>Patio or paving</option><option>Fencing</option><option>Decking</option><option>Walls or steps</option><option>Full garden redesign</option><option>Gardening and maintenance</option><option>Something else</option></select></label>
+  <label class="full">Tell us your ideas<textarea name="msg" required></textarea></label>
+  <div class="full"><button class="btn btn-dark" type="submit">Email my enquiry</button></div>
+  <p class="formnote full">This opens your email app with your enquiry addressed to info@wpgardens.co.uk, ready for you to send. Nothing is sent until you press send. Or call 07783 643319.</p>
+ </form>
+</div></section>
+</main>
+<footer>
+ <div class="concept">Concept preview prepared for W P Gardens &amp; Landscapes by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+ <div class="wrap" style="padding-top:22px"><p>&copy; WP Gardens &amp; Landscapes Limited. Company number 13916156.</p><p>Blunsdon, Swindon SN26 7AZ · <a href="tel:+447783643319">07783 643319</a> · <a href="mailto:info@wpgardens.co.uk">info@wpgardens.co.uk</a></p></div>
+</footer>
+<nav class="dock" aria-label="Quick contact"><a class="btn btn-call" href="tel:+447783643319">Call now</a><a class="btn btn-dark" href="#quote">Free quote</a></nav>
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target,v=function(n){return f.elements[n].value.trim()};
+var body='Name: '+v('name')+'\nPhone: '+v('phone')+'\nLocation: '+v('where')+'\nService: '+v('svc')+'\n\n'+v('msg');
+location.href='mailto:info@wpgardens.co.uk?subject='+encodeURIComponent(v('svc')+' enquiry from '+(v('name')||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
