@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from BLS Building Specialists Ltd's own website:
+  img/logo.png                  <- http://www.blsbuildersltd.co.uk/Template%20Images/bls-logo.jpg
+  img/hero.jpg                  <- http://www.blsbuildersltd.co.uk/images/speen-restoration-after2lg.jpg
+  img/speen-after-front.jpg     <- http://www.blsbuildersltd.co.uk/images/speen-restoration-after1lg.jpg
+  img/speen-before.jpg          <- http://www.blsbuildersltd.co.uk/images/speen-restoration-b4lg.jpg
+  img/hermitage-extension.jpg   <- http://www.blsbuildersltd.co.uk/images/hermitage.jpg
+  img/lambourn-woodlands-1.jpg  <- http://www.blsbuildersltd.co.uk/images/lambourn-woodlands1.jpg
+  img/lambourn-woodlands-2.jpg  <- http://www.blsbuildersltd.co.uk/images/lamborn-woodlands3.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>BLS Building Specialists – website concept</title>
+<meta name="description" content="BLS Building Specialists Ltd, Marlborough: garage conversions, house extensions, new builds and renovations across Wiltshire, Berkshire, Oxfordshire and Hampshire.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B2238;--brand:#1E2B4D;--accent:#A9462A;--accent-d:#8E3920;--soft:#F5F0EA;--onaccent:#FFFFFF;--hbg:#FFFFFF;--hfg:#1B2238;--muted:#5A6072;
+--fh:'Fraunces',Georgia,serif;--fb:'Source Sans 3',system-ui,sans-serif;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:17.5px;line-height:1.6;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+header.top a{text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.1;margin:0;letter-spacing:-.015em}
+.eyebrow{font-family:var(--fb);font-weight:600;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+header.top{background:var(--hbg);color:var(--hfg);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(27,34,56,.1)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:92px}
+.logo{height:68px;width:auto}
+.hnav{display:flex;align-items:center;gap:28px}
+.hnav nav{display:flex;gap:24px;font-weight:600;font-size:.98rem}
+.hnav nav a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 24px;border-radius:3px;font-weight:600;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:background .2s}
+.btn-call{background:var(--accent);color:var(--onaccent)}
+.btn-call:hover{background:var(--accent-d)}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.btn svg{width:20px;height:20px}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:600px;background:var(--brand);color:#fff}
+.hero-text{padding:72px 56px 72px max(24px,calc((100vw - var(--max))/2 + 24px));display:flex;flex-direction:column;justify-content:center;gap:24px}
+.hero .eyebrow{color:#E9B79F;margin:0}
+.hero h1{font-size:clamp(2.3rem,4vw,3.5rem)}
+.hero p{font-size:1.15rem;max-width:32em;margin:0;opacity:.9}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-img{position:relative;overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;animation:reveal 1.1s ease-out both}
+.hero-img figcaption{position:absolute;left:16px;bottom:16px;background:rgba(27,34,56,.82);color:#fff;font-size:.85rem;padding:6px 12px;border-radius:2px}
+@keyframes reveal{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.facts{background:var(--accent);color:var(--onaccent)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 24px;max-width:var(--max);display:flex;flex-wrap:wrap;gap:10px 0}
+.facts li{font-weight:600;padding:0 22px;border-left:1px solid rgba(255,255,255,.55);line-height:1.3}
+.facts li:first-child{border-left:0;padding-left:0}
+section{padding:96px 0}
+.split{display:grid;grid-template-columns:4fr 8fr;gap:56px}
+h2{font-size:clamp(1.9rem,3vw,2.6rem)}
+.lede{margin:18px 0 0;color:var(--muted);max-width:22em}
+.svc{padding:24px 0;border-top:1px solid rgba(27,34,56,.14);display:grid;grid-template-columns:56px 1fr;gap:4px 16px}
+.svc:last-child{border-bottom:1px solid rgba(27,34,56,.14)}
+.svc .n{font-family:var(--fh);font-size:1.1rem;color:var(--accent);padding-top:4px}
+.svc h3{font-size:1.45rem;margin-bottom:6px}
+.svc p{margin:0;max-width:44em;color:#3d4356}
+.svc ul{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.svc ul li{font-size:.9rem;background:var(--soft);padding:4px 10px;border-radius:2px}
+.work{background:var(--soft)}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.work .head p{margin:0;color:var(--muted);max-width:30em}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+figure.ph{margin:0;position:relative;overflow:hidden;border-radius:2px;background:#ddd;aspect-ratio:4/3}
+.gallery figure.ph{aspect-ratio:7/5}
+figure.ph img{width:100%;height:100%;object-fit:cover}
+figure.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 14px 10px;color:#fff;font-size:.92rem;background:linear-gradient(transparent,rgba(15,20,35,.7))}
+.tag{position:absolute;top:12px;left:12px;background:#fff;color:var(--ink);font-weight:600;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:2px}
+.tag.after{background:var(--accent);color:#fff}
+.about p{font-size:1.12rem;max-width:40em;margin:0 0 18px}
+.checks{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.checks li{position:relative;padding-left:30px;line-height:1.4}
+.checks li::before{content:"";position:absolute;left:0;top:.2em;width:18px;height:18px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+.quotes{background:var(--brand);color:#fff}
+.quotes h2{margin-bottom:40px}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+blockquote{margin:0;padding:28px;border-top:3px solid var(--accent);background:rgba(255,255,255,.05)}
+blockquote p{font-family:var(--fh);font-weight:600;font-size:1.12rem;line-height:1.45;margin:0 0 16px}
+cite{font-style:normal;opacity:.75;font-size:.95rem}
+.qnote{margin:28px 0 0;opacity:.75;font-size:.95rem}
+.area{font-size:1.05rem;margin:0;color:#3d4356}
+.area strong{color:var(--ink)}
+.contact{background:var(--ink);color:#fff}
+.contact .split{align-items:start}
+.contact ul{list-style:none;padding:0;margin:24px 0}
+.contact li{font-size:1.6rem;font-family:var(--fh);font-weight:600;margin:6px 0}
+.contact li a{text-decoration:none}
+.contact li span{font-family:var(--fb);font-weight:400;font-size:.95rem;opacity:.7;margin-left:6px}
+.contact .mail{font-size:1.1rem}
+.addr{opacity:.8}
+form{display:grid;gap:14px;background:#fff;color:var(--ink);padding:28px;border-radius:3px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border:1.5px solid #c9ccd4;border-radius:3px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.formnote{font-size:.9rem;color:var(--muted);margin:0}
+footer{background:#fff;color:#4a4f5c;font-size:.9rem;padding:28px 0 110px;border-top:1px solid #e3e5e9}
+footer p{margin:0 0 4px}
+.dock{display:none}
+@media (max-width:960px){.hnav nav{display:none}}
+@media (max-width:860px){
+ body{font-size:16.5px}
+ header.top .wrap{min-height:72px}.logo{height:50px}
+ header.top .btn-call span{display:none}header.top .btn-call{padding:0 14px}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-img{order:-1;aspect-ratio:4/3}
+ .hero-text{padding:36px 24px 44px}
+ .split{grid-template-columns:1fr;gap:24px}
+ section{padding:64px 0}
+ .pair{grid-template-columns:1fr;gap:10px;margin-bottom:10px}
+ .hero h1{font-size:2.05rem}
+ .gallery{grid-template-columns:1fr 1fr;gap:10px}
+ .gallery .wide{grid-column:span 2}
+ figure.ph figcaption{font-size:.8rem;padding:24px 10px 8px}
+ .facts li{flex:1 1 50%;border-left:0;padding:4px 12px 4px 0}
+ .checks{grid-template-columns:1fr}
+ .qgrid{grid-template-columns:1fr;gap:18px}
+ .svc{grid-template-columns:40px 1fr}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.12);z-index:30}
+ .dock .btn-line{color:var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){.hero-img img{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a href="#" aria-label="BLS Building Specialists home"><img class="logo" src="img/logo.png" alt="BLS Building Specialists Ltd" width="272" height="89"></a>
+ <div class="hnav">
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="#quote">Contact</a></nav>
+  <a class="btn btn-call" href="tel:+441672515521"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>01672 515521</span></a>
+ </div>
+</div></header>
+<main>
+<div class="hero">
+ <div class="hero-text">
+  <p class="eyebrow">Family-run builders · Marlborough, Wiltshire</p>
+  <h1>Garage conversions, extensions and new builds, managed from foundation to roof</h1>
+  <p>BLS Building Specialists take care of everything for you, from planning to the finishing touches, with a team of qualified tradesmen we have worked with for many years.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:+441672515521">Call 01672 515521</a><a class="btn btn-line" href="#quote">Get a free estimate</a></div>
+ </div>
+ <figure class="hero-img" style="margin:0"><img src="img/hero.jpg" alt="Restored brick house at Speen, near Newbury, finished by BLS" width="700" height="525" fetchpriority="high"><figcaption>Renovation at Speen, near Newbury</figcaption></figure>
+</div>
+<div class="facts"><ul><li>Family-run business</li><li>Gas Safe registered plumbers</li><li>Part P approved electricians</li><li>Fully insured, references on request</li></ul></div>
+
+<section id="services"><div class="wrap split">
+ <div><p class="eyebrow">What we do</p><h2>All types of building work undertaken</h2><p class="lede">We specialise in larger projects, and we are just as happy to take on the smaller jobs.</p></div>
+ <div>
+  <div class="svc"><span class="n">01</span><div><h3>Garage conversions</h3><p>Turn a cold, cluttered garage into an extra bedroom, kitchen, utility, playroom or home office, or keep part of it for storage with a part conversion. In most cases you won't even need planning permission.</p></div></div>
+  <div class="svc"><span class="n">02</span><div><h3>House extensions</h3><p>Extra bedrooms, a new kitchen and dining room, a home office or games room. Often a far better answer than moving, and it adds value to your home.</p></div></div>
+  <div class="svc"><span class="n">03</span><div><h3>New builds</h3><p>A home designed around you from the word go. We manage every aspect of the build from start to finish.</p></div></div>
+  <div class="svc"><span class="n">04</span><div><h3>Renovations</h3><p>From tired properties to complete restorations, like the Speen house that had stood empty for two years and is now a large four-bedroom home.</p></div></div>
+  <div class="svc"><span class="n">05</span><div><h3>General building work</h3><p>Smaller projects too, including:</p><ul><li>Block paving</li><li>Bricklaying</li><li>Carpentry</li><li>Conservatories</li><li>Drainage</li><li>Fencing</li><li>Fireplaces and chimneys</li><li>Flooring</li><li>Groundwork</li><li>Insulation</li><li>Painting and decorating</li><li>Refurbishment</li><li>Sheds and playhouses</li><li>Windows and doors</li></ul></div></div>
+ </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <div class="head"><div><p class="eyebrow">Recent work</p><h2>Before and after at Speen</h2></div><p>This property near Newbury had been empty for two years. BLS restored it into a large four-bedroom family home.</p></div>
+ <div class="pair">
+  <figure class="ph"><img src="img/speen-before.jpg" alt="Speen property before restoration, an older brick house in a garden" width="640" height="480" loading="lazy"><span class="tag">Before</span><figcaption>Speen, near Newbury</figcaption></figure>
+  <figure class="ph"><img src="img/speen-after-front.jpg" alt="Speen property after restoration, front view with gravel drive" width="640" height="480" loading="lazy"><span class="tag after">After</span><figcaption>Front view after restoration</figcaption></figure>
+ </div>
+ <div class="gallery">
+  <figure class="ph wide"><img src="img/hermitage-extension.jpg" alt="Two-storey brick house extension at Hermitage, near Newbury" width="350" height="250" loading="lazy"><figcaption>House extension, Hermitage</figcaption></figure>
+  <figure class="ph"><img src="img/lambourn-woodlands-1.jpg" alt="Brick extension at Lambourn Woodlands with slate roof" width="332" height="250" loading="lazy"><figcaption>Lambourn Woodlands</figcaption></figure>
+  <figure class="ph"><img src="img/lambourn-woodlands-2.jpg" alt="Lambourn Woodlands extension nearing completion" width="333" height="250" loading="lazy"><figcaption>End elevation</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap split">
+ <div><p class="eyebrow">Why BLS</p><h2>One builder, start to finish</h2></div>
+ <div>
+  <p>Larger projects need careful planning: the right people on site at the right time, who know what they are doing. With BLS you don't need to find a reliable plumber, electrician, bricklayer and carpenter yourself. We do all of that for you.</p>
+  <ul class="checks">
+   <li>Planning applications handled for you if your project needs one</li>
+   <li>All work complies with current building regulations</li>
+   <li>Full public liability cover on every job</li>
+   <li>Current health and safety regulations followed</li>
+   <li>Gas Safe plumbers and Part P approved electricians</li>
+   <li>Written references available on request</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="quotes"><div class="wrap">
+ <p class="eyebrow" style="color:#E9B79F">What clients say</p><h2>Taking pride in the work</h2>
+ <div class="qgrid">
+  <blockquote><p>“We engaged BLS to carry out major building works on our home, which included building new sections, and remodelling the existing building. We were extremely impressed and happy with their ability to finish the project to a very high quality.”</p><cite>Mr A. Cook, Bucklebury, Berkshire</cite></blockquote>
+  <blockquote><p>“B.L.S. have carried out numerous projects for us, to a very high standard and we wouldn’t hesitate recommending them to anyone.”</p><cite>Mr &amp; Mrs A. Hill</cite></blockquote>
+  <blockquote><p>“The quality of work carried out by BLS in my neighbours’ property was exceptional. In this day and age it makes a refreshing change to see someone taking a pride in his work.”</p><cite>Mr Butler, Marlborough</cite></blockquote>
+ </div>
+ <p class="qnote">You are welcome to speak with existing and previous clients. Just ask.</p>
+</div></section>
+
+<section><div class="wrap split">
+ <div><p class="eyebrow">Areas we cover</p><h2>Wiltshire, Berkshire, Oxfordshire and Hampshire</h2></div>
+ <div><p class="area">Based in <strong>Marlborough</strong>, we work across Abingdon, Amesbury, Andover, Avebury, Basingstoke, Bath, Bradford-on-Avon, Bristol, Calne, Chippenham, Cholsey, Corsham, Devizes, Didcot, Faringdon, Goring, Kingsclere, Ludgershall, Malmesbury, Melksham, Newbury, Oxford, Pewsey, Reading, Swindon, Tadley, Theale, Thatcham, Trowbridge, Wallingford, Wantage, Warminster, Westbury and everywhere in between.</p></div>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap split">
+ <div><p class="eyebrow" style="color:#E9B79F">Free estimates</p><h2>Tell us about your project</h2><ul><li><a href="tel:+441672515521">01672 515521</a> <span>Office</span></li><li><a href="tel:+447786962322">07786 962322</a> <span>Mobile</span></li></ul><p class="mail"><a href="mailto:info@blsbuildersltd.co.uk">info@blsbuildersltd.co.uk</a></p><p class="addr">Marlborough, Wiltshire</p></div>
+ <form id="qf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>What would you like built?<textarea name="msg" required placeholder="e.g. single garage conversion into a home office"></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with your enquiry addressed to info@blsbuildersltd.co.uk, ready to send. Or call 01672 515521.</p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© BLS Building Specialists Ltd. Registered in England and Wales, company no. 05852252.</p><p>Concept preview prepared for BLS Building Specialists by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p></div></footer>
+<nav class="dock" aria-label="Quick contact"><a class="btn btn-call" href="tel:+441672515521">Call now</a><a class="btn btn-line" href="#quote">Free estimate</a></nav>
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var body='Name: '+f.elements['name'].value+'\nPhone: '+f.elements['phone'].value+'\n\n'+f.elements['msg'].value;
+location.href='mailto:info@blsbuildersltd.co.uk?subject='+encodeURIComponent('Building enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
