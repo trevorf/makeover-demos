@@ -1,0 +1,16 @@
+Business: Michael Rixon Building & Roofing Ltd (Cirencester)
+Website: http://www.rixbuild.co.uk/
+
+The site only has 350x263px job photos, too small for a demo. Larger versions (from the business, or their Houzz/Facebook/Checkatrade profiles) would be best.
+
+Logo: none (header is a banner graphic: http://www.rixbuild.co.uk/images/rixon1.jpg). Name will be set as text unless you save a logo.
+
+Photos (case studies page, all 350x263):
+http://www.rixbuild.co.uk/images/case1_1.jpg
+http://www.rixbuild.co.uk/images/case1_2.jpg
+http://www.rixbuild.co.uk/images/case2_1.jpg
+http://www.rixbuild.co.uk/images/case2_2.jpg
+http://www.rixbuild.co.uk/images/case3_1.jpg
+http://www.rixbuild.co.uk/images/case3_2.jpg
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.
