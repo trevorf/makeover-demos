@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from Petitt Brothers Contracting Ltd's own website:
+  logo.png                       https://www.petittbros.co.uk/PETTIT%20LOGO2.gif
+  hero-oak-staircase.jpg         https://www.petittbros.co.uk/post_office_lane_after_2.jpg
+  riverside-house-thatch.jpg     https://www.petittbros.co.uk/Main.jpg
+  oak-frame-extension.jpg        https://www.petittbros.co.uk/post_office_lane_during_1.jpg
+  manor-cottage-enford.jpg       https://www.petittbros.co.uk/MCA2.jpg
+  old-barn-interior.jpg          https://www.petittbros.co.uk/OA3.jpg
+  orchard-house-new-build.jpg    https://www.petittbros.co.uk/Woodborough_08.jpg
+  manor-cottage-sitting-room.jpg https://www.petittbros.co.uk/MCA6.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Petitt Brothers Contracting – website concept</title>
+<meta name="description" content="Petitt Brothers Contracting Ltd, builders near Pewsey, Wiltshire: renovation of period and listed houses, oak-framed extensions, barn conversions and new builds.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1F2621;--brand:#24342B;--accent:#C49A4E;--soft:#F4EFE4;--onaccent:#1B1F1B;--hbg:#FBF8F1;--hfg:#1F2621;--muted:#59625B;--line:rgba(31,38,33,.15);
+--fh:'Cormorant Garamond',Georgia,serif;--fb:'Work Sans',system-ui,sans-serif;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.65;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+header.top a{text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.05;margin:0}
+.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0}
+header.top{background:var(--hbg);color:var(--hfg);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:92px}
+.logo{height:60px;width:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 24px;border-radius:2px;font-weight:600;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:var(--fb);letter-spacing:.01em}
+.btn-call{background:var(--accent);color:var(--onaccent)}
+.btn-call:hover{background:#d3ab62}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.btn svg{width:20px;height:20px}
+.hero{display:grid;grid-template-columns:5fr 7fr;min-height:660px;background:var(--brand);color:#F4EFE4}
+.hero-text{padding:72px 56px 72px max(24px,calc((100vw - var(--max))/2 + 24px));display:flex;flex-direction:column;justify-content:center;gap:24px}
+.hero h1{font-size:clamp(2.6rem,4.6vw,4rem);font-weight:600;color:#fff}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p{font-size:1.1rem;max-width:32em;margin:0;opacity:.9}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-img{position:relative;overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;animation:reveal 1.1s ease-out both}
+.hero-img .tag{position:absolute;left:16px;bottom:16px;background:rgba(27,31,27,.72);color:#fff;font-size:.85rem;padding:6px 12px;border-radius:2px}
+@keyframes reveal{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.facts{background:var(--soft);color:var(--ink);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 24px;max-width:var(--max);display:flex;flex-wrap:wrap;gap:10px 0}
+.facts li{font-weight:500;padding:0 22px;border-left:1px solid var(--accent);line-height:1.3}
+.facts li:first-child{border-left:0;padding-left:0}
+section{padding:96px 0}
+.split{display:grid;grid-template-columns:4fr 8fr;gap:56px}
+.split > div:first-child h2{margin-top:10px}
+h2{font-size:clamp(2.2rem,3.6vw,3.1rem);font-weight:600}
+.intro{margin:18px 0 0;color:var(--muted);max-width:22em}
+.svc{padding:24px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:3rem 1fr;gap:0 8px}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc .n{font-family:var(--fh);font-size:1.3rem;color:var(--accent);font-weight:700;line-height:1.5}
+.svc h3{font-size:1.65rem;margin-bottom:4px}
+.svc p{margin:0;max-width:44em;color:var(--muted)}
+.work{background:var(--soft)}
+.work .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:36px}
+.work .head p{margin:0;max-width:30em;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:260px;gap:14px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:2px;background:#d9d3c5}
+.gallery .g0{grid-column:span 2;grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 14px 12px;color:#fff;font-size:.88rem;line-height:1.35;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.gallery figcaption b{display:block;font-family:var(--fh);font-size:1.25rem;font-weight:700}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 32px;margin-top:56px;padding-top:40px;border-top:1px solid var(--line)}
+.projects h3{font-size:1.4rem;margin-bottom:4px}
+.projects p{margin:0;color:var(--muted);font-size:.95rem}
+.about p{font-size:1.1rem;max-width:40em;margin:0 0 20px}
+.points{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
+.points li{padding-left:22px;position:relative}
+.points li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;background:var(--accent);transform:rotate(45deg)}
+.points b{display:block;font-family:var(--fh);font-size:1.3rem}
+.about .area{font-size:1.05rem;margin:32px 0 0;color:var(--muted)}
+.contact{background:var(--brand);color:#F4EFE4}
+.contact .split{align-items:start}
+.contact .lead{opacity:.85;margin:14px 0 0;max-width:24em}
+.contact ul{list-style:none;padding:0;margin:24px 0}
+.contact li{font-size:1.7rem;font-family:var(--fh);font-weight:700;margin:6px 0}
+.contact li a{text-decoration:none}
+.contact li span{font-family:var(--fb);font-weight:400;font-size:.9rem;opacity:.7;margin-left:8px}
+.contact .mail{font-size:1.05rem;margin:0 0 8px;word-break:break-all}
+.addr{opacity:.8;margin:0}
+form{display:grid;gap:14px;background:#fff;color:var(--ink);padding:28px;border-radius:2px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border:1.5px solid #cfc8b8;border-radius:2px;width:100%;background:#fffdf8}
+textarea{min-height:120px;resize:vertical}
+.formnote{font-size:.9rem;color:var(--muted);margin:0}
+.banner{background:var(--soft);padding:56px 0;text-align:center}
+.banner h2{font-size:clamp(1.9rem,3vw,2.5rem)}
+.banner p{margin:10px 0 22px;color:var(--muted)}
+.banner .btn-line{color:var(--ink)}
+.banner .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+footer{background:#fff;color:#4a4f4b;font-size:.9rem;padding:28px 0 110px;border-top:1px solid var(--line)}
+footer p{margin:0 0 6px}
+.dock{display:none}
+@media (max-width:860px){
+ body{font-size:16px}
+ header.top .wrap{min-height:72px;padding:0 16px}.logo{height:44px}
+ header.top .btn-call span{display:none}header.top .btn-call{padding:0 14px}
+ .wrap{padding:0 16px}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-img{order:-1;aspect-ratio:4/3}
+ .hero-text{padding:36px 16px 44px}
+ .split{grid-template-columns:1fr;gap:24px}
+ section{padding:64px 0}
+ .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+ .gallery .g5{grid-column:span 2}
+ .gallery figcaption{font-size:0;padding:28px 10px 8px}.gallery figcaption b{font-size:1.05rem}.gallery .g0 figcaption,.gallery .g5 figcaption{font-size:.82rem}.gallery .g0 figcaption b,.gallery .g5 figcaption b{font-size:1.2rem}
+ .projects{grid-template-columns:1fr;gap:22px}
+ .points{grid-template-columns:1fr}
+ .facts ul{padding:18px 16px}
+ .facts li{flex:1 1 50%;border-left:0;padding:4px 12px 4px 0}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.12);z-index:30}
+ .dock .btn-line{color:var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){.hero-img img{animation:none}.gallery img{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a href="#" aria-label="Petitt Brothers Contracting home"><img class="logo" src="img/logo.png" alt="Petitt Brothers Contracting Ltd" width="264" height="60"></a>
+ <a class="btn btn-call" href="tel:+441980670510"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>01980 670510</span></a>
+</div></header>
+<main>
+<div class="hero">
+ <div class="hero-text">
+  <p class="eyebrow">Builders near Pewsey, Wiltshire</p>
+  <h1>Period homes renovated, extended and <em>built to last</em></h1>
+  <p>Petitt Brothers specialise in high-quality renovation of listed country houses, oak-framed extensions, barn conversions and new builds, with help on design and layout from the start.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:+441980670510">Call 01980 670510</a><a class="btn btn-line" href="#quote">Ask for a quotation</a></div>
+ </div>
+ <div class="hero-img"><img src="img/hero-oak-staircase.jpg" alt="Bespoke oak staircase and oak-framed atrium in a refurbished period house at Broad Hinton" width="1600" height="1200" fetchpriority="high"><span class="tag">Post Office Lane, Broad Hinton</span></div>
+</div>
+<div class="facts"><ul><li>Based at Enford, near Pewsey</li><li>Listed and period properties</li><li>New builds and oak framing</li><li>Advice and quotations</li></ul></div>
+
+<section id="services"><div class="wrap split">
+ <div><p class="eyebrow">Services</p><h2>A full building service under one roof</h2><p class="intro">From planning and groundwork through to the last coat of paint.</p></div>
+ <div>
+  <div class="svc"><span class="n">01</span><div><h3>Renovation and alterations</h3><p>Sympathetic refurbishment of farmhouses, cottages and listed country houses, including structural works, timber and damp treatment.</p></div></div>
+  <div class="svc"><span class="n">02</span><div><h3>Extensions and oak framing</h3><p>Oak-framed and traditional extensions that blend old and new into a lighter, more open home.</p></div></div>
+  <div class="svc"><span class="n">03</span><div><h3>New builds</h3><p>New homes from thatched country houses to modern, low-carbon builds.</p></div></div>
+  <div class="svc"><span class="n">04</span><div><h3>Barn and outbuilding conversions</h3><p>Barns, coach houses, garages and stables converted into living space.</p></div></div>
+  <div class="svc"><span class="n">05</span><div><h3>Planning, design and layout</h3><p>Planning services and redesign help, so the layout works before building begins.</p></div></div>
+  <div class="svc"><span class="n">06</span><div><h3>Trades and finishes</h3><p>Groundwork and roofing, carpentry and joinery, heating, sanitary and electrical installations, wood, tile and natural stone flooring, painting and decorating.</p></div></div>
+  <div class="svc"><span class="n">07</span><div><h3>Eco technologies</h3><p>Underfloor heating, solar panels, rainwater harvesting, sun pipes and air source heat pumps.</p></div></div>
+ </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <div class="head"><div><p class="eyebrow">Projects</p><h2>Recent work</h2></div><p>A selection of the renovations, conversions and new builds we have completed across Wiltshire.</p></div>
+ <div class="gallery">
+  <figure class="g0"><img src="img/riverside-house-thatch.jpg" alt="Five-bedroom thatched brick house built on the banks of the River Avon" width="587" height="414" loading="lazy"><figcaption><b>Riverside House</b>East Chisenbury: new five-bedroom thatched house</figcaption></figure>
+  <figure class="g1"><img src="img/oak-frame-extension.jpg" alt="Glazed oak-framed extension on a period house" width="640" height="480" loading="lazy"><figcaption><b>Post Office Lane</b>Oak-framed extension, Broad Hinton</figcaption></figure>
+  <figure class="g2"><img src="img/old-barn-interior.jpg" alt="Converted oak-framed barn with exposed timbers and full-height glazing" width="663" height="415" loading="lazy"><figcaption><b>Old Barn</b>Thatched barn conversion, East Chisenbury</figcaption></figure>
+  <figure class="g3"><img src="img/manor-cottage-enford.jpg" alt="Refurbished brick and slate cottage with clay-tiled oak garage" width="553" height="415" loading="lazy"><figcaption><b>Manor Cottage</b>Refurbishment, Enford</figcaption></figure>
+  <figure class="g4"><img src="img/manor-cottage-sitting-room.jpg" alt="Cottage sitting room with oak beam, inglenook fireplace and wood floor" width="1600" height="1200" loading="lazy"><figcaption><b>Manor Cottage</b>Finished interior</figcaption></figure>
+  <figure class="g5"><img src="img/orchard-house-new-build.jpg" alt="New brick house with clay-tiled roof under construction" width="640" height="480" loading="lazy"><figcaption><b>Orchard House</b>Low-carbon new build, Woodborough</figcaption></figure>
+ </div>
+ <div class="projects">
+  <div><h3>Kanninges, All Cannings</h3><p>Complete refurbishment of a large family house, converting the garage and coach house and linking them to the main house.</p></div>
+  <div><h3>Orchard House, Woodborough</h3><p>A spacious 2,500 sq ft new house with solar panels, rainwater harvesting, an air source heat pump and underfloor heating.</p></div>
+  <div><h3>Salthrop Farm</h3><p>A cow barn turned into a light dining space in glass and timber, within a Grade II listed farmhouse.</p></div>
+ </div>
+</div></section>
+
+<section class="about"><div class="wrap split">
+ <div><p class="eyebrow">Why Petitt Brothers</p><h2>Why customers choose us</h2></div>
+ <div>
+  <p>We have converted barns, refurbished farmhouses and cottages, and built new thatched country houses for many satisfied clients, for both residential and commercial customers.</p>
+  <ul class="points">
+   <li><b>Period and listed expertise</b>Careful work on old buildings, including Grade II listed homes.</li>
+   <li><b>One team, every trade</b>Groundwork and structure through to heating, electrics and flooring.</li>
+   <li><b>Finishes to suit</b>From simple gloss and emulsion to stippled and dragged glaze, with stone, tile or hardwood floors.</li>
+   <li><b>Fast, professional, competitive</b>Always happy to offer advice and give quotations.</li>
+  </ul>
+  <p class="area">Working across Wiltshire and the South West, with projects in London too.</p>
+ </div>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap split">
+ <div><p class="eyebrow">Contact</p><h2>Talk to us about your project</h2><p class="lead">Call, email or send a few details and we will come back to you.</p>
+  <ul><li><a href="tel:+441980670510">01980 670510</a> <span>Office</span></li><li><a href="tel:+447785375769">07785 375769</a> <span>Mobile</span></li></ul>
+  <p class="mail"><a href="mailto:enquiries@petittbros.co.uk">enquiries@petittbros.co.uk</a></p>
+  <p class="addr">Manor Cottage, Enford, Pewsey, Wiltshire SN9 6DJ<br>Fax 01980 671649</p></div>
+ <form id="qf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>Tell us about your project<textarea name="msg" required></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with your enquiry addressed to enquiries@petittbros.co.uk, ready to send. Or call 01980 670510.</p>
+ </form>
+</div></section>
+
+<div class="banner"><div class="wrap"><h2>Planning a renovation, extension or new build?</h2><p>Petitt Brothers Contracting, Enford, near Pewsey.</p><div class="ctas"><a class="btn btn-call" href="tel:+441980670510">Call 01980 670510</a><a class="btn btn-line" href="tel:+447785375769">Mobile 07785 375769</a></div></div></div>
+</main>
+<footer><div class="wrap"><p>© Petitt Brothers Contracting Ltd. Registered in England, company no. 02898552.</p><p>Concept preview prepared for Petitt Brothers Contracting by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p></div></footer>
+<nav class="dock" aria-label="Quick contact"><a class="btn btn-call" href="tel:+441980670510">Call now</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var body='Name: '+f.elements['name'].value+'\nPhone: '+f.elements['phone'].value+'\n\n'+f.elements['msg'].value;
+location.href='mailto:enquiries@petittbros.co.uk?subject='+encodeURIComponent('Project enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
