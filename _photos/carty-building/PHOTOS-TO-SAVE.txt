@@ -1,0 +1,10 @@
+Business: Carty Building Contractors Ltd (Fyfield, Marlborough)
+Website: https://cartybuildingcontractors.co.uk/ (down: WordPress "Database Error" on every page) and backup https://cartybuilders.co.uk/
+
+Only 1 job photo is reachable (backup site gallery). Job photos from their Facebook/Houzz/Checkatrade profile, or from the business, are needed.
+
+Logo: none found (site down)
+
+Photos: see the gallery on https://cartybuilders.co.uk/
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

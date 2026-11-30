@@ -1,0 +1,18 @@
+Business: PJE Building Contractors (P.J.E. Building Contractors Ltd, Faringdon / Stanford in the Vale)
+Website: http://pjebuilders.co.uk/home/
+
+The site's job photos are tiny tiles (165-340px), too small for a demo. Larger versions from the business would be best.
+
+Logo: http://pjebuilders.co.uk/logo.png
+
+Photos:
+http://pjebuilders.co.uk/about/tilebig.png
+http://pjebuilders.co.uk/home/tilebig.png
+http://pjebuilders.co.uk/projects/tilesml1.png
+http://pjebuilders.co.uk/projects/tilesml2.png
+http://pjebuilders.co.uk/projects/tilesml3.png
+http://pjebuilders.co.uk/projects/tilesml4.png
+http://pjebuilders.co.uk/home/tilesml1.png
+http://pjebuilders.co.uk/home/tilesml2.png
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.
