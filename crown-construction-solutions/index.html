@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from Crown Construction Solutions Ltd's own website (https://www.crownconstructionsolutions.com/wp-content/uploads/...):
+  logo.png                               2015/03/crown_logo_white.png
+  hero-bibury-barn-conversion.jpg        2015/02/IMAG0578.jpg
+  bibury-barn-stone-pillars.jpg          2015/02/P9241750.jpg
+  fibreglass-flat-roof-siddington.jpg    2014/10/Linked-In-Pic.jpg
+  cotswold-stone-fireplace.jpg           2014/12/Fireplace-7.jpg
+  cotswold-stone-tile-roof.jpg           2015/02/Cotswold-Stone-Tile-Roof.jpg
+  industrial-roof-overcladding.jpg       2020/05/cheltenham-5.jpg
+  apartment-redevelopment.jpg            2015/05/Lounge-5.jpg
+  portal-frame-barn-conversion.jpg       2016/01/Concrete-Portal-Frame-With-New-Steel-Frame-Added-2.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Crown Construction Solutions – website concept</title>
+<meta name="description" content="Crown Construction Solutions Ltd, Cirencester: building, barn conversions, Cotswold stone work and roofing (fibreglass, Cotswold stone tile, steel and commercial overcladding).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1E22;--navy:#15181C;--red:#D3242A;--redh:#E5383E;--stone:#EEEAE2;--muted:#5A5F66;--line:rgba(27,30,34,.14);
+--fh:'Archivo',system-ui,sans-serif;--fb:'Source Sans 3',system-ui,sans-serif;--max:1200px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:18px;line-height:1.6;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:800;line-height:1.05;margin:0;letter-spacing:-.015em}
+.eyebrow{font-family:var(--fh);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
+header.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:98px}
+header.top a{text-decoration:none}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{height:76px;width:auto}
+nav.links{display:flex;gap:28px;font-family:var(--fh);font-weight:600;font-size:.95rem}
+nav.links a{opacity:.82}nav.links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 24px;border-radius:2px;font-family:var(--fh);font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer}
+.btn-call{background:var(--red);color:#fff}.btn-call:hover{background:var(--redh)}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.btn svg{width:20px;height:20px}
+.hero{position:relative;min-height:660px;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:reveal 1.2s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,17,20,.9) 0%,rgba(15,17,20,.62) 50%,rgba(15,17,20,.15) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:80px;padding-bottom:80px}
+.hero h1{font-size:clamp(2.5rem,5vw,4.4rem);max-width:11.5em;text-transform:none}
+.hero h1 span{color:#FF5A5F}
+.hero .eyebrow{color:#FF9A9D}
+.hero p.lead{font-size:1.2rem;max-width:32em;margin:22px 0 30px;opacity:.92}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .tag{position:absolute;right:20px;bottom:18px;z-index:1;font-size:.85rem;background:rgba(15,17,20,.7);padding:6px 12px;border-radius:2px}
+@keyframes reveal{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.bar{background:var(--red);color:#fff}
+.bar ul{list-style:none;margin:0 auto;padding:20px 24px;max-width:var(--max);display:grid;grid-template-columns:repeat(4,1fr);gap:12px;font-family:var(--fh);font-weight:700;font-size:1.02rem;line-height:1.25}
+.bar li span{display:block;font-family:var(--fb);font-weight:400;font-size:.9rem;opacity:.9}
+section{padding:96px 0}
+h2{font-size:clamp(2.1rem,3.8vw,3.1rem)}
+.sub{color:var(--muted);max-width:38em;margin:16px 0 0}
+.twocol{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+.svc{background:var(--stone);border-radius:3px;overflow:hidden}
+.svc img{width:100%;height:300px;object-fit:cover}
+.svc .body{padding:28px 30px 32px}
+.svc h3{font-size:1.7rem;margin-bottom:12px}
+.svc ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.svc li{padding-left:22px;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:var(--red);clip-path:polygon(0 100%,0 30%,25% 60%,50% 0,75% 60%,100% 30%,100% 100%)}
+.work{background:var(--navy);color:#fff}
+.work .sub{color:#B7BCC3}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:12px;margin-top:44px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:2px;background:#2a2e33}
+.gallery .big{grid-column:span 2;grid-row:span 2}
+.gallery .tall{grid-row:span 2}
+.gallery .full{grid-column:1/-1}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;font-size:.9rem;line-height:1.35;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+.gallery figcaption b{display:block;font-family:var(--fh);font-size:1.1rem}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px;margin-top:52px;padding-top:36px;border-top:1px solid rgba(255,255,255,.15)}
+.cases h3{font-size:1.2rem;margin-bottom:6px}
+.cases p{margin:0;color:#B7BCC3;font-size:.98rem}
+.meet{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:start}
+.meet blockquote{margin:24px 0 0;padding:0 0 0 22px;border-left:4px solid var(--red);font-size:1.15rem}
+.meet cite{display:block;margin-top:12px;font-style:normal;font-family:var(--fh);font-weight:700;font-size:1rem}
+.values{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.values li{background:var(--stone);padding:20px 22px;border-radius:3px}
+.values b{display:block;font-family:var(--fh);font-size:1.15rem;margin-bottom:2px}
+.values span{color:var(--muted)}
+.contact{background:var(--stone)}
+.contact .grid{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+.contact ul{list-style:none;padding:0;margin:24px 0}
+.contact li{font-size:1.7rem;font-family:var(--fh);font-weight:800;margin:6px 0}
+.contact li a{text-decoration:none}
+.contact li span{font-family:var(--fb);font-weight:400;font-size:.92rem;color:var(--muted);margin-left:8px}
+.mail{font-size:1.08rem;margin:0 0 10px;word-break:break-all}
+.addr{color:var(--muted);margin:0}
+form{display:grid;gap:14px;background:#fff;padding:30px;border-radius:3px;box-shadow:0 6px 30px rgba(0,0,0,.06)}
+label{font-family:var(--fh);font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border:1.5px solid #C9C4BA;border-radius:2px;width:100%;background:#fff}
+textarea{min-height:130px;resize:vertical}
+.formnote{font-size:.9rem;color:var(--muted);margin:0}
+footer{background:var(--navy);color:#B7BCC3;font-size:.92rem;padding:30px 0 110px}
+footer p{margin:0 0 6px}
+.dock{display:none}
+@media (max-width:900px){
+ body{font-size:16.5px}
+ nav.links{display:none}
+ header.top .wrap{min-height:74px;padding:0 16px}.logo{height:58px}
+ header.top .btn-call span{display:none}header.top .btn-call{padding:0 14px}
+ .wrap{padding:0 16px}
+ .hero{min-height:580px;align-items:flex-end}
+ .hero::after{background:linear-gradient(0deg,rgba(15,17,20,.92) 0%,rgba(15,17,20,.6) 60%,rgba(15,17,20,.25) 100%)}
+ .hero .wrap{padding-bottom:48px}
+ .hero .tag{display:none}
+ .bar ul{grid-template-columns:1fr 1fr;padding:18px 16px;gap:16px}
+ section{padding:64px 0}
+ .twocol,.cases,.meet,.contact .grid{grid-template-columns:1fr;gap:28px}
+ .svc img{height:220px}
+ .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+ .gallery figcaption{font-size:0;padding:26px 10px 8px}.gallery figcaption b{font-size:.98rem}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.14);z-index:30}
+ .dock .btn-line{color:var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){.hero>img{animation:none}.gallery img{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#" aria-label="Crown Construction Solutions home"><img class="logo" src="img/logo.png" alt="Crown Construction Solutions Ltd" width="104" height="76"></a>
+ <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#work">Projects</a><a href="#about">About</a><a href="#quote">Contact</a></nav>
+ <a class="btn btn-call" href="tel:08001488008"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>0800 148 8008</span></a>
+</div></header>
+<main>
+<div class="hero">
+ <img src="img/hero-bibury-barn-conversion.jpg" alt="Converted Cotswold stone barn in Bibury with new stone pillars, glazing and a lawned courtyard" width="1600" height="958" fetchpriority="high">
+ <div class="wrap">
+  <p class="eyebrow">Building &amp; roofing · Cirencester</p>
+  <h1>A building contractor you can <span>trust</span> with your next project</h1>
+  <p class="lead">Barn conversions, Cotswold stone work, renovations and roofing across the Cotswolds, led by a director with thirty years in the building trade who builds to the nearest millimetre.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:08001488008">Call 0800 148 8008</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+ </div>
+ <span class="tag">Bibury barn conversion</span>
+</div>
+<div class="bar"><ul>
+ <li>30 years' experience<span>Director-led on every site</span></li>
+ <li>Cotswold stone specialists<span>Walling, roofs and fireplaces</span></li>
+ <li>Scott Bader trained<span>Fibreglass roof systems</span></li>
+ <li>Homes and commercial<span>From flats to 1,000m² roofs</span></li>
+</ul></div>
+
+<section id="services"><div class="wrap">
+ <p class="eyebrow">What we do</p>
+ <h2>Building and roofing under one roof</h2>
+ <p class="sub">We love engineering solutions to building problems, and we try to stay true to the heritage of every building we work on.</p>
+ <div class="twocol">
+  <article class="svc"><img src="img/bibury-barn-stone-pillars.jpg" alt="New Cotswold stone pillars and oak glazing frames in a barn under conversion" width="1400" height="1050" loading="lazy"><div class="body"><h3>Construction</h3><ul>
+   <li>Barn and outbuilding conversions</li>
+   <li>Renovation and apartment redevelopment</li>
+   <li>Structural repairs and steel framing</li>
+   <li>Bespoke Cotswold stone features and fireplaces</li>
+   <li>Interior design and fit-out</li></ul></div></article>
+  <article class="svc"><img src="img/fibreglass-flat-roof-siddington.jpg" alt="New grey fibreglass flat roof on a Cotswold stone property in Upper Siddington" width="1024" height="768" loading="lazy"><div class="body"><h3>Roofing</h3><ul>
+   <li>CrysticROOF fibreglass flat roofs (25-year manufacturer guarantee)</li>
+   <li>Cotswold stone tile roofs</li>
+   <li>TATA Steel Colourcoat Urban roofing</li>
+   <li>Kemper System liquid roofing</li>
+   <li>Commercial and industrial roof overcladding</li></ul></div></article>
+ </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <p class="eyebrow">Projects</p>
+ <h2>Recent work</h2>
+ <p class="sub">From Cotswold barns to a 1,000m² industrial roof in Cheltenham.</p>
+ <div class="gallery">
+  <figure class="big"><img src="img/industrial-roof-overcladding.jpg" alt="Large industrial roof being overclad with new metal sheeting, with scaffolding along the edge" width="1400" height="1050" loading="lazy"><figcaption><b>Industrial roof overcladding</b>Cheltenham, 1,000m²</figcaption></figure>
+  <figure class="tall"><img src="img/cotswold-stone-fireplace.jpg" alt="Cotswold stone fireplace with a log burner under exposed oak beams" width="670" height="1000" loading="lazy"><figcaption><b>Cotswold stone fireplace</b>A bespoke one-off feature</figcaption></figure>
+  <figure><img src="img/cotswold-stone-tile-roof.jpg" alt="Close-up of a valley on a Cotswold stone tile roof" width="895" height="652" loading="lazy"><figcaption><b>Cotswold stone roof</b>Traditional tiles</figcaption></figure>
+  <figure><img src="img/apartment-redevelopment.jpg" alt="Bright redeveloped apartment with wooden floor, mezzanine stairs and orange pendant light" width="690" height="457" loading="lazy"><figcaption><b>Apartment redevelopment</b>Notting Hill, London</figcaption></figure>
+  <figure class="full"><img src="img/portal-frame-barn-conversion.jpg" alt="New steel roof frame built on top of an old concrete portal-framed farm building" width="1215" height="911" loading="lazy"><figcaption><b>Portal-framed barn</b>New steeper roof frame, Purton</figcaption></figure>
+ </div>
+ <div class="cases">
+  <div><h3>Bibury Barn Conversion</h3><p>A neglected barn turned into a contemporary home, with all but one crumbled pillar recreated in Cotswold stone.</p></div>
+  <div><h3>Upper Siddington</h3><p>A leaking felt roof replaced with a Scott Bader fibreglass system with a 25-year manufacturer guarantee.</p></div>
+  <div><h3>Cheltenham flats and shop</h3><p>Years of damp stopped with fibreglass-covered coping stones and parapets.</p></div>
+ </div>
+</div></section>
+
+<section id="about"><div class="wrap meet">
+ <div><p class="eyebrow">About us</p><h2>Not like other building and roofing companies</h2>
+  <p class="sub">We set up the business to build great buildings and roof structures of exceptional quality, and to show that a building company doesn't have to have a bad reputation.</p>
+  <blockquote>“I have thirty years experience in the building trade. I am an engineer at heart and so I build to the nearest millimetre (not the nearest inch!). All the onsite team are managed by me.”<cite>Erol Tanir, Director</cite></blockquote></div>
+ <ul class="values">
+  <li><b>Committed and passionate</b><span>Every project matters because it changes your home. Care, quality materials and guidance through the options.</span></li>
+  <li><b>Dependable and honest</b><span>Honesty is the only policy, with you, our contractors and our suppliers.</span></li>
+  <li><b>On schedule</b><span>We commit to finishing projects to the agreed schedule, to specification and to a high standard.</span></li>
+ </ul>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap grid">
+ <div><p class="eyebrow">Get a quote</p><h2>Tell us about your project</h2>
+  <ul><li><a href="tel:08001488008">0800 148 8008</a> <span>Freephone</span></li><li><a href="tel:+447771767743">07771 767743</a> <span>Mobile</span></li></ul>
+  <p class="mail"><a href="mailto:sales@crownconstructionsolutions.com">sales@crownconstructionsolutions.com</a></p>
+  <p class="addr">Crown Construction Solutions Ltd<br>10 Black Jack Street, Cirencester, Glos GL7 2AA<br>Mon to Fri, 9.00 to 17.00</p></div>
+ <form id="qf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>What do you need?<textarea name="msg" required placeholder="e.g. flat roof replacement, barn conversion"></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with your enquiry addressed to sales@crownconstructionsolutions.com, ready to send. Or call 0800 148 8008.</p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© Crown Construction Solutions Ltd, Cirencester. Company no. 09275727.</p><p>Concept preview prepared for Crown Construction Solutions by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p></div></footer>
+<nav class="dock" aria-label="Quick contact"><a class="btn btn-call" href="tel:08001488008">Call free</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var body='Name: '+f.elements['name'].value+'\nPhone: '+f.elements['phone'].value+'\n\n'+f.elements['msg'].value;
+location.href='mailto:sales@crownconstructionsolutions.com?subject='+encodeURIComponent('Project enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
