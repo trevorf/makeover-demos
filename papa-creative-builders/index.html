@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from Papa Creative Builders Ltd's own website:
+  logo.png                      https://papacreativebuilders.co.uk/themes/papa/themeImgs/largeLogo.png
+  hero-orangery-extension.jpg   https://papacreativebuilders.co.uk/sites/default/files/IMG_0407.JPG
+  stone-extension.jpg           https://papacreativebuilders.co.uk/sites/default/files/1A.JPG
+  bungalow-extension.jpg        https://papacreativebuilders.co.uk/sites/default/files/15_1.jpg
+  stone-portico.jpg             https://papacreativebuilders.co.uk/sites/default/files/P1010295.JPG
+  conservatory.jpg              https://papacreativebuilders.co.uk/sites/default/files/DSC00195.JPG
+  kitchen.jpg                   https://papacreativebuilders.co.uk/sites/default/files/DSCF3021.JPG
+  extension-floor-joists.jpg    https://papacreativebuilders.co.uk/sites/default/files/IMG_1508.JPG
+  cotswold-stone-walls.jpg      https://papacreativebuilders.co.uk/sites/default/files/5.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Papa Creative Builders – website concept</title>
+<meta name="description" content="Papa Creative Builders Ltd, family-run builders in Swindon for over 20 years: extensions, conservatories, new builds, refurbishments and general building work.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#221F1C;--dark:#1E1B19;--red:#C62B30;--redh:#DB3a3f;--stone:#F2ECE1;--stone2:#E4DACA;--muted:#5E5850;--line:rgba(34,31,28,.14);
+--fh:'Fraunces',Georgia,serif;--fb:'Inter',system-ui,sans-serif;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.65;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+.eyebrow{font-size:.76rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
+header.top{background:var(--dark);color:#fff;position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:96px}
+header.top a{text-decoration:none}
+.logo{height:76px;width:auto}
+nav.links{display:flex;gap:28px;font-size:.95rem;font-weight:500}
+nav.links a{opacity:.85}nav.links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 24px;border-radius:3px;font-weight:600;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:var(--fb)}
+.btn-call{background:var(--red);color:#fff}.btn-call:hover{background:var(--redh)}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.btn svg{width:20px;height:20px}
+.hero{position:relative;min-height:640px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:reveal 1.2s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,18,16,.86) 0%,rgba(20,18,16,.55) 48%,rgba(20,18,16,.1) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-top:96px;padding-bottom:80px;width:100%}
+.hero .eyebrow{color:#F3B9B0}
+.hero h1{font-size:clamp(2.6rem,5vw,4.3rem);max-width:12em}
+.hero p.lead{font-size:1.15rem;max-width:31em;margin:20px 0 28px;opacity:.92}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+@keyframes reveal{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.strip{background:var(--stone)}
+.strip ul{list-style:none;margin:0 auto;padding:22px 24px;max-width:var(--max);display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.strip li{font-weight:600;line-height:1.3;padding-left:16px;border-left:3px solid var(--red)}
+.strip li span{display:block;font-weight:400;font-size:.88rem;color:var(--muted)}
+section{padding:96px 0}
+h2{font-size:clamp(2.1rem,3.6vw,3rem)}
+.sub{color:var(--muted);max-width:36em;margin:14px 0 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+.card{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:260px;flex:none;object-fit:cover}
+.card div{padding:24px 24px 28px}
+.card h3{font-size:1.55rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+.also{margin-top:28px;padding:20px 24px;background:var(--stone);border-radius:4px}
+.also b{font-family:var(--fh);font-size:1.15rem}
+.work{background:var(--stone)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px;margin-top:40px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:3px;background:var(--stone2)}
+.gallery .big{grid-column:span 2;grid-row:span 2}
+.gallery .wide{grid-column:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;color:#fff;font-size:.86rem;line-height:1.35;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.gallery figcaption b{display:block;font-family:var(--fh);font-size:1.15rem}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px;margin-top:52px;padding-top:36px;border-top:1px solid var(--line)}
+.projects h3{font-size:1.25rem;margin-bottom:6px}
+.projects p{margin:0;color:var(--muted);font-size:.95rem}
+.why{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.why p{font-size:1.08rem}
+.points{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 32px}
+.points li{border-top:3px solid var(--red);padding-top:14px}
+.points b{display:block;font-family:var(--fh);font-size:1.3rem;margin-bottom:4px}
+.points span{color:var(--muted)}
+.quotes{background:var(--dark);color:#fff}
+.quotes .eyebrow{color:#F3B9B0}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+blockquote{margin:0;padding:28px;background:rgba(255,255,255,.06);border-radius:4px;border-top:3px solid var(--red)}
+blockquote p{margin:0 0 16px;font-size:1.02rem;opacity:.92}
+blockquote cite{font-style:normal;font-weight:600;font-size:.92rem;opacity:.8}
+.contact .grid{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+.contact ul{list-style:none;padding:0;margin:24px 0}
+.contact li{font-size:1.7rem;font-family:var(--fh);font-weight:700;margin:6px 0}
+.contact li a{text-decoration:none}
+.contact li span{font-family:var(--fb);font-weight:400;font-size:.9rem;color:var(--muted);margin-left:8px}
+.mail{font-size:1.05rem;margin:0 0 10px;word-break:break-all}
+.addr{color:var(--muted);margin:0}
+.area{margin-top:28px;padding:18px 20px;background:var(--stone);border-radius:4px;font-size:.98rem}
+form{display:grid;gap:14px;background:var(--stone);padding:30px;border-radius:4px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border:1.5px solid #CFC4B2;border-radius:3px;width:100%;background:#fff}
+textarea{min-height:130px;resize:vertical}
+.formnote{font-size:.88rem;color:var(--muted);margin:0}
+footer{background:var(--dark);color:#CFC8BE;font-size:.9rem;padding:30px 0 110px}
+footer p{margin:0 0 6px}
+.dock{display:none}
+@media (max-width:900px){
+ body{font-size:16px}
+ nav.links{display:none}
+ header.top .wrap{min-height:74px;padding:0 16px}.logo{height:58px}
+ header.top .btn-call span{display:none}header.top .btn-call{padding:0 14px}
+ .wrap{padding:0 16px}
+ .hero{min-height:560px}
+ .hero::after{background:linear-gradient(0deg,rgba(20,18,16,.9) 0%,rgba(20,18,16,.6) 55%,rgba(20,18,16,.2) 100%)}
+ .hero .wrap{padding-bottom:44px}
+ .strip ul{grid-template-columns:1fr 1fr;padding:18px 16px;gap:16px 12px}
+ section{padding:64px 0}
+ .cards,.qgrid,.projects{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+ .gallery figcaption{font-size:0;padding:24px 10px 8px}.gallery figcaption b{font-size:1rem}
+ .why,.contact .grid{grid-template-columns:1fr;gap:28px}
+ .points{grid-template-columns:1fr}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.14);z-index:30}
+ .dock .btn-line{color:var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){.hero>img{animation:none}.gallery img{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a href="#" aria-label="Papa Creative Builders home"><img class="logo" src="img/logo.png" alt="Papa Creative Builders Ltd" width="263" height="76"></a>
+ <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#quote">Contact</a></nav>
+ <a class="btn btn-call" href="tel:+441793778245"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>01793 778245</span></a>
+</div></header>
+<main>
+<div class="hero">
+ <img src="img/hero-orangery-extension.jpg" alt="Single-storey rear extension with two sets of white French doors and a tiled roof" width="1400" height="1050" fetchpriority="high">
+ <div class="wrap">
+  <p class="eyebrow">Family-run builders in Swindon</p>
+  <h1>Extensions, conservatories and new homes, built properly</h1>
+  <p class="lead">From design and planning approval through to the finished project, Papa Creative Builders offer a complete, bespoke building service across Swindon and the surrounding area. Free, fully detailed quotations. No hidden extras.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:+441793778245">Call 01793 778245</a><a class="btn btn-line" href="#quote">Get a free quote</a></div>
+ </div>
+</div>
+<div class="strip"><ul>
+ <li>20+ years<span>Trading in Swindon</span></li>
+ <li>Family run<span>Established local business</span></li>
+ <li>Free quotations<span>Fully detailed, no hidden extras</span></li>
+ <li>One project at a time<span>Your job gets our full attention</span></li>
+</ul></div>
+
+<section id="services"><div class="wrap">
+ <p class="eyebrow">What we do</p>
+ <h2>A complete building service</h2>
+ <p class="sub">We take your ideas through the design stage and planning approval, then on to construction and the completed project.</p>
+ <div class="cards">
+  <article class="card"><img src="img/stone-extension.jpg" alt="Single-storey reconstituted stone extension with white windows and French doors" width="1400" height="1050" loading="lazy"><div><h3>Extensions</h3><p>Add space and value to your home. Planned properly, an extension blends into the existing building instead of looking bolted on, with little loss of garden.</p></div></article>
+  <article class="card"><img src="img/conservatory.jpg" alt="Oak-effect conservatory on a brick dwarf wall at the back of a house" width="640" height="480" loading="lazy"><div><h3>Conservatories</h3><p>A cost-effective extra room with minimal loss of light. With heat-reflective glazing it can be used all year round, in any colour finish or a fully bespoke design.</p></div></article>
+  <article class="card"><img src="img/stone-portico.jpg" alt="Natural stone portico with columns over the front door of a stone house" width="640" height="480" loading="lazy"><div><h3>New builds</h3><p>Quality, individual properties designed and built to your requirements, with a total package from start to finish.</p></div></article>
+ </div>
+ <p class="also"><b>Also:</b> refurbishments, renovations, plastering and flooring, and all general building work, large or small.</p>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <p class="eyebrow">Recent projects</p>
+ <h2>Our work around Swindon</h2>
+ <div class="gallery">
+  <figure class="big"><img src="img/bungalow-extension.jpg" alt="Rendered bungalow rear extension with Bradstone walling and a new patio" width="1600" height="1200" loading="lazy"><figcaption><b>Bungalow extension</b>Bradstone walling with coloured render to match the house</figcaption></figure>
+  <figure><img src="img/kitchen.jpg" alt="Fitted wooden kitchen with dark granite worktops and island" width="640" height="480" loading="lazy"><figcaption><b>Finishing touches</b>Kitchen and interior work</figcaption></figure>
+  <figure><img src="img/extension-floor-joists.jpg" alt="Timber floor joists going in on a new brick extension" width="1400" height="1050" loading="lazy"><figcaption><b>Orangery extension</b>Under construction</figcaption></figure>
+  <figure class="wide"><img src="img/cotswold-stone-walls.jpg" alt="Natural Cotswold stone walls going up on a new house" width="1400" height="1050" loading="lazy"><figcaption><b>The Glen</b>New house in natural Cotswold stone</figcaption></figure>
+ </div>
+ <div class="projects">
+  <div><h3>Orangery extension with retaining wall</h3><p>A large orangery with a GRP flat roof and a contemporary anthracite aluminium lantern for extra light.</p></div>
+  <div><h3>Complete bungalow renovation</h3><p>A dated bungalow renovated with a large rear extension for kitchen, utility, dining room and garage.</p></div>
+  <div><h3>The Glen, new house</h3><p>Natural stone quarried in the Cotswolds, a weathered slate roof with mitred hips, lead dormers and underfloor heating on all three floors.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap why">
+ <div><p class="eyebrow">Why Papa Creative</p><h2>100% satisfaction, 100% of the time</h2><p class="sub">We work closely with our customers and form a real working relationship, so your project is finished to our high standards and your satisfaction.</p></div>
+ <ul class="points">
+  <li><b>One project at a time</b><span>That is how we have built our reputation for reliability and quality.</span></li>
+  <li><b>Design to completion</b><span>Help with design and planning approval, then the build itself.</span></li>
+  <li><b>Free, detailed quotes</b><span>Tailored to your project, large or small. No hidden extras.</span></li>
+  <li><b>Any size of job</b><span>The experience and infrastructure to handle projects of all sizes and complexity.</span></li>
+ </ul>
+</div></section>
+
+<section class="quotes" id="reviews"><div class="wrap">
+ <p class="eyebrow">What customers say</p>
+ <h2>Recommended by Swindon homeowners</h2>
+ <div class="qgrid">
+  <blockquote><p>“The extension you built for us was better than we imagined. You made us feel very relaxed about the whole project and you bent over backwards to make sure we were satisfied.”</p><cite>Mr &amp; Mrs Johnson, Swindon</cite></blockquote>
+  <blockquote><p>“The quality of the extension you built for us is a credit to your company and it’s wonderful to have the extra space for our children, especially at Christmas.”</p><cite>Alisa &amp; Oliver, Brinkworth</cite></blockquote>
+  <blockquote><p>“Our garage extension is just what we needed and looks absolutely fantastic. We certainly would not hesitate to recommend you and your company.”</p><cite>Mr &amp; Mrs Vinton, Wootton Bassett</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap grid">
+ <div><p class="eyebrow">Free quotation</p><h2>Tell us about your project</h2>
+  <ul><li><a href="tel:+441793778245">01793 778245</a> <span>Office</span></li><li><a href="tel:+447973692208">07973 692208</a> <span>Mobile</span></li></ul>
+  <p class="mail"><a href="mailto:info@papacreativebuilders.co.uk">info@papacreativebuilders.co.uk</a></p>
+  <p class="addr">Papa Creative Builders Ltd<br>The Glen, 31 Stone Lane, Lydiard Millicent, Swindon SN5 3LD</p>
+  <p class="area">Working across Swindon and the surrounding area, including Old Town, Wroughton, Royal Wootton Bassett and Brinkworth.</p></div>
+ <form id="qf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>What are you planning?<textarea name="msg" required placeholder="e.g. single-storey rear extension"></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with your enquiry addressed to info@papacreativebuilders.co.uk, ready to send. Or call 01793 778245.</p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© Papa Creative Builders Ltd, Lydiard Millicent, Swindon. Company no. 04485911.</p><p>Concept preview prepared for Papa Creative Builders by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p></div></footer>
+<nav class="dock" aria-label="Quick contact"><a class="btn btn-call" href="tel:+441793778245">Call now</a><a class="btn btn-line" href="#quote">Free quote</a></nav>
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var body='Name: '+f.elements['name'].value+'\nPhone: '+f.elements['phone'].value+'\n\n'+f.elements['msg'].value;
+location.href='mailto:info@papacreativebuilders.co.uk?subject='+encodeURIComponent('Building enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
