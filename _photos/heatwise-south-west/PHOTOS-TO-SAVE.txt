@@ -1,0 +1,13 @@
+Business: Heatwise (South West) Ltd
+Website: http://www.heatwisesouthwest.co.uk/
+Why: the site has no job photos, only small 210px stock-style images and slideshow banners. Ask the business for photos of their own installs, or save any you find.
+
+Logo (inside the header image, top-left):
+http://www.heatwisesouthwest.co.uk/img/top.png
+
+Images on the site (too small/stock to use, listed for reference):
+http://www.heatwisesouthwest.co.uk/img/services.jpg
+http://www.heatwisesouthwest.co.uk/img/index.jpg
+http://www.heatwisesouthwest.co.uk/img/about.jpg
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.
