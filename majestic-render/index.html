@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from Majestic Render Ltd's own website (https://www.renderandplaster.co.uk/wp-content/uploads/...):
+  logo.png                          2025/10/Render-and-Plaster-Logo-xl-2-1280x311.png
+  hero-rendered-house.jpg           2022/08/render-of-exterior-house-walls.jpg
+  rendered-house-conservatory.jpg   2022/08/rendering-of-exterior-walls.jpg
+  rendered-garden-wall-view.jpg     2022/08/render-of-property-walls-overlooking-hills.jpg
+  rendered-gable-end.jpg            2022/08/rendering-of-exterior-house-walls.jpg
+  rendered-pillar.jpg               2022/08/render-of-property-walls.jpg
+  plastered-skylight-ceiling.jpg    2022/08/plastering-walls-sky-light-ceiling-1.jpg
+  plastered-room-doorway.jpg        2022/08/plastering-walls-ceiling-orange-colour.jpg
+  plastered-alcoves.jpg             2022/08/plastering-shows-colour-of-dry-plaster-painted-ceiling.jpg
+  plastered-walls-ceiling.jpg       2022/08/plastering-house-wall.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Majestic Render Ltd – website concept</title>
+<meta name="description" content="Majestic Render Ltd, Highworth, Swindon: family-run rendering and plastering for domestic and commercial projects along the M4 corridor.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#22291F;--sage:#73886A;--saged:#5C7054;--stone:#F5F2EB;--sand:#E9E2D3;--muted:#5E655A;--line:rgba(34,41,31,.13);--max:1180px;--f:'Montserrat',system-ui,sans-serif;--s:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--f);font-size:16.5px;line-height:1.7;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1 em,h2 em{font-family:var(--s);font-style:italic;font-weight:600;color:var(--sage);letter-spacing:0}
+.eyebrow{font-size:.76rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--sage);margin:0 0 14px}
+header.top{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:92px}
+header.top a{text-decoration:none}
+.logo{height:64px;width:auto}
+nav.links{display:flex;gap:28px;font-weight:500;font-size:.94rem}
+nav.links a{color:var(--muted)}nav.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 24px;border-radius:4px;font-weight:600;text-decoration:none;font-size:.98rem;border:2px solid transparent;cursor:pointer;font-family:var(--f)}
+.btn-call{background:var(--sage);color:#fff}.btn-call:hover{background:var(--saged)}
+.btn-line{border-color:#fff;color:#fff;background:transparent}
+.btn-dark{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn svg{width:20px;height:20px}
+.hero{position:relative;min-height:640px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;animation:reveal 1.2s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,26,18,.05) 20%,rgba(20,26,18,.78) 100%)}
+@keyframes reveal{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:64px;width:100%}
+.hero .eyebrow{color:#DCE6D5}
+.hero h1{font-size:clamp(2.5rem,5vw,4.4rem);max-width:13em}
+.hero h1 em{color:#DCE6D5}
+.hero p.lead{font-size:1.12rem;max-width:34em;margin:18px 0 28px;color:#EEF1EA}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{background:var(--stone);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:26px 24px;max-width:var(--max);display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.facts b{display:block;font-size:1.02rem}
+.facts span{color:var(--muted);font-size:.9rem}
+section{padding:96px 0}
+h2{font-size:clamp(2rem,3.4vw,2.9rem)}
+.sub{color:var(--muted);max-width:38em;margin:16px 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+.panel{background:var(--stone);overflow:hidden}
+.panel img{width:100%;height:340px;object-fit:cover}
+.panel .b{padding:30px 32px 34px}
+.panel h3{font-size:1.5rem;margin-bottom:8px}
+.panel p{margin:0 0 16px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{background:#fff;border:1px solid var(--line);padding:4px 13px;font-size:.88rem;font-weight:500}
+.how{background:var(--ink);color:#fff}
+.how .eyebrow{color:#A9BC9F}
+.how .sub{color:#BCC4B7}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.steps div{border-top:2px solid var(--sage);padding-top:18px}
+.steps h3{font-size:1.22rem;margin-bottom:6px}
+.steps p{margin:0;color:#BCC4B7}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;margin-top:44px}
+.gallery figure{margin:0;position:relative;overflow:hidden;background:var(--stone)}
+.gallery .tall{grid-row:span 2}
+.gallery .big{grid-column:span 2;grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.93);padding:3px 11px;font-size:.8rem;font-weight:600;letter-spacing:.04em}
+.reviews{background:var(--stone)}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+blockquote{margin:0;background:#fff;padding:30px;border-top:3px solid var(--sage)}
+blockquote h3{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin-bottom:10px}
+blockquote p{margin:0 0 16px;font-family:var(--s);font-size:1.4rem;line-height:1.35}
+blockquote cite{font-style:normal;font-weight:600;color:var(--muted);font-size:.92rem}
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:28px 0 0}
+.areas li{border:1px solid var(--line);padding:8px 18px;font-weight:500}
+.contact .grid{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+.contact ul.ph{list-style:none;padding:0;margin:24px 0}
+.contact .ph li{font-size:1.7rem;font-weight:600;margin:4px 0}
+.contact .ph li a{text-decoration:none}
+.contact .ph li span{font-weight:400;font-size:.9rem;color:var(--muted);margin-left:8px}
+.mail{font-size:1.05rem;margin:0 0 10px;word-break:break-all}
+.addr{color:var(--muted);margin:0}
+form{display:grid;gap:14px;background:var(--stone);padding:30px}
+label{font-weight:500;font-size:.94rem;display:grid;gap:6px}
+input,textarea,select{font:inherit;padding:12px 14px;border:1.5px solid #CFC8B8;border-radius:3px;width:100%;background:#fff}
+textarea{min-height:130px;resize:vertical}
+.formnote{font-size:.86rem;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;padding:28px 0 110px}
+footer p{margin:0 0 6px}
+.dock{display:none}
+@media (max-width:900px){
+ body{font-size:16px}
+ nav.links{display:none}
+ header.top .wrap{min-height:70px;padding:0 16px}.logo{height:42px}
+ header.top .btn-call span{display:none}header.top .btn-call{padding:0 14px}
+ .wrap{padding:0 16px}
+ .hero{min-height:600px}
+ .hero::after{background:linear-gradient(180deg,rgba(20,26,18,.15) 0%,rgba(20,26,18,.82) 45%,rgba(20,26,18,.88) 100%)}
+ .hero .wrap{padding-bottom:40px}
+ .facts ul{grid-template-columns:1fr 1fr;padding:20px 16px}
+ section{padding:64px 0}
+ .split,.steps,.rgrid,.contact .grid{grid-template-columns:1fr;gap:24px}
+ .panel img{height:240px}
+ .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+ .gallery .big{grid-row:span 1}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.12);z-index:30}
+}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none}.gallery img{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a href="#" aria-label="Majestic Render home"><img class="logo" src="img/logo.png" alt="Majestic Render Limited" width="334" height="64"></a>
+ <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#quote">Contact</a></nav>
+ <a class="btn btn-call" href="tel:+447789986682"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>07789 986682</span></a>
+</div></header>
+<main>
+<div class="hero">
+ <img src="img/hero-rendered-house.jpg" alt="Semi-detached house finished in smooth cream render with stone quoins" width="1000" height="1000" fetchpriority="high">
+ <div class="wrap">
+  <p class="eyebrow">Highworth · Swindon · M4 corridor</p>
+  <h1>Rendering &amp; plastering, <em>finished beautifully.</em></h1>
+  <p class="lead">A family-run business with over 30 years' experience in rendering and plastering, for domestic and commercial projects. All work guaranteed, and the site left clean and tidy.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:+447789986682">Call Richard 07789 986682</a><a class="btn btn-line" href="#quote">Get a free quote</a></div>
+ </div>
+</div>
+<div class="facts"><ul>
+ <li><b>30+ years</b><span>Family experience in the trade</span></li>
+ <li><b>Guaranteed</b><span>All work guaranteed</span></li>
+ <li><b>Clean &amp; tidy</b><span>Site cleared on completion</span></li>
+ <li><b>Top products</b><span>K-Rend, Weber, Parex, Fassa</span></li>
+</ul></div>
+
+<section id="services"><div class="wrap">
+ <p class="eyebrow">What we do</p>
+ <h2>Outside walls and inside rooms, <em>done properly</em></h2>
+ <p class="sub">Domestic and commercial projects, using high quality materials and modern techniques for a long-lasting, professional finish.</p>
+ <div class="split">
+  <article class="panel"><img src="img/rendered-house-conservatory.jpg" alt="Rear of a house rendered in cream with a white conservatory" width="750" height="1000" loading="lazy" style="object-position:center 35%"><div class="b"><h3>Rendering</h3><p>Modern renders give a smart, weatherproof and breathable finish to any external wall. We use only top quality, approved products.</p>
+   <ul class="chips"><li>K-Rend</li><li>Weber</li><li>Parex</li><li>Fassa</li><li>Houses &amp; extensions</li><li>Garden walls</li><li>Re-rendering</li></ul></div></article>
+  <article class="panel"><img src="img/plastered-skylight-ceiling.jpg" alt="Freshly plastered walls and ceiling around a roof lantern" width="1000" height="1000" loading="lazy"><div class="b"><h3>Plastering</h3><p>From new builds to full renovations, a flawless finish to your internal walls and ceilings, domestic or commercial.</p>
+   <ul class="chips"><li>Full wet-plaster finish</li><li>Dry-lining</li><li>Ceilings</li><li>Extensions</li><li>New builds</li><li>Renovations</li></ul></div></article>
+ </div>
+</div></section>
+
+<section class="how"><div class="wrap">
+ <p class="eyebrow">Booking in</p>
+ <h2>Secure your dates early</h2>
+ <p class="sub">Large jobs are booked several weeks in advance and smaller jobs usually a couple of weeks ahead.</p>
+ <div class="steps">
+  <div><h3>Plan ahead</h3><p>Plaster takes from a few days to a week to dry, so it pays to book in good time.</p></div>
+  <div><h3>Weather-aware</h3><p>Rendering has to work around the weather, so we agree dates that give the best finish.</p></div>
+  <div><h3>Left tidy</h3><p>Work to the highest standard, guaranteed, with the site cleaned and tidied when we finish.</p></div>
+ </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <p class="eyebrow">Recent work</p>
+ <h2>Some of our latest projects</h2>
+ <div class="gallery">
+  <figure class="big"><img src="img/rendered-garden-wall-view.jpg" alt="Newly rendered garden wall with pillars overlooking countryside" width="1000" height="1000" loading="lazy"><figcaption>Rendering</figcaption></figure>
+  <figure class="tall"><img src="img/rendered-gable-end.jpg" alt="Gable end of a house in cream render with stone quoins" width="750" height="1000" loading="lazy"><figcaption>Rendering</figcaption></figure>
+  <figure class="tall"><img src="img/plastered-alcoves.jpg" alt="Plastered room with built-in alcoves" width="750" height="1000" loading="lazy"><figcaption>Plastering</figcaption></figure>
+  <figure><img src="img/plastered-room-doorway.jpg" alt="Freshly plastered room with doorway through to a garden" width="1000" height="1000" loading="lazy"><figcaption>Plastering</figcaption></figure>
+  <figure><img src="img/rendered-pillar.jpg" alt="Close-up of a rendered wall pillar with a textured finish" width="750" height="1000" loading="lazy"><figcaption>Rendering</figcaption></figure>
+  <figure class="big" style="grid-row:span 1"><img src="img/plastered-walls-ceiling.jpg" alt="Plastered walls and ceiling in a kitchen extension" width="1000" height="1000" loading="lazy"><figcaption>Plastering</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+ <p class="eyebrow">Reviews</p>
+ <h2>What customers say</h2>
+ <div class="rgrid">
+  <blockquote><h3>Re-rendering &amp; plastering</h3><p>“Great price and great work, what more needs saying?!”</p><cite>Graham</cite></blockquote>
+  <blockquote><h3>Plastering 4 ceilings</h3><p>“Work was priced fairly and we were booked in very quickly. Completed in good time to a high standard. Would definitely use again.”</p><cite>Bryony</cite></blockquote>
+  <blockquote><h3>Kitchen wall plastering</h3><p>“Great job &amp; fitted in last minute.”</p><cite>Paul</cite></blockquote>
+ </div>
+</div></section>
+
+<section id="areas"><div class="wrap">
+ <p class="eyebrow">Where we work</p>
+ <h2>Based in North Wiltshire</h2>
+ <p class="sub">Our coverage area extends along the M4 corridor.</p>
+ <ul class="areas"><li>Swindon</li><li>Highworth</li><li>Wiltshire</li><li>Oxfordshire</li><li>Gloucestershire</li><li>Berkshire</li><li>Worcestershire</li></ul>
+</div></section>
+
+<section class="contact reviews" id="quote"><div class="wrap grid">
+ <div><p class="eyebrow">Contact</p><h2>Book in your work</h2>
+  <ul class="ph"><li><a href="tel:+447789986682">07789 986682</a> <span>Richard</span></li><li><a href="tel:+447584496438">07584 496438</a> <span>Dylan</span></li></ul>
+  <p class="mail"><a href="mailto:contact@renderandplaster.co.uk">contact@renderandplaster.co.uk</a></p>
+  <p class="addr">Majestic Render Ltd, Highworth, Swindon.<br>Covering Swindon, Wiltshire, Oxfordshire, Gloucestershire, Berkshire &amp; Worcestershire.</p></div>
+ <form id="qf" novalidate style="background:#fff">
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>Interested in<select name="interest"><option>Rendering</option><option>Plastering</option><option>Both rendering &amp; plastering</option><option>Other</option></select></label>
+  <label>About the job<textarea name="msg" required placeholder="e.g. re-render the back of the house and a garden wall"></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with your enquiry addressed to contact@renderandplaster.co.uk, ready to send. Or call Richard on 07789 986682.</p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© Majestic Render Ltd, Highworth, Swindon. Company no. 16477734.</p><p>Concept preview prepared for Majestic Render Ltd by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p></div></footer>
+<nav class="dock" aria-label="Quick contact"><a class="btn btn-call" href="tel:+447789986682">Call now</a><a class="btn btn-dark" href="#quote">Get a quote</a></nav>
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var body='Name: '+f.elements['name'].value+'\nPhone: '+f.elements['phone'].value+'\nInterested in: '+f.elements['interest'].value+'\n\n'+f.elements['msg'].value;
+location.href='mailto:contact@renderandplaster.co.uk?subject='+encodeURIComponent('Enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>

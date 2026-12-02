@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from Linear Plastering (Oxford) Ltd's own website (https://www.linearplastering.co.uk/wp-content/uploads/...):
+  logo.png                              2020/04/Logo.png (reflection cropped off)
+  hero-team-plastering-ceiling.jpg      2020/06/Plastering1.jpg
+  stone-and-render-new-homes.jpg        2020/06/Windrush1A.jpg
+  rendered-new-build-street.jpg         2020/06/Springfield1.jpg
+  rendered-garages.jpg                  2020/06/Tannery1.jpg
+  rendered-detached-new-build.jpg       2020/05/HarwellPlot1.jpg
+  plastered-loft-room.jpg               2020/05/Plastering2.jpg
+  skimming-wall.jpg                     2020/05/PLastering5.jpg
+  period-house-render.jpg               2020/06/Hamilton-9.jpeg
+  development-under-construction.jpg    2021/07/Oxford-Road-Kingston-Bagpuize-Exterior-1.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Linear Plastering (Oxford) Ltd – website concept</title>
+<meta name="description" content="Linear Plastering, Witney: plastering, dry lining, external render, floor screeds, partitioning and suspended ceilings for domestic and commercial projects across Oxfordshire.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16181B;--or:#F39A1E;--ord:#D9820B;--soft:#F4F4F2;--muted:#5D6166;--line:rgba(22,24,27,.12);--max:1200px;--f:'Archivo',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--f);font-size:17px;line-height:1.65;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:700;line-height:1.06;margin:0;letter-spacing:-.025em}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--or)}
+header.top{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:88px}
+header.top a{text-decoration:none}
+.logo{height:52px;width:auto}
+nav.links{display:flex;gap:28px;font-weight:500;font-size:.96rem}
+nav.links a{color:var(--muted)}nav.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 24px;border-radius:8px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:var(--f)}
+.btn-call{background:var(--or);color:var(--ink)}.btn-call:hover{background:var(--ord)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn svg{width:20px;height:20px}
+.hero{background:var(--ink);color:#fff;display:grid;grid-template-columns:6fr 5fr;min-height:600px}
+.hero .text{padding:84px 56px 84px max(24px,calc((100vw - var(--max))/2 + 24px));display:flex;flex-direction:column;justify-content:center}
+.hero .eyebrow{color:#B7BBC0}
+.hero h1{font-size:clamp(2.6rem,5vw,4.5rem);font-weight:800}
+.hero h1 span{color:var(--or)}
+.hero p.lead{font-size:1.14rem;color:#C9CDD1;max-width:31em;margin:20px 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:reveal 1.1s ease-out both}
+@keyframes reveal{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.facts{border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:28px 24px;max-width:var(--max);display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.facts b{display:block;font-size:1.05rem}
+.facts span{color:var(--muted);font-size:.92rem}
+section{padding:96px 0}
+h2{font-size:clamp(2.1rem,3.6vw,3.1rem)}
+.sub{color:var(--muted);max-width:38em;margin:16px 0 0}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:48px;border-radius:14px;overflow:hidden}
+.svc article{background:#fff;padding:30px 28px}
+.svc .n{font-weight:800;color:var(--or);font-size:.9rem;letter-spacing:.08em}
+.svc h3{font-size:1.32rem;margin:8px 0 8px}
+.svc p{margin:0;color:var(--muted);font-size:.98rem}
+.band{background:var(--soft)}
+.band .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.band img{width:100%;height:460px;object-fit:cover;border-radius:14px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.why h3{font-size:1.12rem;margin-bottom:4px;display:flex;gap:8px;align-items:center}
+.why h3::before{content:"";width:14px;height:3px;background:var(--or)}
+.why p{margin:0;color:var(--muted);font-size:.96rem}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px;margin-top:44px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:12px;background:var(--soft)}
+.gallery .wide{grid-column:span 2}
+.gallery .big{grid-column:span 2;grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:10px;bottom:10px;background:rgba(22,24,27,.85);color:#fff;border-radius:6px;padding:3px 10px;font-size:.82rem;font-weight:600}
+.reviews{background:var(--ink);color:#fff}
+.reviews .eyebrow{color:#B7BBC0}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+blockquote{margin:0;background:#22252A;border-radius:14px;padding:32px;border-left:4px solid var(--or)}
+blockquote h3{font-size:1.15rem;margin-bottom:10px}
+blockquote p{margin:0 0 16px;color:#D3D6DA}
+blockquote cite{font-style:normal;font-weight:600;color:#9EA3A9;font-size:.94rem}
+.contact .grid{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+.contact .ph{font-size:2rem;font-weight:800;margin:24px 0 8px}
+.contact .ph a{text-decoration:none}
+.mail{font-size:1.05rem;margin:0 0 14px;word-break:break-all}
+.addr{color:var(--muted);margin:0}
+form{display:grid;gap:14px;background:var(--soft);padding:30px;border-radius:14px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border:1.5px solid #CDD0D3;border-radius:8px;width:100%;background:#fff}
+textarea{min-height:130px;resize:vertical}
+.formnote{font-size:.88rem;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:28px 0 110px}
+footer p{margin:0 0 6px}
+.dock{display:none}
+@media (max-width:900px){
+ body{font-size:16px}
+ nav.links{display:none}
+ header.top .wrap{min-height:70px;padding:0 16px}.logo{height:34px}
+ header.top .btn-call span{display:none}header.top .btn-call{padding:0 14px}
+ .wrap{padding:0 16px}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero .pic{order:-1;aspect-ratio:4/3}
+ .hero .text{padding:36px 16px 48px}
+ .facts ul{grid-template-columns:1fr 1fr;padding:20px 16px}
+ section{padding:64px 0}
+ .svc,.band .grid,.why,.rgrid,.contact .grid{grid-template-columns:1fr;gap:24px}
+ .svc{gap:1px}
+ .band img{height:260px}
+ .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+ .gallery .big{grid-row:span 1}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.12);z-index:30}
+}
+@media (prefers-reduced-motion:reduce){.hero .pic img{animation:none}.gallery img{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a href="#" aria-label="Linear Plastering home"><img class="logo" src="img/logo.png" alt="Linear Plastering" width="267" height="52"></a>
+ <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#work">Projects</a><a href="#reviews">Clients</a><a href="#quote">Contact</a></nav>
+ <a class="btn btn-call" href="tel:+441993771613"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>01993 771 613</span></a>
+</div></header>
+<main>
+<div class="hero">
+ <div class="text">
+  <p class="eyebrow">Witney · Oxford · Oxfordshire</p>
+  <h1>Excellence in everything we do<span>.</span></h1>
+  <p class="lead">Interior and exterior finishing contractor: plastering, dry lining, render, screeds, partitions and ceilings, from a small domestic extension to a multi-phase housing development.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:+441993771613">Call 01993 771 613</a><a class="btn btn-ghost" href="#quote">Get a free quote</a></div>
+ </div>
+ <div class="pic"><img src="img/hero-team-plastering-ceiling.jpg" alt="Two Linear Plastering tradesmen in hi-vis plastering a ceiling" width="1024" height="768" fetchpriority="high"></div>
+</div>
+<div class="facts"><ul>
+ <li><b>30+ years</b><span>Experience in the field</span></li>
+ <li><b>Fully insured</b><span>Public, employers &amp; contract works</span></li>
+ <li><b>Large workforce</b><span>Most tradesmen 15+ years in</span></li>
+ <li><b>Safety first</b><span>Fully H&amp;S trained teams</span></li>
+</ul></div>
+
+<section id="services"><div class="wrap">
+ <p class="eyebrow">What we do</p>
+ <h2>One contractor for every finish</h2>
+ <p class="sub">Domestic and commercial work across Oxford and the Oxfordshire region, delivered on time and on budget.</p>
+ <div class="svc">
+  <article><span class="n">01</span><h3>Plastering &amp; dry lining</h3><p>Two-coat wet plastering, skim, traditional lime plaster and lath and plaster. All plasterboard and tile backer boards, dot and dab or mechanically fixed.</p></article>
+  <article><span class="n">02</span><h3>External render</h3><p>Sand and cement, Monocouche through-colour and lime render, in spray, float, scraped, mock Ashlar or pebbledash finishes, plus insulated render systems.</p></article>
+  <article><span class="n">03</span><h3>Floor screeds</h3><p>Anhydrite self-levelling liquid screeds and fibre-reinforced sand and cement screeds, with DPMs, radon barriers and insulation.</p></article>
+  <article><span class="n">04</span><h3>Partitioning</h3><p>Profiled metal partition systems: room-separating, double-track acoustic party walls, wall linings and Jumbo stud for extra height.</p></article>
+  <article><span class="n">05</span><h3>Suspended ceilings</h3><p>Suspended and acoustic plasterboard ceilings, fire encasements, and metal tile and grid systems for schools, offices and healthcare.</p></article>
+  <article><span class="n">06</span><h3>Cornices &amp; mouldings</h3><p>Standard coving to ornate custom cornices, arches and ceiling roses, matched from a sample or drawing by a fibrous plasterer with 30+ years' experience.</p></article>
+ </div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap grid">
+ <img src="img/stone-and-render-new-homes.jpg" alt="Pair of new stone and rendered homes on a completed development" width="1024" height="768" loading="lazy">
+ <div><p class="eyebrow">About Linear</p><h2>From one-off builds to multi-million pound contracts</h2>
+  <p class="sub">Founded as a plastering and dry lining firm in Witney, Linear has grown into one of the largest internal and external finishing contractors in Oxfordshire and the Home Counties, with repeat clients year after year.</p>
+  <div class="why">
+   <div><h3>Scalable</h3><p>No project too big or too small, each treated with the same care.</p></div>
+   <div><h3>Strong management</h3><p>Projects delivered on budget and to timescale.</p></div>
+   <div><h3>Fully insured</h3><p>Public and Employers Liability plus Contract Works cover.</p></div>
+   <div><h3>Also offered</h3><p>Acoustic and thermal insulation, damp mitigation and design.</p></div>
+  </div></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <p class="eyebrow">Projects</p>
+ <h2>Recent work</h2>
+ <div class="gallery">
+  <figure class="big"><img src="img/rendered-new-build-street.jpg" alt="Rendered new-build homes along a block-paved street" width="1024" height="768" loading="lazy"><figcaption>New-build render</figcaption></figure>
+  <figure class="wide"><img src="img/period-house-render.jpg" alt="Grand period house with a crisp white rendered facade" width="1024" height="768" loading="lazy"><figcaption>Period property</figcaption></figure>
+  <figure><img src="img/plastered-loft-room.jpg" alt="Loft room with freshly plastered sloping ceilings and roof windows" width="1024" height="768" loading="lazy"><figcaption>Plastering</figcaption></figure>
+  <figure><img src="img/skimming-wall.jpg" alt="Plasterer skimming a wall with a trowel" width="1024" height="768" loading="lazy"><figcaption>Skim</figcaption></figure>
+  <figure class="wide"><img src="img/rendered-garages.jpg" alt="Rendered homes and triple garage with block paving" width="1024" height="768" loading="lazy"><figcaption>External render</figcaption></figure>
+  <figure><img src="img/rendered-detached-new-build.jpg" alt="Detached rendered new-build house with slate roof" width="640" height="480" loading="lazy"><figcaption>New-build</figcaption></figure>
+  <figure><img src="img/development-under-construction.jpg" alt="Housing development under construction with scaffolding" width="1024" height="768" loading="lazy"><figcaption>Development</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+ <p class="eyebrow">Clients</p>
+ <h2>What our clients say</h2>
+ <div class="rgrid">
+  <blockquote><h3>Impressive quality and speed</h3><p>“Linear Plastering undertook the Plastering, Dry Lining, External Rendering and first floor screed packages on our 74 unit development in Witney. I was very impressed with the quality of workmanship and rate of delivery across the breadth of the project.”</p><cite>A Todirascu, Partner Construction</cite></blockquote>
+  <blockquote><h3>Helpful &amp; efficient</h3><p>“We have been dealing with Linear Plastering over the past 6 years and find them to be helpful and efficient in all their works… from refurbishments through to bespoke new builds.”</p><cite>D Hillsdon, Hillsdon Construction</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap grid">
+ <div><p class="eyebrow">Contact</p><h2>Tell us about your project</h2>
+  <p class="ph"><a href="tel:+441993771613">01993 771 613</a></p>
+  <p class="mail"><a href="mailto:info@linearplastering.co.uk">info@linearplastering.co.uk</a></p>
+  <p class="addr">Linear Plastering (Oxford) Ltd<br>Unit 1, West End Industrial Estate, Witney, Oxfordshire OX28 1UB<br>Serving Oxford, Oxfordshire, Berkshire, Gloucestershire and beyond.</p></div>
+ <form id="qf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Company (if any)<input name="company" autocomplete="organization"></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>About the project<textarea name="msg" required placeholder="e.g. plastering and screed package for 12 new homes in Witney"></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with your enquiry addressed to info@linearplastering.co.uk, ready to send. Or call 01993 771 613.</p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© Linear Plastering (Oxford) Ltd, Witney. Company no. 11674064.</p><p>Concept preview prepared for Linear Plastering by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p></div></footer>
+<nav class="dock" aria-label="Quick contact"><a class="btn btn-call" href="tel:+441993771613">Call now</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var body='Name: '+f.elements['name'].value+'\nCompany: '+f.elements['company'].value+'\nPhone: '+f.elements['phone'].value+'\n\n'+f.elements['msg'].value;
+location.href='mailto:info@linearplastering.co.uk?subject='+encodeURIComponent('Project enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
