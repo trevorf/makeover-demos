@@ -1,0 +1,8 @@
+Hickmans Electrical Engineers & Contractors Ltd (Wroughton, Swindon)
+Website: https://hickmanselectrical.co.uk/
+
+Logo: not captured (the site refuses downloads from the cloud run, HTTP 403); save the logo from the site header
+
+Photos: none on the site (badges only). Save 4-8 real job photos from the business (e.g. their Facebook/Google listing) if you can get them.
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

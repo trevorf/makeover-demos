@@ -1,0 +1,8 @@
+JJM Electrical Contractors Ltd (Malmesbury)
+Website: https://www.jjmelectrical.co.uk/
+
+Logo: https://www.jjmelectrical.co.uk/wp-content/uploads/2018/12/jjm-logo1.jpg
+
+Photos: none on the site (logo and one banner only). Save 4-8 real job photos if you can find them.
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

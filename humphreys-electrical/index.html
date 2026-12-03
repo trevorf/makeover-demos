@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from Humphreys Electrical Ltd's own website (https://www.humphreyselectrical.co.uk/wp-content/uploads/...):
+  logo.png                               2015/02/humphreys-logo.png (trimmed)
+  hero-farmhouse-kitchen-lighting.jpg    2016/07/Lea-Farmhouse-Kitchen-Lighting-System.jpg
+  pool-house-indoor-pool-lighting.jpg    2015/03/pindrup-3.jpg
+  pool-house-lounge.jpg                  2015/03/pindrup-2.jpg
+  grade1-led-stair-lighting.jpg          2016/07/Landsdown-Crescent-LED-Lighting-Stairs.jpg
+  garden-landscape-lighting.jpg          2016/07/Landsdown-Crescent-Garden-Lighting.jpg
+  boars-hill-house.jpg                   2016/07/Boars-Hill-Project-1.jpg
+  rectory-farm-oxfordshire.jpg           2016/07/Rectory-Farm-Oxfordshire.jpg
+  rako-scene-set-controls.jpg            2016/07/Lea-Farmhouse-Rako-Scene-Set-Controls.jpg
+  data-av-rack.jpg                       2016/07/Lea-Farmhouse-Data-Rack-Inc-Sonos-Amplifiers-for-Ceiling-Speakers-Data-Patch-Panel-and-Sky-Boxes.jpg
+  industrial-unit-lighting.jpg           2014/10/bell-fabrications-4.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Humphreys Electrical Ltd – website concept</title>
+<meta name="description" content="Humphreys Electrical, Watchfield near Swindon: NICEIC Approved electrical contractors since 1980 for homes, listed properties, commercial and industrial buildings.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0F1B2D;--navy:#13233B;--blue:#4F86E8;--blued:#2F66C9;--soft:#F3F6FA;--muted:#5A6577;--line:rgba(15,27,45,.12);--max:1200px;--f:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--f);font-size:17px;line-height:1.65;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.025em}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--blued);margin:0 0 14px}
+header.top{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:96px}
+header.top a{text-decoration:none}
+.logo{height:76px;width:auto}
+nav.links{display:flex;gap:28px;font-weight:600;font-size:.95rem}
+nav.links a{color:var(--muted)}nav.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:52px;padding:0 24px;border-radius:10px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:var(--blued)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-dark{background:var(--navy);color:#fff}
+.hero{position:relative;color:#fff;background:var(--navy);overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.8}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,27,45,.9) 0%,rgba(15,27,45,.62) 50%,rgba(15,27,45,.15) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-top:110px;padding-bottom:110px}
+.hero .eyebrow{color:#9EC0FF}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.1rem);max-width:15ch}
+.hero p.lead{font-size:1.18rem;max-width:44ch;color:rgba(255,255,255,.88);margin:22px 0 32px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.badges{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:38px;font-weight:600;font-size:.93rem;color:rgba(255,255,255,.86)}
+.badges span{display:flex;align-items:center;gap:8px}
+.badges span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+section{padding:92px 0}
+.sec-head{max-width:640px;margin-bottom:46px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.sec-head p{color:var(--muted);margin:16px 0 0;font-size:1.06rem}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{border:1px solid var(--line);border-radius:14px;padding:28px;background:#fff}
+.svc .ic{width:46px;height:46px;border-radius:12px;background:#E8F0FE;color:var(--blued);display:grid;place-items:center;margin-bottom:18px}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:1.2rem;margin-bottom:8px}
+.svc p{margin:0;color:var(--muted);font-size:.98rem}
+.why{background:var(--soft)}
+.why-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.why-grid img{width:100%;height:520px;object-fit:cover;border-radius:16px}
+.points{display:grid;gap:22px;margin-top:30px}
+.point h3{font-size:1.1rem;margin-bottom:4px}
+.point p{margin:0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.stat{background:#fff;border-radius:12px;padding:18px;border:1px solid var(--line)}
+.stat b{display:block;font-size:1.7rem;letter-spacing:-.02em;color:var(--blued)}
+.stat span{font-size:.88rem;color:var(--muted);font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+.gallery figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#dde3ec}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;font-size:.86rem;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(10,18,30,.82))}
+.g-wide{grid-column:span 2}.g-tall{grid-row:span 2}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.proj{border-top:3px solid var(--blue);padding-top:16px}
+.proj h3{font-size:1.08rem;margin-bottom:6px}
+.proj p{margin:0;color:var(--muted);font-size:.96rem}
+.testis{background:var(--navy);color:#fff}
+.testis .sec-head p{color:rgba(255,255,255,.75)}
+.testis .eyebrow{color:#9EC0FF}
+.t-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+blockquote{margin:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:28px}
+blockquote p{margin:0 0 16px;font-size:1.02rem;color:rgba(255,255,255,.92)}
+blockquote cite{font-style:normal;font-weight:700;color:#9EC0FF;font-size:.94rem}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.towns span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.93rem}
+.hours{border:1px solid var(--line);border-radius:14px;padding:26px}
+.hours h3{font-size:1.15rem;margin-bottom:12px}
+.hours dl{display:grid;grid-template-columns:1fr auto;gap:10px 20px;margin:0}
+.hours dt{color:var(--muted)}.hours dd{margin:0;font-weight:700}
+.contact{background:var(--soft)}
+.c-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:48px}
+.c-list{display:grid;gap:18px;margin-top:26px}
+.c-item{display:flex;gap:14px;align-items:flex-start}
+.c-item .ic{width:44px;height:44px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;flex:none}
+.c-item .ic svg{width:20px;height:20px}
+.c-item small{display:block;color:var(--muted);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em}
+.c-item a,.c-item span{font-weight:700;text-decoration:none;font-size:1.05rem}
+form{background:#fff;border-radius:16px;padding:30px;border:1px solid var(--line)}
+form h3{font-size:1.3rem;margin-bottom:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:13px 14px;border:1px solid rgba(15,27,45,.22);border-radius:10px;background:#fff;margin-bottom:14px}
+textarea{min-height:120px;resize:vertical}
+.form-note{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+footer{background:var(--ink);color:rgba(255,255,255,.78);padding:46px 0 0;font-size:.94rem}
+footer .f-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding-bottom:34px}
+footer b{color:#fff}
+footer a{color:#fff}
+.concept{background:#0A1220;color:rgba(255,255,255,.7);text-align:center;padding:16px 24px;font-size:.86rem}
+.concept a{color:#9EC0FF}
+.callbar{display:none}
+@media (max-width:960px){
+  nav.links{display:none}
+  .services{grid-template-columns:1fr 1fr}
+  .why-grid,.c-grid,.area-grid{grid-template-columns:1fr}
+  .why-grid img{height:360px}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+  .projects{grid-template-columns:1fr}
+  .t-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:68px}
+  .wrap{padding:0 18px}
+  header.top .wrap{min-height:76px}
+  .logo{height:58px}
+  .head-call{display:none}
+  .hero .wrap{padding-top:72px;padding-bottom:80px}
+  .hero::after{background:linear-gradient(180deg,rgba(15,27,45,.78),rgba(15,27,45,.9))}
+  .hero .ctas .btn{width:100%}
+  section{padding:68px 0}
+  .services{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .stat{padding:14px 10px}.stat b{font-size:1.35rem}
+  .gallery{grid-auto-rows:170px;gap:10px}
+  .g-wide{grid-column:span 2}
+  .row{grid-template-columns:1fr}
+  form{padding:22px}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;font-weight:800;text-decoration:none;color:#fff;background:var(--blue)}
+  .callbar a+a{background:var(--navy)}
+  .callbar svg{width:20px;height:20px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="Humphreys Electrical home"><img class="logo" src="img/logo.png" alt="Humphreys Electrical" width="383" height="150"></a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary head-call" href="tel:01793783964"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>01793 783964</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <img class="bg" src="img/hero-farmhouse-kitchen-lighting.jpg" alt="Farmhouse kitchen with a new lighting system installed by Humphreys Electrical" width="1207" height="905" fetchpriority="high">
+  <div class="wrap">
+    <p class="eyebrow">Electrical contractors · Watchfield, Swindon · since 1980</p>
+    <h1>Electrical engineering for homes, listed buildings and business.</h1>
+    <p class="lead">Design, installation and maintenance for domestic, commercial and industrial clients, with sympathetic designs for new, contemporary, listed and historic properties.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="tel:01793783964"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 01793 783964</a>
+      <a class="btn btn-ghost" href="#contact">Get a free quote</a>
+    </div>
+    <div class="badges"><span>NICEIC Approved Contractor</span><span>SafeContractor</span><span>Trading since 1980</span></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What we do</p>
+      <h2>Power, light and communications for any building.</h2>
+      <p>We specialise in the design, installation and maintenance of electrical systems, and make sure they work in a safe, effective and environmentally sound way.</p>
+    </div>
+    <div class="services">
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></div><h3>Domestic</h3><p>New builds and refurbishments, including inspection and assessment, lighting design, data, AV and smart controls for larger homes.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/></svg></div><h3>Commercial</h3><p>Complete design, installation and maintenance for offices, shops and retail premises.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21V9l6 4V9l6 4V5h8v16z"/></svg></div><h3>Industrial</h3><p>Design and installation packages for industrial units and factories.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Electrical contracting</h3><p>Bringing power, light and communications to your building, working with builders, architects and project managers, or directly with you.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M6 10v4M10 10v4"/></svg></div><h3>Standby power systems</h3><p>Standby power supplies for domestic, commercial and industrial buildings.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></div><h3>Energy efficiency</h3><p>Efficient products and energy-saving strategies to cut your carbon footprint and your bills.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="about">
+  <div class="wrap why-grid">
+    <img src="img/grade1-led-stair-lighting.jpg" alt="Recessed LED lighting on the stone staircase of a Grade I listed property" width="900" height="1600" loading="lazy">
+    <div>
+      <p class="eyebrow">Why choose Humphreys</p>
+      <h2>"To do an excellent job, every time."</h2>
+      <p style="color:var(--muted);margin:16px 0 0">Founded by Karl Humphreys in 1980, we've grown in size and reputation by caring about every job we deliver.</p>
+      <div class="points">
+        <div class="point"><h3>Quality, reliability and workmanship</h3><p>Clients tell us they value the quality of our work, our reliability and that we'll always go the extra mile.</p></div>
+        <div class="point"><h3>Advice and support</h3><p>From design and sourcing the right equipment to advice on any project, the service is first class from start to finish.</p></div>
+        <div class="point"><h3>Trained in-house</h3><p>Many of our team started with us as apprentices and chose to stay once qualified.</p></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1980</b><span>Trading since</span></div>
+        <div class="stat"><b>NICEIC</b><span>Approved Contractor</span></div>
+        <div class="stat"><b>Safe</b><span>Contractor accredited</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Recent work</p>
+      <h2>From Grade I listed homes to industrial units.</h2>
+    </div>
+    <div class="gallery">
+      <figure class="g-wide"><img src="img/boars-hill-house.jpg" alt="Large country house in Oxfordshire after a full electrical installation" width="1378" height="775" loading="lazy"><figcaption>Full electrical design &amp; installation, Oxfordshire</figcaption></figure>
+      <figure class="g-tall"><img src="img/garden-landscape-lighting.jpg" alt="Terraced garden with exterior landscape lighting" width="900" height="1600" loading="lazy"><figcaption>Exterior landscape lighting</figcaption></figure>
+      <figure class="g-tall"><img src="img/pool-house-indoor-pool-lighting.jpg" alt="Indoor swimming pool with scene-set lighting" width="640" height="480" loading="lazy"><figcaption>Pool house electrics, Gloucestershire</figcaption></figure>
+      <figure><img src="img/rako-scene-set-controls.jpg" alt="Rako scene-set lighting control modules on a wall" width="1203" height="903" loading="lazy"><figcaption>Rako scene-set controls</figcaption></figure>
+      <figure><img src="img/pool-house-lounge.jpg" alt="Pool house lounge with pendant and beam lighting" width="640" height="480" loading="lazy"><figcaption>Pool house lounge</figcaption></figure>
+      <figure class="g-wide"><img src="img/rectory-farm-oxfordshire.jpg" alt="Stone farmhouse under construction in Oxfordshire" width="1024" height="768" loading="lazy"><figcaption>Complete refurbishment, Oxfordshire</figcaption></figure>
+      <figure><img src="img/data-av-rack.jpg" alt="Data and AV rack with Sonos amplifiers and patch panel" width="1110" height="1481" loading="lazy"><figcaption>Cat 6 data &amp; AV rack</figcaption></figure>
+      <figure><img src="img/industrial-unit-lighting.jpg" alt="Industrial fabrication unit with new high-level lighting" width="640" height="480" loading="lazy"><figcaption>Industrial lighting</figcaption></figure>
+    </div>
+    <div class="projects">
+      <div class="proj"><h3>Grade I listed, five storeys · Bath</h3><p>Full design and refurbishment: low-energy LED lighting to the stone staircases, chandeliers, Cat 6 data and Wi-Fi throughout, AV and video door entry.</p></div>
+      <div class="proj"><h3>Farmhouse refurbishment · Wiltshire</h3><p>Rako scene-set lighting, 42-zone heating controls, data, AV and Sonos, fire detection, lightning protection, electric gates and alarm.</p></div>
+      <div class="proj"><h3>New pool house · Gloucestershire</h3><p>Outbuildings turned into an indoor pool and gym: scene-set lighting inside and out, new main power distribution, pool plant and heat pump wiring.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="testis">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What our clients say</p>
+      <h2>Trusted by builders and homeowners for decades.</h2>
+    </div>
+    <div class="t-grid">
+      <blockquote><p>"We have worked with Humphreys for over a decade. On all projects they have provided a dedicated team of operatives and staff, dealing with administrative, financial and technical input, in a professional and efficient manner allowing contracts to proceed smoothly towards completion."</p><cite>Antony Taylor, BIGGS</cite></blockquote>
+      <blockquote><p>"We have been working with Humphreys Electrical for over 8 years now and are always pleased with their timely completion of projects and exceptional service… I would recommend them to anyone who needs a reliable and knowledgeable electrical contractor."</p><cite>Matt Aitkenhead, Stonewood Builders Ltd</cite></blockquote>
+      <blockquote><p>"What makes Humphreys stand out from their competitors is a combination of their up to date technical knowledge, attention to detail, the personable and committed staff with a 'nothing is too much trouble' attitude and the efficiency of their administration."</p><cite>Tim Lawson, Property Pathfinder</cite></blockquote>
+      <blockquote><p>"Thank you for doing such a great wiring job, so important for us that we work with excellent sparks! Please thank Richard for his sterling wiring, great chap and easy to work with!"</p><cite>Jarvis Woolger, Phase Ltd</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap area-grid">
+    <div>
+      <p class="eyebrow">Where we work</p>
+      <h2 style="font-size:clamp(1.8rem,3.2vw,2.4rem)">Based in Watchfield, working across the region.</h2>
+      <p style="color:var(--muted)">From our base on the Shrivenham Hundred Business Park we work with homeowners, builders, architects and project managers across Wiltshire, Oxfordshire, Gloucestershire and Somerset.</p>
+      <div class="towns"><span>Swindon</span><span>Shrivenham</span><span>Wiltshire</span><span>Oxfordshire</span><span>Gloucestershire</span><span>Bath &amp; Somerset</span></div>
+    </div>
+    <div class="hours">
+      <h3>Opening hours</h3>
+      <dl><dt>Monday – Friday</dt><dd>8.00 – 18.00</dd><dt>Saturday – Sunday</dt><dd>Closed</dd></dl>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap c-grid">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2 style="font-size:clamp(1.9rem,3.4vw,2.6rem)">Tell us about your project.</h2>
+      <p style="color:var(--muted)">Domestic, commercial or industrial, we'll talk it through and send you a quote.</p>
+      <div class="c-list">
+        <div class="c-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><div><small>Phone</small><a href="tel:01793783964">01793 783964</a></div></div>
+        <div class="c-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div><div><small>Email</small><a href="mailto:sales@humphreyselectrical.co.uk">sales@humphreyselectrical.co.uk</a></div></div>
+        <div class="c-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Address</small><span>Unit 21, Shrivenham Hundred Business Park, Majors Road, Watchfield, Swindon SN6 8TZ</span></div></div>
+      </div>
+    </div>
+    <form id="quote" novalidate>
+      <h3>Request a free quote</h3>
+      <div class="row">
+        <div><label for="n">Name</label><input id="n" name="name" autocomplete="name" required></div>
+        <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <label for="t">Type of work</label>
+      <select id="t" name="type"><option>Domestic</option><option>Commercial</option><option>Industrial</option><option>Standby power</option><option>Energy efficiency</option><option>Something else</option></select>
+      <label for="m">About the project</label>
+      <textarea id="m" name="message" placeholder="Location, property type, what you need doing…"></textarea>
+      <button class="btn btn-dark" type="submit" style="width:100%">Open email to send</button>
+      <p class="form-note">This opens your email app with your details filled in, addressed to sales@humphreyselectrical.co.uk. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap f-grid">
+    <div><b>Humphreys Electrical Ltd</b><br>Unit 21, Shrivenham Hundred Business Park<br>Majors Road, Watchfield, Swindon SN6 8TZ</div>
+    <div><a href="tel:01793783964">01793 783964</a><br><a href="mailto:sales@humphreyselectrical.co.uk">sales@humphreyselectrical.co.uk</a><br>NICEIC Approved Contractor · SafeContractor</div>
+  </div>
+  <div class="concept">Concept preview prepared for Humphreys Electrical Ltd by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:01793783964"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call now</a>
+  <a href="#contact">Free quote</a>
+</div>
+
+<script>
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target,b='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\nType of work: '+f.type.value+'\n\n'+f.message.value;
+  location.href='mailto:sales@humphreyselectrical.co.uk?subject='+encodeURIComponent('Quote request – '+f.type.value)+'&body='+encodeURIComponent(b);
+});
+</script>
+</body>
+</html>

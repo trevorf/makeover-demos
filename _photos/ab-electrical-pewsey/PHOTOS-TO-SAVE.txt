@@ -1,0 +1,8 @@
+A B Electrical Pewsey Ltd (Pewsey)
+Website: https://www.abelectricalpewsey.co.uk/
+
+Logo: https://www.abelectricalpewsey.co.uk/wp-content/themes/abelectrical/img/logo.png
+
+Photos: none on the site (2 stock images only). Save 4-8 real job photos if you can find them (e.g. Facebook/Google listing).
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

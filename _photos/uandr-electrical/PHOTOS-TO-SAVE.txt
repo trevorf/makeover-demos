@@ -1,0 +1,8 @@
+U & R Electrical Ltd (Swindon)
+Website: https://www.uandrelectrical.co.uk/
+
+Logo: https://www.uandrelectrical.co.uk/img/u-and-r-electrical-company-logo.png
+
+Photos: none on the site (only two generic graphics). Their Instagram (u_and_r_electrical_ltd) may have job photos: save 4-8 here.
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.
