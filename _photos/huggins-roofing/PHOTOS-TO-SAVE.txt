@@ -1,0 +1,16 @@
+Business: Huggins Roofing & Building (Huggins Roofing and Building Limited), Denchworth, Wantage
+Website: http://www.hugginsroofing.co.uk
+Why: the site's host shows a "Please wait while your request is being verified" bot check to the run, so photos couldn't be downloaded automatically.
+Logo: no separate logo image (masthead: http://www.hugginsroofing.co.uk/images/masthead.jpg)
+Photos (620x330 project photos):
+http://www.hugginsroofing.co.uk/images/pro1.jpg
+http://www.hugginsroofing.co.uk/images/pro2.jpg
+http://www.hugginsroofing.co.uk/images/pro3.jpg
+http://www.hugginsroofing.co.uk/images/pro4.jpg
+http://www.hugginsroofing.co.uk/images/pro5.jpg
+http://www.hugginsroofing.co.uk/images/pro6.jpg
+http://www.hugginsroofing.co.uk/images/pro7.jpg
+http://www.hugginsroofing.co.uk/images/pro8.jpg
+(pro1.jpg to pro22.jpg exist; slides at /images/slide1.jpg to slide6.jpg)
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.
