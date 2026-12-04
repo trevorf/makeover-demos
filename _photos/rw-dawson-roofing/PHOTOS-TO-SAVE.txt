@@ -1,0 +1,7 @@
+Business: R.W. Dawson (Roofing Contractors) Ltd (Grove, Wantage)
+Website: http://www.rwdawsonroofing.co.uk
+Logo (text banner image): http://www.rwdawsonroofing.co.uk/wpimages/wp1b19910b_06.png
+Photos on their site: only one real roof photo (409x248): http://www.rwdawsonroofing.co.uk/wpimages/wp63c02586_06.png
+The site's Gallery page is empty, so a demo needs more job photos (e.g. from their Google Business Profile or Facebook page).
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.
