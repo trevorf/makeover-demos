@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn for Harrington Flat Roofing. Every photo and the logo come from the business's own website:
+  img/felt-roof-finished-mineral-finish.jpg     <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/08/Harrington-Roofing-5.jpg
+  img/torch-on-felt-roof-mineral-cap-sheet.jpg  <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/08/Harrington-Roofing-2.jpg
+  img/epdm-rubber-flat-roof-wiltshire.jpg       <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/08/Harrington-Roofing-1.jpg
+  img/new-flat-roof-joists-extension.jpg        <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/08/Harrington-Roofing-3.jpg
+  img/flat-roof-around-roof-lantern.jpg         <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/08/Harrington-Roofing-4.jpg
+  img/osb-roof-decking-before-felt.jpg          <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/08/Harrington-Roofing-6.jpg
+  img/old-gravel-flat-roof-before.jpg           <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/08/Harrington-Roofing-7.jpg
+  img/new-felt-flat-roof-after.jpg              <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/08/Harrington-Roofing-8.jpg
+  img/logo.png                                  <- https://harringtonflatroofing.co.uk/wp-content/uploads/2024/07/Harrington-Roofing-Logo.webp (trimmed, white made transparent)
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Harrington Flat Roofing Ltd – website concept</title>
+<meta name="description" content="Flat roofing specialists in Chippenham, Calne and across Wiltshire. Torch-on felt and EPDM rubber roofs, free quotes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16202a;--ink-2:#3c4853;--slate:#1d2a35;--slate-2:#24333f;
+  --green:#5f9e2f;--green-d:#4a7f22;--green-l:#eef5e7;--amber:#f2a33a;
+  --line:#e2e6ea;--paper:#f6f7f5;--white:#fff;
+  --fh:'Archivo',system-ui,sans-serif;--fb:'Figtree',system-ui,sans-serif;--max:1200px;--r:10px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.62;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--fh);line-height:1.08;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(1.9rem,5.4vw,2.9rem);font-weight:800}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--fh);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green-d);margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--amber);border-radius:2px}
+.lead{font-size:1.1rem;color:var(--ink-2);max-width:38em}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.logo{height:58px;width:auto}
+.nav{display:none}
+.top-call{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:10px 16px;font-size:.95rem;white-space:nowrap}
+.top-call svg{width:18px;height:18px}
+.top-call .num{display:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font-weight:600;font-size:1.05rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--amber);color:var(--ink)}
+.btn-call:hover{background:#f6b558}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-d)}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--slate);overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,24,32,.55) 0%,rgba(16,24,32,.78) 55%,rgba(16,24,32,.94) 100%)}
+.hero .wrap{position:relative;padding-top:64px;padding-bottom:56px;display:flex;flex-direction:column;gap:22px;min-height:560px;justify-content:flex-end}
+.hero .tag{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+.hero .tag b{color:var(--amber)}
+.hero h1{font-size:clamp(2.25rem,8.6vw,4.4rem);font-weight:800;max-width:14em}
+.hero h1 em{font-style:normal;color:#a6d67a}
+.hero p{margin:0;font-size:1.12rem;max-width:34em;color:rgba(255,255,255,.9)}
+.ctas{display:flex;flex-direction:column;gap:12px}
+.hero small{color:rgba(255,255,255,.75);font-size:.92rem}
+
+/* fact strip */
+.facts{background:var(--green);color:#fff}
+.facts ul{list-style:none;margin:0 auto;padding:22px 16px;max-width:var(--max);display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.facts li{display:flex;flex-direction:column;line-height:1.25}
+.facts b{font-family:var(--fh);font-size:1.6rem;font-weight:800}
+.facts span{font-size:.92rem;opacity:.95}
+
+section{padding:72px 0}
+
+/* services */
+.svc-head{display:grid;gap:18px;margin-bottom:36px}
+.svc-grid{display:grid;gap:16px}
+.svc{border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.svc img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.svc .body{padding:22px 22px 26px}
+.svc h3{font-size:1.35rem;font-weight:700;margin-bottom:8px}
+.svc p{margin:0;color:var(--ink-2)}
+.svc .g{display:inline-block;margin-top:14px;font-size:.85rem;font-weight:600;color:var(--green-d);background:var(--green-l);padding:4px 10px;border-radius:999px}
+.svc.noimg{background:var(--slate);color:#fff;border-color:var(--slate);justify-content:flex-end;min-height:220px;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 14px,transparent 14px 28px)}
+.svc.noimg p{color:rgba(255,255,255,.82)}
+.svc .ico{display:block;width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:16px}
+.extras{margin-top:22px;padding:20px 22px;border-radius:var(--r);background:var(--paper);color:var(--ink-2);font-size:.98rem}
+.extras b{color:var(--ink)}
+
+/* felt system */
+.system{background:var(--slate);color:#fff}
+.system .grid{display:grid;gap:40px;align-items:center}
+.system .eyebrow{color:#a6d67a}
+.system .lead{color:rgba(255,255,255,.82)}
+.layers{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;counter-reset:l}
+.layers li{counter-increment:l;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 18px;border-radius:var(--r);background:var(--slate-2);border:1px solid rgba(255,255,255,.08)}
+.layers li::before{content:counter(l);font-family:var(--fh);font-weight:800;font-size:1.2rem;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--amber);color:var(--ink)}
+.layers b{display:block;font-family:var(--fh);font-size:1.08rem}
+.layers span{color:rgba(255,255,255,.78);font-size:.96rem}
+.finishes{margin-top:18px;font-size:.95rem;color:rgba(255,255,255,.75)}
+.system figure{margin:0;border-radius:14px;overflow:hidden;position:relative}
+.system figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.system figcaption{position:absolute;left:12px;bottom:12px;background:rgba(16,24,32,.82);padding:6px 12px;border-radius:999px;font-size:.85rem}
+
+/* why */
+.why-grid{display:grid;gap:14px;margin-top:34px}
+.why{padding:24px;border-radius:var(--r);border:1px solid var(--line);background:#fff;position:relative}
+.why svg{width:34px;height:34px;color:var(--green);margin-bottom:12px}
+.why h3{font-size:1.18rem;font-weight:700;margin-bottom:6px}
+.why p{margin:0;color:var(--ink-2);font-size:.98rem}
+.notable{margin-top:26px;font-size:1rem;color:var(--ink-2);border-left:4px solid var(--amber);padding:6px 0 6px 18px;max-width:48em}
+
+/* before / after */
+.ba{background:var(--paper)}
+.ba-grid{display:grid;gap:14px;margin-top:32px}
+.ba figure{margin:0;position:relative}
+.ba figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);background:#ddd}
+.ba .pill{position:absolute;top:14px;left:14px;font-family:var(--fh);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.ba .before .pill{background:#fff;color:var(--ink)}
+.ba .after .pill{background:var(--green);color:#fff}
+.ba figcaption{padding:12px 2px 0;color:var(--ink-2);font-size:.95rem}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+.gallery figure{margin:0;border-radius:8px;overflow:hidden;position:relative;background:#ddd}
+.gallery img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(16,24,32,.85));color:#fff;font-size:.85rem;font-weight:500}
+.gallery .wide{grid-column:span 2}
+.gallery .wide img{aspect-ratio:16/9}
+.work-note{margin-top:18px;color:var(--ink-2);font-size:.98rem}
+
+/* reviews */
+.quotes{display:grid;gap:14px;margin-top:32px}
+blockquote{margin:0;padding:26px 24px 22px;border-radius:var(--r);background:var(--green-l);position:relative}
+blockquote::before{content:"\201C";font-family:Georgia,serif;font-size:4rem;line-height:1;color:var(--green);position:absolute;top:8px;left:18px;opacity:.5}
+blockquote p{margin:22px 0 0;font-size:1.08rem;font-weight:500}
+blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:.85rem;color:var(--ink-2)}
+.quotes .big{background:var(--slate);color:#fff}
+.quotes .big::before{color:var(--amber)}
+.quotes .big cite{color:rgba(255,255,255,.7)}
+
+/* area + hours */
+.area{background:var(--slate);color:#fff}
+.area .eyebrow{color:#a6d67a}
+.area .grid{display:grid;gap:36px}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.towns li{padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-weight:500}
+.towns li.hq{background:var(--amber);border-color:var(--amber);color:var(--ink);font-weight:600}
+.area p{color:rgba(255,255,255,.82)}
+.card{background:#fff;color:var(--ink);border-radius:14px;padding:26px 24px}
+.card h3{font-size:1.3rem;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.card h3 svg{width:24px;height:24px;color:var(--green)}
+.hours{width:100%;border-collapse:collapse;font-size:1rem}
+.hours td{padding:11px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr:last-child td{border-bottom:0}
+.closed{color:#8a949c}
+.addr{margin:18px 0 0;font-style:normal;color:var(--ink-2);font-size:.98rem}
+
+/* contact */
+.contact .grid{display:grid;gap:36px}
+.direct{display:grid;gap:12px;margin-top:26px}
+.direct a,.direct div{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;background:#fff}
+.direct a:hover{border-color:var(--green)}
+.direct svg{width:24px;height:24px;color:var(--green);flex:none}
+.direct small{display:block;color:var(--ink-2);font-size:.82rem}
+.direct strong{font-size:1.08rem;word-break:break-word}
+form{background:var(--paper);border-radius:14px;padding:24px 20px;display:grid;gap:14px}
+form h3{font-size:1.4rem}
+label{display:grid;gap:6px;font-weight:600;font-size:.94rem}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid #c9d0d6;border-radius:8px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green);border-color:var(--green)}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;gap:14px}
+form .btn{width:100%}
+.form-note{font-size:.88rem;color:var(--ink-2);margin:0}
+#formStatus{font-size:.95rem;margin:0;color:var(--green-d);font-weight:600}
+
+/* footer */
+footer{background:#0f171e;color:rgba(255,255,255,.75);padding:44px 0 28px;font-size:.94rem}
+footer .grid{display:grid;gap:22px}
+footer .flogo{background:#fff;border-radius:10px;padding:10px 14px;display:inline-block}
+footer .flogo img{height:48px;width:auto}
+footer a{color:#fff}
+footer .legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:.85rem}
+.concept{background:var(--amber);color:var(--ink);text-align:center;padding:12px 16px;font-size:.92rem;font-weight:500}
+.concept a{color:var(--ink);font-weight:700}
+
+/* mobile sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.callbar .btn{min-height:50px;font-size:1rem;padding:0 12px}
+body{padding-bottom:72px}
+
+@media (min-width:560px){
+  .ctas{flex-direction:row;flex-wrap:wrap}
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .svc-grid,.why-grid,.quotes,.ba-grid{grid-template-columns:1fr 1fr}
+  .row2{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .gallery .wide{grid-column:span 2}
+  .top-call .num{display:inline}
+}
+@media (min-width:900px){
+  .wrap{padding:0 32px}
+  .top .wrap{min-height:96px}
+  .logo{height:76px}
+  .nav{display:flex;gap:28px;font-weight:600;font-size:.98rem}
+  .nav a{text-decoration:none;color:var(--ink-2)}
+  .nav a:hover{color:var(--green-d)}
+  .hero .wrap{min-height:680px;padding-top:96px;padding-bottom:88px}
+  .hero-bg::after{background:linear-gradient(90deg,rgba(16,24,32,.92) 0%,rgba(16,24,32,.74) 45%,rgba(16,24,32,.15) 100%)}
+  section{padding:104px 0}
+  .svc-head{grid-template-columns:5fr 6fr;align-items:end}
+  .svc-grid{grid-template-columns:repeat(4,1fr)}
+  .system .grid{grid-template-columns:7fr 5fr;gap:72px}
+  .why-grid{grid-template-columns:repeat(3,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr);grid-auto-rows:270px;grid-auto-flow:dense}
+  .gallery img,.gallery .wide img{aspect-ratio:auto}
+  .gallery .tall{grid-row:span 2}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+  .quotes .big{grid-column:span 3;padding:40px 44px}
+  .quotes .big p{font-size:1.4rem;max-width:40em}
+  .area .grid{grid-template-columns:7fr 5fr;gap:72px;align-items:center}
+  .contact .grid{grid-template-columns:5fr 7fr;gap:64px}
+  form{padding:36px}
+  footer .grid{grid-template-columns:2fr 1fr 1fr}
+  .callbar{display:none}
+  body{padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="Harrington Flat Roofing home"><img class="logo" src="img/logo.png" alt="Harrington Flat Roofing" width="388" height="150"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a><a href="#why">Why us</a><a href="#work">Our work</a><a href="#area">Areas &amp; hours</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="top-call" href="tel:01249815545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span><span class="num">&nbsp;01249 815545</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-bg"><img src="img/felt-roof-finished-mineral-finish.jpg" alt="Newly finished torch-on felt flat roof with grey mineral cap sheet" width="1280" height="960" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="tag"><b>30+ years</b> flat roofing in Wiltshire</span>
+    <h1>Flat roofs done properly in <em>Chippenham, Calne</em> &amp; across Wiltshire</h1>
+    <p>Torch-on felt and EPDM rubber flat roofs, installed and repaired by Harrington Flat Roofing Specialists Ltd &ndash; felt work guaranteed for 20 years, rubber for 25.</p>
+    <div class="ctas">
+      <a class="btn btn-call" href="tel:01249815545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 01249 815545</a>
+      <a class="btn btn-ghost" href="#contact">Get a free quote</a>
+    </div>
+    <small>Members of the Confederation of Roofing Contractors &middot; £5 million public liability insurance</small>
+  </div>
+</section>
+
+<div class="facts">
+  <ul>
+    <li><b>30+ yrs</b><span>flat roofing experience</span></li>
+    <li><b>20 yrs</b><span>guarantee on felt work</span></li>
+    <li><b>25 yrs</b><span>guarantee on rubber work</span></li>
+    <li><b>Free</b><span>no-obligation quotes</span></li>
+  </ul>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div><span class="eyebrow">What we do</span><h2>Flat roofing specialists &ndash; and a bit more</h2></div>
+      <p class="lead">From a garden shed to a commercial warehouse, we fit the right system for the building. Our technicians are fully trained and fit every product to the manufacturer&rsquo;s recommended standards.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <img src="img/flat-roof-around-roof-lantern.jpg" alt="Flat roof on a house extension being finished around a roof lantern" width="1600" height="1200" loading="lazy">
+        <div class="body"><h3>Flat roofing</h3><p>Low-maintenance, relatively low-cost roofs for extensions, conversions and garages, using a traditional 3-layer torch-on felt system.</p><span class="g">Felt guaranteed 20 years</span></div>
+      </article>
+      <article class="svc">
+        <img src="img/epdm-rubber-flat-roof-wiltshire.jpg" alt="EPDM rubber membrane flat roof on a house overlooking fields" width="1280" height="960" loading="lazy">
+        <div class="body"><h3>Rubber (EPDM) roofing</h3><p>A full range of EPDM rubber roofing &ndash; installations and repairs. Durable, algae-resistant and low environmental impact.</p><span class="g">Rubber guaranteed 25 years</span></div>
+      </article>
+      <article class="svc">
+        <img src="img/felt-roof-finished-mineral-finish.jpg" alt="Mineral felt roof finished on a holiday park building" width="1280" height="960" loading="lazy">
+        <div class="body"><h3>Felt roofing</h3><p>Ideal for sheds, outbuildings and smaller projects where budget is a concern &ndash; neat, tough and good value.</p></div>
+      </article>
+      <article class="svc noimg">
+        <div class="body"><span class="ico" aria-hidden="true"></span><h3>Tiled roofing</h3><p>We supply and fit a broad range of natural slates and tiles to match your roof to the surrounding buildings, and repair existing tiled roofs.</p></div>
+      </article>
+    </div>
+    <p class="extras"><b>Also:</b> leadwork (lead flashing), fascias, and re-decking with 18mm plywood where needed. We mainly use Chesterfelt products, including Debotec Topguard, plus IKO &ndash; and we recommend the Resitrix single-ply membrane, which carries a 50-year manufacturer guarantee.</p>
+  </div>
+</section>
+
+<section class="system">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">How a Harrington felt roof is built</span>
+      <h2>Three layers, welded into one</h2>
+      <p class="lead">Laid on plywood decking, our torch-on system is heated as it&rsquo;s unrolled so all three layers bond together. On a good deck, a modern felt flat roof has an average lifespan of 20 years.</p>
+      <ol class="layers">
+        <li><div><b>Vapour control membrane</b><span>The base layer, laid on the plywood deck.</span></div></li>
+        <li><div><b>Reinforced underlay</b><span>A thin reinforced felt layer.</span></div></li>
+        <li><div><b>Cap sheet</b><span>The thicker top felt, its bitumen underside torched on while hot to weld the system together.</span></div></li>
+      </ol>
+      <p class="finishes">Finishes: plain black (ideal for solar reflective paint), mineral fleck in slate grey, green, brown or blue, walkway tiles or limestone chippings. Mineral edging comes as standard on every roof.</p>
+    </div>
+    <figure>
+      <img src="img/torch-on-felt-roof-mineral-cap-sheet.jpg" alt="Close view of a finished mineral felt cap sheet on a flat roof" width="840" height="1120" loading="lazy">
+      <figcaption>Finished mineral cap sheet</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <span class="eyebrow">Why choose Harrington</span>
+    <h2>A reputation built over 30 years</h2>
+    <div class="why-grid">
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><h3>Guaranteed work</h3><p>Felt work guaranteed for 20 years and rubber work for 25 years, plus manufacturer guarantees on high-performance felts.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.2 7 22l5-3 5 3-1.2-8.8"/></svg><h3>CRC members</h3><p>Approved members of the Confederation of Roofing Contractors, an association of reputable UK roofing contractors.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 15h3"/></svg><h3>Fully insured</h3><p>£5 million public liability insurance, and all work carried out to current Health &amp; Safety guidelines.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Clean, efficient, on time</h3><p>We aim to be clean and efficient, and to complete every job within the specified time.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M9 21v-6h6v6"/></svg><h3>Big or small</h3><p>Equally confident on large commercial buildings, historic buildings and small private homes.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Free quotes &amp; advice</h3><p>Not sure whether felt or rubber suits your roof? We&rsquo;ll advise on the right system and quote for free.</p></div>
+    </div>
+    <p class="notable">Past work includes the National Trust warehouse in Melksham and historic buildings on the Badminton Estates.</p>
+  </div>
+</section>
+
+<section class="ba" id="work">
+  <div class="wrap">
+    <span class="eyebrow">Before &amp; after</span>
+    <h2>Tired gravel roof to a fresh felt finish</h2>
+    <div class="ba-grid">
+      <figure class="before"><img src="img/old-gravel-flat-roof-before.jpg" alt="Worn flat roof with loose gravel and moss before replacement" width="1200" height="900" loading="lazy"><span class="pill">Before</span><figcaption>Worn, moss-covered gravel finish against a tiled roof.</figcaption></figure>
+      <figure class="after"><img src="img/new-felt-flat-roof-after.jpg" alt="The same flat roof re-covered with new mineral felt" width="1280" height="960" loading="lazy"><span class="pill">After</span><figcaption>Re-covered in new mineral felt, neatly dressed up to the tiles.</figcaption></figure>
+    </div>
+
+    <h3 style="font-size:1.5rem;margin-top:64px">Recent projects</h3>
+    <div class="gallery">
+      <figure class="wide"><img src="img/epdm-rubber-flat-roof-wiltshire.jpg" alt="Large EPDM rubber flat roof with a view across fields" width="1280" height="960" loading="lazy"><figcaption>EPDM rubber roof</figcaption></figure>
+      <figure class="tall"><img src="img/torch-on-felt-roof-mineral-cap-sheet.jpg" alt="Mineral felt roof on a country property with chimney" width="840" height="1120" loading="lazy"><figcaption>Torch-on felt, mineral finish</figcaption></figure>
+      <figure><img src="img/flat-roof-around-roof-lantern.jpg" alt="Flat roof being finished around a new aluminium roof lantern frame" width="1600" height="1200" loading="lazy"><figcaption>Roof around a lantern</figcaption></figure>
+      <figure><img src="img/new-flat-roof-joists-extension.jpg" alt="New timber joists for a flat roof on a house extension" width="1600" height="1200" loading="lazy"><figcaption>New joists for an extension</figcaption></figure>
+      <figure><img src="img/osb-roof-decking-before-felt.jpg" alt="Fresh roof decking boards ready for felting" width="900" height="1200" loading="lazy"><figcaption>New decking, ready for felt</figcaption></figure>
+      <figure class="wide"><img src="img/felt-roof-finished-mineral-finish.jpg" alt="Finished mineral felt roof on a long holiday park building" width="1280" height="960" loading="lazy"><figcaption>The same roof, felted and finished</figcaption></figure>
+    </div>
+    <p class="work-note">All photos are of Harrington Flat Roofing&rsquo;s own projects.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow">What our customers say</span>
+    <h2>Recommended by word of mouth</h2>
+    <div class="quotes">
+      <blockquote class="big"><p>May I thank you and your team for their prompt attention when our roof blew off just before the snows. Their quick response saved a great deal of damage to my property, as the next day 6 inches of snow fell.</p><cite>Customer testimonial</cite></blockquote>
+      <blockquote><p>Good price, good service we&rsquo;d definitely recommend and use again if needed</p><cite>Customer testimonial</cite></blockquote>
+      <blockquote><p>The work was carried out to a high standard with a very neat finish.</p><cite>Customer testimonial</cite></blockquote>
+      <blockquote><p>Kevin responded promptly to my request for a quote, and arrived on time.</p><cite>Customer testimonial</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Where we work</span>
+      <h2>Based in Calne, roofing across Wiltshire</h2>
+      <p class="lead" style="color:rgba(255,255,255,.82)">From our base in Calne we cover Chippenham, Bath and the wider Wiltshire area and the South West.</p>
+      <ul class="towns">
+        <li class="hq">Calne</li><li>Chippenham</li><li>Bath</li><li>Wiltshire</li><li>The South West</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Opening hours</h3>
+      <table class="hours">
+        <tr><td>Monday &ndash; Friday</td><td>8:00am &ndash; 5:30pm</td></tr>
+        <tr><td>Saturday</td><td class="closed">Closed</td></tr>
+        <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+      </table>
+      <address class="addr">31 Woodroffe Square, Calne, Wiltshire SN11 8PW</address>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Free quote</span>
+      <h2>Tell us about your roof</h2>
+      <p class="lead">Call for advice or a free estimate, or send us the details and we&rsquo;ll get back to you.</p>
+      <div class="direct">
+        <a href="tel:01249815545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Office</small><strong>01249 815545</strong></span></a>
+        <a href="tel:07815092383"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Mobile</small><strong>07815 092383</strong></span></a>
+        <a href="mailto:info@harringtonflatroofing.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>Email</small><strong>info@harringtonflatroofing.co.uk</strong></span></a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Address</small><strong>31 Woodroffe Square, Calne, SN11 8PW</strong></span></div>
+      </div>
+    </div>
+    <form id="quoteForm" novalidate>
+      <h3>Request a free quote</h3>
+      <div class="row2">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="row2">
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>Town or postcode<input name="where" autocomplete="postal-code"></label>
+      </div>
+      <label>What do you need?
+        <select name="job">
+          <option>New flat roof</option><option>Flat roof repair</option><option>Rubber (EPDM) roof</option><option>Felt roof (shed / outbuilding)</option><option>Tiled roof</option><option>Leadwork / fascias</option><option>Not sure &ndash; need advice</option>
+        </select>
+      </label>
+      <label>Details<textarea name="msg" placeholder="Roof size, what's wrong, access, best time to call&hellip;"></textarea></label>
+      <button class="btn btn-green" type="submit">Prepare my quote email</button>
+      <p id="formStatus" role="status" aria-live="polite"></p>
+      <p class="form-note">This opens your email app with a message to info@harringtonflatroofing.co.uk &ndash; just press send. Prefer to talk? Call 01249 815545.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="flogo"><img src="img/logo.png" alt="Harrington Flat Roofing" width="388" height="150" loading="lazy"></span>
+        <p>Flat roofing specialists serving Chippenham, Calne, Bath and Wiltshire for over 30 years.</p>
+      </div>
+      <div><strong style="color:#fff">Contact</strong><br><a href="tel:01249815545">01249 815545</a><br><a href="mailto:info@harringtonflatroofing.co.uk">info@harringtonflatroofing.co.uk</a><br>31 Woodroffe Square, Calne SN11 8PW</div>
+      <div><strong style="color:#fff">Hours</strong><br>Mon&ndash;Fri 8:00am&ndash;5:30pm<br>Sat&ndash;Sun closed</div>
+    </div>
+    <p class="legal">Harrington Flat Roofing Specialist Limited &middot; Registered in England &amp; Wales, company no. 06440246</p>
+  </div>
+</footer>
+<div class="concept">Concept preview prepared for Harrington Flat Roofing by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+
+<div class="callbar">
+  <a class="btn btn-green" href="tel:01249815545">Call now</a>
+  <a class="btn btn-call" href="#contact">Free quote</a>
+</div>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target,s=document.getElementById('formStatus');
+  if(!f.name.value.trim()||!f.phone.value.trim()){s.style.color='#b3261e';s.textContent='Please add your name and phone number.';return;}
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\nEmail: '+f.email.value+'\nTown/postcode: '+f.where.value+'\nJob: '+f.job.value+'\n\n'+f.msg.value;
+  location.href='mailto:info@harringtonflatroofing.co.uk?subject='+encodeURIComponent('Quote request – '+f.job.value)+'&body='+encodeURIComponent(body);
+  s.style.color='';s.textContent='Your email app should now open with the message ready. Please press send there. Nothing has been sent yet.';
+});
+</script>
+</body>
+</html>
