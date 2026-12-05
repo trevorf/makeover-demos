@@ -1,0 +1,19 @@
+Business: Down to Earth Garden Maintenance Ltd
+Website: http://www.downtoearthltd.co.uk/
+
+The site only has small (380px) versions of its photos, too small for a good demo. Ask Gordon for larger originals, or save the largest you can find.
+
+Logo (text banner, a new wordmark can be used instead):
+http://www.downtoearthltd.co.uk/Graphics/TitleText2a.gif
+
+Photos:
+http://www.downtoearthltd.co.uk/Portfolio/Driveways/52%20brookfield%20drive%20380px.jpg
+http://www.downtoearthltd.co.uk/Portfolio/Driveways/52%20brookfield%20front%20380px.jpg
+http://www.downtoearthltd.co.uk/Portfolio/Driveways/drive%20and%20edging%20380px.jpg
+http://www.downtoearthltd.co.uk/Portfolio/Driveways/edging2%20380px.jpg
+http://www.downtoearthltd.co.uk/Portfolio/Landscaping/BAXTER%20CLOSE%201%20380px.jpg
+http://www.downtoearthltd.co.uk/Portfolio/Landscaping/BAXTER%20CLOSE%205%20380px.jpg
+http://www.downtoearthltd.co.uk/Portfolio/Landscaping/fh%20380px.jpg
+http://www.downtoearthltd.co.uk/Portfolio/Landscaping/front%20step2%20380px.JPG
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn for Cotswold Garden Restoration Specialist Ltd. Every photo comes from the business's own website (dark letterbox bars cropped off):
+  img/evening-garden-lighting-seating.jpg     <- https://cgrestorationspecialist.co.uk/images/london.jpg
+  img/cedar-deck-country-house-lawn.jpg       <- https://cgrestorationspecialist.co.uk/images/cedardeck.jpg
+  img/circular-millboard-deck-hot-tub.jpg     <- https://cgrestorationspecialist.co.uk/images/millboarddeck.jpg
+  img/sandstone-patio-raised-lawn.jpg         <- https://cgrestorationspecialist.co.uk/images/desertsand.jpg
+  img/indian-sandstone-patio-cedar-fence.jpg  <- https://cgrestorationspecialist.co.uk/images/1.jpg
+  img/courtyard-patio-slatted-fence.jpg       <- https://cgrestorationspecialist.co.uk/images/courtyard.jpg
+  img/new-planting-bed-fence-lawn.jpg         <- https://cgrestorationspecialist.co.uk/images/planting.jpg
+  img/grey-porcelain-patio.jpg                <- https://cgrestorationspecialist.co.uk/images/porcelain2.jpg
+  img/circular-lawn-gravel-garden.jpg         <- https://cgrestorationspecialist.co.uk/images/turf.jpg
+  img/composite-deck-garden-seating.jpg       <- https://cgrestorationspecialist.co.uk/images/millboarddeck2.jpg
+  img/pergola-oak-bench-planting.jpg          <- https://cgrestorationspecialist.co.uk/images/2.jpg
+  img/porcelain-path-raised-planters.jpg      <- https://cgrestorationspecialist.co.uk/images/3.jpg
+  img/softwood-deck-balustrade.jpg            <- https://cgrestorationspecialist.co.uk/images/softwooddeck.jpg
+  img/curved-lawn-courtyard-aerial.jpg        <- https://cgrestorationspecialist.co.uk/images/gardenwood.jpg
+  The site's logo file (images/logo.png) is completely blank (fully transparent), so the name is set as text.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cotswold Garden Restoration Specialist Ltd – website concept</title>
+<meta name="description" content="Garden design and landscaping in Malmesbury and the Cotswold border: patios, decking, fencing, lawns, planting and full garden renovations by Harry, a landscaper on ITV's Love Your Garden.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1b231e;--ink-2:#4a554d;--forest:#1f3a2c;--forest-2:#284a38;--moss:#5e7d4a;
+  --sand:#d9b98a;--sand-d:#b8935d;--cream:#f7f3ea;--line:#e4ded0;--white:#fff;
+  --fh:'Fraunces',Georgia,serif;--fb:'Manrope',system-ui,sans-serif;--max:1200px;--r:14px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.65;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sand-d);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--fh);font-weight:600;line-height:1.1;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,5.6vw,3.1rem)}
+.eyebrow{display:block;font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);margin-bottom:12px}
+.lead{font-size:1.1rem;color:var(--ink-2);max-width:38em}
+.top{position:sticky;top:0;z-index:30;background:rgba(247,243,234,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;line-height:1.05;display:flex;flex-direction:column}
+.brand b{font-family:var(--fh);font-weight:600;font-size:1.28rem;color:var(--forest)}
+.brand small{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--moss);font-weight:700;margin-top:3px}
+.nav{display:none}
+.top-call{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:10px 16px;font-size:.95rem;white-space:nowrap}
+.top-call svg{width:18px;height:18px}
+.top-call .num{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;font-weight:700;font-size:1.03rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-sand{background:var(--sand);color:var(--forest)}
+.btn-sand:hover{background:#e3c69b}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-forest{background:var(--forest);color:#fff}
+.btn-forest:hover{background:var(--forest-2)}
+.hero{position:relative;color:#fff;background:var(--forest);overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,30,23,.35) 0%,rgba(18,30,23,.7) 55%,rgba(18,30,23,.93) 100%)}
+.hero .wrap{position:relative;padding-top:80px;padding-bottom:56px;display:flex;flex-direction:column;gap:20px;min-height:620px;justify-content:flex-end}
+.tv{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600}
+.tv svg{width:16px;height:16px;color:var(--sand)}
+.hero h1{font-size:clamp(2.5rem,9vw,4.8rem);max-width:12em}
+.hero h1 em{color:var(--sand);font-style:italic}
+.hero p{margin:0;font-size:1.12rem;max-width:34em;color:rgba(255,255,255,.9)}
+.ctas{display:flex;flex-direction:column;gap:12px}
+.hero small{color:rgba(255,255,255,.75);font-size:.92rem}
+.trust{background:var(--cream);border-bottom:1px solid var(--line)}
+.trust ul{list-style:none;margin:0 auto;padding:20px 16px;max-width:var(--max);display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+.trust li{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;font-weight:600;color:var(--forest);line-height:1.35}
+.trust svg{width:22px;height:22px;flex:none;color:var(--moss)}
+section{padding:76px 0}
+.svc-grid{display:grid;gap:16px;margin-top:34px}
+.svc{border-radius:var(--r);overflow:hidden;background:var(--cream);display:flex;flex-direction:column}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc .body{padding:20px 22px 24px}
+.svc h3{font-size:1.45rem;margin-bottom:6px;color:var(--forest)}
+.svc p{margin:0;color:var(--ink-2);font-size:.98rem}
+.also{margin-top:18px;color:var(--ink-2)}
+.also b{color:var(--ink)}
+.process{background:var(--forest);color:#fff}
+.process .eyebrow{color:var(--sand)}
+.process .lead{color:rgba(255,255,255,.82)}
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;padding:24px;border-radius:var(--r);background:var(--forest-2);border:1px solid rgba(255,255,255,.08)}
+.steps li::before{content:"0" counter(s);display:block;font-family:var(--fh);font-size:2.2rem;color:var(--sand);line-height:1;margin-bottom:12px}
+.steps h3{font-size:1.4rem;margin-bottom:6px}
+.steps p{margin:0;color:rgba(255,255,255,.8);font-size:.97rem}
+.about .grid{display:grid;gap:36px;align-items:center}
+.about figure{margin:0;position:relative}
+.about figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.about figcaption{position:absolute;left:14px;bottom:14px;right:14px;background:rgba(31,58,44,.9);color:#fff;padding:12px 16px;border-radius:10px;font-size:.9rem}
+.about figcaption b{color:var(--sand)}
+.about p{color:var(--ink-2)}
+.quote{margin:22px 0 0;padding:18px 20px;border-left:4px solid var(--sand);background:var(--cream);border-radius:0 10px 10px 0;font-family:var(--fh);font-size:1.15rem;color:var(--forest)}
+.work{background:var(--cream)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+.gallery figure{margin:0;overflow:hidden;border-radius:10px;position:relative}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);color:var(--forest);font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:999px}
+.gallery .big{grid-column:span 2}
+.gallery .big img{aspect-ratio:16/10}
+.crew .box{display:grid;gap:26px;padding:30px 24px;border-radius:var(--r);background:var(--forest);color:#fff;align-items:center}
+.crew .eyebrow{color:var(--sand)}
+.crew p{color:rgba(255,255,255,.85);margin:12px 0 0}
+.crew img{border-radius:10px;width:100%;aspect-ratio:16/10;object-fit:cover}
+.contact .grid{display:grid;gap:34px}
+.cards{display:grid;gap:10px;margin-top:24px}
+.cards a,.cards div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:12px;background:var(--cream);text-decoration:none}
+.cards svg{width:26px;height:26px;color:var(--moss);flex:none}
+.cards small{display:block;color:var(--ink-2);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+.cards strong{font-size:1.05rem;word-break:break-word;color:var(--forest)}
+form{background:var(--forest);color:#fff;border-radius:var(--r);padding:26px 22px;display:grid;gap:14px}
+form h3{font-size:1.7rem}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid transparent;border-radius:10px;width:100%;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.form-note{margin:0;font-size:.85rem;color:rgba(255,255,255,.75)}
+#formStatus{margin:0;font-weight:600;color:var(--sand)}
+footer{background:#14241b;color:rgba(255,255,255,.72);padding:44px 0 110px;font-size:.95rem}
+footer .grid{display:grid;gap:24px}
+footer a{color:#fff}
+footer .fname{font-family:var(--fh);font-size:1.35rem;color:#fff}
+footer .legal{margin-top:26px;font-size:.82rem;opacity:.7}
+.concept{background:#fff4c2;color:#4a3b00;text-align:center;font-size:.88rem;padding:10px 16px}
+.concept a{color:inherit;font-weight:700}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,36,27,.96)}
+.callbar .btn{min-height:50px;padding:0 10px}
+@media(min-width:700px){
+  .ctas{flex-direction:row}
+  .trust ul{grid-template-columns:repeat(4,1fr)}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .crew .box{grid-template-columns:1.1fr .9fr;padding:44px}
+}
+@media(min-width:1000px){
+  .nav{display:flex;gap:26px;font-size:.95rem;font-weight:600;color:var(--forest)}
+  .nav a{text-decoration:none}
+  .nav a:hover{color:var(--moss)}
+  .top-call .num{display:inline}
+  .brand b{font-size:1.45rem}
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .about .grid,.contact .grid{grid-template-columns:.9fr 1.1fr}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  footer{padding-bottom:44px}
+  footer .grid{grid-template-columns:2fr 1fr 1fr}
+  .callbar{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><b>Cotswold Garden Restoration</b><small>Garden design &amp; landscaping</small></a>
+    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#process">How it works</a><a href="#about">About Harry</a><a href="#work">Gallery</a><a href="#contact">Contact</a></nav>
+    <a class="top-call" href="tel:07889486434"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call<span class="num">&nbsp;07889 486 434</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="hero-bg"><img src="img/evening-garden-lighting-seating.jpg" alt="Garden lit up in the evening with built-in seating, lanterns and topiary" width="1400" height="791" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="tv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="m17 2-5 5-5-5"/></svg>As seen on ITV's Love Your Garden</span>
+    <h1>The garden of your dreams, <em>built to last</em></h1>
+    <p>Garden design, patios, decking, fencing, lawns and planting from Malmesbury on the Cotswold border. Over 20 years in horticulture and landscaping.</p>
+    <div class="ctas">
+      <a class="btn btn-sand" href="tel:07889486434"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call Harry 07889 486 434</a>
+      <a class="btn btn-ghost" href="#contact">Free consultation &amp; quote</a>
+    </div>
+    <small>Now booking garden design &amp; build for summer 2027</small>
+  </div>
+</section>
+
+<div class="trust"><ul>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Fully insured</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>Licensed waste carrier</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Enhanced DBS checked</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v6M12 22v-6M4.9 4.9l4.2 4.2M19.1 19.1l-4.2-4.2M2 12h6M22 12h-6"/></svg>20+ years' experience</li>
+</ul></div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">What I do</span>
+    <h2>Bespoke garden renovations</h2>
+    <p class="lead">From a tired back garden to a complete redesign: hard and soft landscaping, planned and built by the person you speak to.</p>
+    <div class="svc-grid">
+      <article class="svc"><img src="img/indian-sandstone-patio-cedar-fence.jpg" alt="Indian sandstone patio with cedar fencing and climbing plants" width="1400" height="840" loading="lazy"><div class="body"><h3>Patios</h3><p>Natural sandstone and porcelain patios, paths and seating areas, laid to last.</p></div></article>
+      <article class="svc"><img src="img/circular-millboard-deck-hot-tub.jpg" alt="Circular Millboard composite deck around a hot tub" width="1400" height="763" loading="lazy"><div class="body"><h3>Decking</h3><p>Composite, cedar and softwood decks, including curved and multi-level designs.</p></div></article>
+      <article class="svc"><img src="img/courtyard-patio-slatted-fence.jpg" alt="Courtyard patio with a slatted horizontal fence" width="1400" height="1400" loading="lazy"><div class="body"><h3>Fencing</h3><p>Slatted, horizontal and traditional fencing for privacy and a clean finish.</p></div></article>
+      <article class="svc"><img src="img/circular-lawn-gravel-garden.jpg" alt="Freshly laid circular lawn surrounded by gravel" width="1400" height="1215" loading="lazy"><div class="body"><h3>Lawns &amp; artificial grass</h3><p>New natural turf or low-maintenance artificial grass, with crisp edges.</p></div></article>
+      <article class="svc"><img src="img/new-planting-bed-fence-lawn.jpg" alt="New planting bed alongside fence and lawn" width="1400" height="1024" loading="lazy"><div class="body"><h3>Planting design</h3><p>Borders and planting plans chosen to suit your soil, light and how you use the garden.</p></div></article>
+      <article class="svc"><img src="img/cedar-deck-country-house-lawn.jpg" alt="Cedar deck and lawn behind a Cotswold stone house" width="1400" height="955" loading="lazy"><div class="body"><h3>Landscape design</h3><p>Photorealistic 3D renders, day and night, so you can see the garden before it's built.</p></div></article>
+    </div>
+    <p class="also"><b>Also:</b> garden clearances, aquatics, lighting plans and ongoing maintenance.</p>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <span class="eyebrow">How it works</span>
+    <h2>A proven four-stage process</h2>
+    <p class="lead">Every project follows the same steps, so you know exactly what happens next.</p>
+    <ol class="steps">
+      <li><h3>Consult</h3><p>A free consultation and quote, with an optional design (including 3D renders).</p></li>
+      <li><h3>Plan</h3><p>Materials, planting and timings agreed before work starts.</p></li>
+      <li><h3>Build</h3><p>Hard and soft landscaping built carefully, with waste removed properly.</p></li>
+      <li><h3>Maintain</h3><p>Ongoing care so your new garden keeps looking its best.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap grid">
+    <figure><img src="img/pergola-oak-bench-planting.jpg" alt="Pergola over an oak bench with planting" width="1049" height="1400" loading="lazy"><figcaption><b>Harry</b> &middot; landscape gardener on ITV's Love Your Garden with Alan Titchmarsh</figcaption></figure>
+    <div>
+      <span class="eyebrow">About Harry</span>
+      <h2>A passion for gardens, from the garden centre to TV</h2>
+      <p>Harry started in horticulture while studying at the University of Bath, working his way up at a local garden centre over seven years, from looking after plants to installing hard and soft landscaping at clients' homes.</p>
+      <p>After nine years in a previous partnership, he founded Cotswold Garden Restoration Specialist Ltd in 2025. His work has taken him onto ITV's <i>Love Your Garden</i> as a landscape gardener alongside Alan Titchmarsh and the team, and he sponsors local schools, colleges and universities with materials for their horticulture departments.</p>
+      <p class="quote">"My goal is total client satisfaction, and a garden that will last the test of time."</p>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <span class="eyebrow">Recent projects</span>
+    <h2>Gardens we've transformed</h2>
+    <div class="gallery">
+      <figure class="big"><img src="img/sandstone-patio-raised-lawn.jpg" alt="Sandstone patio with raised lawn and outdoor furniture" width="1400" height="920" loading="lazy"><figcaption>Sandstone patio &amp; raised lawn</figcaption></figure>
+      <figure><img src="img/grey-porcelain-patio.jpg" alt="Grey porcelain patio with dining set" width="1400" height="782" loading="lazy"><figcaption>Porcelain patio</figcaption></figure>
+      <figure><img src="img/porcelain-path-raised-planters.jpg" alt="Porcelain path beside raised planters" width="1049" height="1400" loading="lazy"><figcaption>Path &amp; planters</figcaption></figure>
+      <figure><img src="img/composite-deck-garden-seating.jpg" alt="Composite deck with hanging chair and seating" width="1400" height="782" loading="lazy"><figcaption>Composite deck</figcaption></figure>
+      <figure><img src="img/softwood-deck-balustrade.jpg" alt="Softwood deck with balustrade" width="1400" height="983" loading="lazy"><figcaption>Softwood deck</figcaption></figure>
+      <figure class="big"><img src="img/curved-lawn-courtyard-aerial.jpg" alt="Curved lawn and patio seen from above" width="1400" height="1162" loading="lazy"><figcaption>Curved lawn &amp; patio</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="crew">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <span class="eyebrow">Giving back</span>
+        <h2>The Feel Good Garden Crew</h2>
+        <p>Harry teamed up with Matt Leigh of Matt Leigh Gardens and Jamie to transform outdoor spaces for free for people who need a bit of help, with the support of generous suppliers and sponsors. Episodes so far include a sensory garden for a children's home in Exmouth and rescuing a Malmesbury couple's garden after cowboy builders.</p>
+      </div>
+      <img src="img/indian-sandstone-patio-cedar-fence.jpg" alt="Finished patio and planting" width="1400" height="840" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Get in touch</span>
+      <h2>Book a free consultation</h2>
+      <p class="lead">Tell Harry about your garden and what you'd love it to be.</p>
+      <div class="cards">
+        <a href="tel:07889486434"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Harry</small><strong>07889 486 434</strong></span></a>
+        <a href="mailto:info@cgrestorationspecialist.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>Email</small><strong>info@cgrestorationspecialist.co.uk</strong></span></a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Based in</small><strong>Malmesbury, Wiltshire SN16</strong></span></div>
+      </div>
+    </div>
+    <form id="quoteForm" novalidate>
+      <h3>Request a free quote</h3>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Town / postcode<input name="where"></label>
+      <label>What are you after?
+        <select name="job"><option>Full garden renovation</option><option>Patio</option><option>Decking</option><option>Fencing</option><option>Lawn / artificial grass</option><option>Planting design</option><option>Garden design with 3D render</option><option>Garden clearance</option><option>Something else</option></select>
+      </label>
+      <label>Tell us about your garden<textarea name="msg" placeholder="Size, what's there now, what you'd love&hellip;"></textarea></label>
+      <button class="btn btn-sand" type="submit">Prepare my quote email</button>
+      <p id="formStatus" role="status" aria-live="polite"></p>
+      <p class="form-note">This opens your email app with a message to info@cgrestorationspecialist.co.uk &ndash; just press send. Prefer to talk? Call Harry on 07889 486 434.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><span class="fname">Cotswold Garden Restoration Specialist Ltd</span><p>Garden design and landscaping on the Cotswold border. Fully insured, licensed waste carrier, Enhanced DBS checked.</p></div>
+      <div><strong style="color:#fff">Contact</strong><br><a href="tel:07889486434">07889 486 434</a><br><a href="mailto:info@cgrestorationspecialist.co.uk">info@cgrestorationspecialist.co.uk</a></div>
+      <div><strong style="color:#fff">Address</strong><br>68 Wheeler Way<br>Malmesbury, Wiltshire<br>SN16 9GD</div>
+    </div>
+    <p class="legal">Cotswold Garden Restoration Specialist Ltd &middot; Registered in England &amp; Wales, company no. 16312342</p>
+  </div>
+</footer>
+<div class="concept">Concept preview prepared for Cotswold Garden Restoration Specialist by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+
+<div class="callbar">
+  <a class="btn btn-sand" href="tel:07889486434">Call Harry</a>
+  <a class="btn btn-ghost" href="#contact">Free quote</a>
+</div>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target,s=document.getElementById('formStatus');
+  if(!f.name.value.trim()||!f.phone.value.trim()){s.style.color='#ffb4a8';s.textContent='Please add your name and phone number.';return;}
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\nEmail: '+f.email.value+'\nTown/postcode: '+f.where.value+'\nJob: '+f.job.value+'\n\n'+f.msg.value;
+  location.href='mailto:info@cgrestorationspecialist.co.uk?subject='+encodeURIComponent('Quote request – '+f.job.value)+'&body='+encodeURIComponent(body);
+  s.style.color='';s.textContent='Your email app should now open with the message ready. Please press send there. Nothing has been sent yet.';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn for T W Landscapes Ltd. Every photo and the logo come from the business's own website (twlandscapes.com); its stock backgrounds were not used:
+  img/boulder-water-feature-patio-lawn.jpg     <- https://twlandscapes.com/images/1213.jpg
+  img/rockery-steps-gravel-garden.jpg          <- https://twlandscapes.com/images/0162.jpg
+  img/new-build-rockery-gravel-path.jpg        <- https://twlandscapes.com/images/015%20(1).jpg
+  img/show-garden-pergola-stepping-stones.jpg  <- https://twlandscapes.com/images/007%20(1).jpg
+  img/new-build-landscaped-lawn.jpg            <- https://twlandscapes.com/images/019.jpg
+  img/sandstone-patio-new-turf.jpg             <- https://twlandscapes.com/images/030.jpg
+  img/patio-path-turf-fencing.jpg              <- https://twlandscapes.com/images/032.jpg
+  img/closeboard-fencing-planting.jpg          <- https://twlandscapes.com/images/0872.jpg
+  img/rockery-bed-marina.jpg                   <- https://twlandscapes.com/images/081.jpg
+  img/striped-new-lawn-turf.jpg                <- https://twlandscapes.com/images/128.jpg
+  img/lawn-and-planting-border.jpg             <- https://twlandscapes.com/images/123.jpg
+  img/show-home-garden-planting.jpg            <- https://twlandscapes.com/images/009.jpg
+  img/logo.png                                 <- https://twlandscapes.com/images/logo%20-%20dark%20green.png (trimmed, white made transparent)
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>T W Landscapes Ltd – website concept</title>
+<meta name="description" content="Landscaping, fencing, turf and public open space contractors based in Melksham, Wiltshire. 25+ years' experience, trade and domestic work welcome.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17231b;--ink-2:#4a5a4f;--forest:#14532d;--forest-d:#0f3f22;--forest-2:#1c6338;
+  --leaf:#3f9a4f;--leaf-l:#e9f4ea;--stone:#c9a46a;--stone-l:#f6f1e7;
+  --line:#e2e7e3;--paper:#f7f8f5;--white:#fff;
+  --fh:'Fraunces',Georgia,serif;--fb:'Work Sans',system-ui,sans-serif;--max:1200px;--r:12px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.62;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--stone);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--fh);line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,5.6vw,2.9rem);font-weight:700}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);margin-bottom:12px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--stone)}
+.lead{font-size:1.08rem;color:var(--ink-2);max-width:40em}
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:52px;width:52px}
+.brand span{display:flex;flex-direction:column;line-height:1.05}
+.brand b{font-family:var(--fh);font-size:1.3rem;color:var(--forest)}
+.brand small{font-size:.6rem;letter-spacing:.1em;white-space:nowrap;text-transform:uppercase;color:var(--ink-2)}
+.nav{display:none}
+.top-call{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:10px 16px;font-size:.95rem;white-space:nowrap}
+.top-call svg{width:18px;height:18px}
+.top-call .num{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font-weight:600;font-size:1.05rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--stone);color:var(--ink)}
+.btn-call:hover{background:#d6b37c}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-green{background:var(--forest);color:#fff}
+.btn-green:hover{background:var(--forest-d)}
+.hero{position:relative;color:#fff;background:var(--forest-d);overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,18,.35) 0%,rgba(10,30,18,.7) 55%,rgba(10,30,18,.93) 100%)}
+.hero .wrap{position:relative;padding-top:70px;padding-bottom:54px;display:flex;flex-direction:column;gap:20px;min-height:600px;justify-content:flex-end}
+.tag{display:inline-flex;align-self:flex-start;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+.tag b{color:#e8cf9f}
+.hero h1{font-size:clamp(2.4rem,9vw,4.6rem);font-weight:700;max-width:13em}
+.hero h1 em{color:#bfe3b6}
+.hero p{margin:0;font-size:1.1rem;max-width:36em;color:rgba(255,255,255,.9)}
+.ctas{display:flex;flex-direction:column;gap:12px}
+.hero small{color:rgba(255,255,255,.78);font-size:.92rem}
+.facts{background:var(--forest);color:#fff}
+.facts ul{list-style:none;margin:0 auto;padding:22px 16px;max-width:var(--max);display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.facts li{display:flex;flex-direction:column;line-height:1.2}
+.facts b{font-family:var(--fh);font-size:1.6rem}
+.facts span{font-size:.9rem;opacity:.92}
+section{padding:72px 0}
+.svc-grid{display:grid;gap:16px;margin-top:34px}
+.svc{border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc .body{padding:22px 22px 26px}
+.svc h3{font-size:1.4rem;margin-bottom:8px;color:var(--forest)}
+.svc p{margin:0;color:var(--ink-2)}
+.svc.plain{background:var(--stone-l);border-color:#ece2cf}
+.svc.plain .body{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.svc .k{display:block;font-family:var(--fh);font-size:2.4rem;color:var(--stone);line-height:1;margin-bottom:12px}
+.turf{background:var(--forest-d);color:#fff}
+.turf .grid{display:grid;gap:34px;align-items:center}
+.turf .eyebrow{color:#bfe3b6}
+.turf .lead{color:rgba(255,255,255,.84)}
+.ticks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.ticks li{display:flex;gap:12px;align-items:flex-start}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--leaf) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
+.turf figure{margin:0;border-radius:var(--r);overflow:hidden}
+.turf figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.why-grid{display:grid;gap:14px;margin-top:34px}
+.why{padding:24px;border-radius:var(--r);background:var(--paper)}
+.why svg{width:32px;height:32px;color:var(--leaf);margin-bottom:10px}
+.why h3{font-size:1.2rem;margin-bottom:6px}
+.why p{margin:0;color:var(--ink-2);font-size:.98rem}
+.accred{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.accred span{padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:.92rem;color:var(--forest)}
+.work{background:var(--paper)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:10px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:8px;bottom:8px;background:rgba(10,30,18,.8);color:#fff;font-size:.8rem;padding:4px 10px;border-radius:999px}
+.quotes{display:grid;gap:14px;margin-top:34px}
+blockquote{margin:0;padding:26px 24px;border-radius:var(--r);border:1px solid var(--line);background:#fff;position:relative}
+blockquote::before{content:"\201C";font-family:var(--fh);font-size:4rem;line-height:1;color:var(--stone);position:absolute;top:8px;right:18px}
+blockquote p{margin:0 0 12px;font-family:var(--fh);font-size:1.18rem;line-height:1.4}
+blockquote cite{font-style:normal;color:var(--ink-2);font-size:.92rem;font-weight:600}
+.contact{background:var(--forest-d);color:#fff}
+.contact .grid{display:grid;gap:34px}
+.contact .eyebrow{color:#bfe3b6}
+.contact .lead{color:rgba(255,255,255,.84)}
+.cards{display:grid;gap:10px;margin-top:24px}
+.cards a,.cards div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:var(--r);background:var(--forest-2);text-decoration:none}
+.cards svg{width:26px;height:26px;color:#e8cf9f;flex:none}
+.cards small{display:block;color:rgba(255,255,255,.7);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em}
+.cards strong{font-size:1.04rem;word-break:break-word}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:24px;display:grid;gap:14px}
+form h3{font-size:1.6rem;color:var(--forest)}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid #cdd6cf;border-radius:10px;width:100%;background:#fff}
+textarea{min-height:110px;resize:vertical}
+.form-note{margin:0;font-size:.85rem;color:var(--ink-2)}
+#formStatus{margin:0;font-weight:600;color:var(--forest)}
+footer{background:#0b2615;color:rgba(255,255,255,.72);padding:44px 0 110px;font-size:.95rem}
+footer .grid{display:grid;gap:24px}
+footer a{color:#fff}
+footer .legal{margin-top:26px;font-size:.82rem;opacity:.7}
+.concept{background:#fff4c2;color:#4a3b00;text-align:center;font-size:.88rem;padding:10px 16px}
+.concept a{color:inherit;font-weight:600}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,38,21,.96)}
+.callbar .btn{min-height:50px;padding:0 10px}
+@media(min-width:700px){
+  .ctas{flex-direction:row}
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:1000px){
+  .nav{display:flex;gap:26px;font-size:.95rem}
+  .nav a{text-decoration:none;color:var(--ink-2)}
+  .nav a:hover{color:var(--forest)}
+  .top-call .num{display:inline}
+  .brand img{height:62px;width:62px}
+  .svc-grid{grid-template-columns:repeat(4,1fr)}
+  .why-grid{grid-template-columns:repeat(4,1fr)}
+  .turf .grid,.contact .grid{grid-template-columns:1.05fr .95fr}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  footer{padding-bottom:44px}
+  footer .grid{grid-template-columns:2fr 1fr 1fr}
+  .callbar{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/logo.png" alt="T W Landscapes" width="150" height="150"><span><b>TW Landscapes</b><small>Landscaping &middot; Fencing &middot; Turf</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#turf">Turf</a><a href="#about">About</a><a href="#work">Our work</a><a href="#contact">Contact</a></nav>
+    <a class="top-call" href="tel:01225700585"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call<span class="num">&nbsp;01225 700585</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="hero-bg"><img src="img/boulder-water-feature-patio-lawn.jpg" alt="Boulder water feature set in a curved sandstone patio and new lawn by T W Landscapes" width="1600" height="1200" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="tag">Melksham, Wiltshire &middot; <b>25+ years</b> experience</span>
+    <h1>Landscaping &amp; fencing, <em>from concept to completion</em></h1>
+    <p>Gardens, fencing, turf and public open spaces for homeowners, housebuilders and commercial sites across Wiltshire. Trade and domestic enquiries welcome.</p>
+    <div class="ctas">
+      <a class="btn btn-call" href="tel:01225700585"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 01225 700585</a>
+      <a class="btn btn-ghost" href="#contact">Get a free quote</a>
+    </div>
+    <small>BALI registered &middot; SMAS accredited &middot; Bowerhill, Melksham</small>
+  </div>
+</section>
+
+<div class="facts"><ul>
+  <li><b>25+ yrs</b><span>in the landscaping industry</span></li>
+  <li><b>BALI</b><span>registered contractor</span></li>
+  <li><b>Trade &amp; home</b><span>no job too large or small</span></li>
+  <li><b>Own turf</b><span>Wiltshire Turf Supplies</span></li>
+</ul></div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">Our services</span>
+    <h2>Everything outside, done properly</h2>
+    <p class="lead">From a private back garden to show homes on prestigious developments and the landscaping of industrial complexes, our trained crews handle design, build and maintenance.</p>
+    <div class="svc-grid">
+      <article class="svc">
+        <img src="img/rockery-steps-gravel-garden.jpg" alt="Stone rockery with timber steps and gravel garden" width="480" height="360" loading="lazy">
+        <div class="body"><h3>Landscaping</h3><p>Practical design help and construction for commercial and private gardens: patios, paths, rockeries, planting and lawns.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/closeboard-fencing-planting.jpg" alt="New closeboard fence with planting and hanging baskets" width="480" height="360" loading="lazy">
+        <div class="body"><h3>Fencing</h3><p>From simple timber fencing at a private home to high security fencing on industrial sites, every job treated with equal urgency.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/new-build-rockery-gravel-path.jpg" alt="Landscaped open space with rockery and gravel path on a new housing development" width="480" height="360" loading="lazy">
+        <div class="body"><h3>Public open space</h3><p>Turning awkward open space on residential developments into attractive green areas that support wildlife and residents.</p></div>
+      </article>
+      <article class="svc plain">
+        <div class="body"><span class="k">&#9728;</span><h3>Solar farms</h3><p>Landscaping and fencing around solar farms: screening for planning, grazing between panel rows and fencing to keep larger animals out.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="turf" id="turf">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Wiltshire Turf Supplies</span>
+      <h2>Quality seed-grown turf, cut daily</h2>
+      <p class="lead">Our turf division supplies good quality turf at competitive rates for any project, big or small.</p>
+      <ul class="ticks">
+        <li>Delivered to you, or collect it yourself</li>
+        <li>No minimum order</li>
+        <li>Turf cut daily so it arrives at its best</li>
+        <li>Ground preparation and laying service available</li>
+      </ul>
+    </div>
+    <figure><img src="img/striped-new-lawn-turf.jpg" alt="Freshly laid striped lawn" width="524" height="393" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow">Why TW Landscapes</span>
+    <h2>Built on recommendation</h2>
+    <p class="lead">So much of our work comes through recommendation, which says everything about the standard we work to. Let us create your own little corner of heaven.</p>
+    <div class="why-grid">
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V8M5 12c0-4 3-7 7-7s7 3 7 7"/><path d="M8 22h8"/></svg><h3>Concept to completion</h3><p>One team from design and layout through to the finished garden.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><h3>Fully trained</h3><p>Skilled, fully equipped crews for groundworks, turfing, planting, fencing and construction.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/></svg><h3>Trade &amp; housebuilders</h3><p>Show houses on prestigious developments and maintenance of industrial complexes.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 3l9 6.5V21H3z"/><path d="M9 21v-6h6v6"/></svg><h3>Homeowners too</h3><p>Every garden is unique, so every design is made for you and your property.</p></div>
+    </div>
+    <div class="accred"><span>BALI registered</span><span>SMAS accredited</span></div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <span class="eyebrow">Recent work</span>
+    <h2>Gardens, lawns &amp; fencing</h2>
+    <div class="gallery">
+      <figure><img src="img/show-garden-pergola-stepping-stones.jpg" alt="Garden with pergola, stepping stones and new lawn" width="480" height="360" loading="lazy"><figcaption>Pergola &amp; stepping stones</figcaption></figure>
+      <figure><img src="img/new-build-landscaped-lawn.jpg" alt="New build home with landscaped lawn and rockery" width="480" height="360" loading="lazy"><figcaption>New build landscaping</figcaption></figure>
+      <figure><img src="img/sandstone-patio-new-turf.jpg" alt="Sandstone patio with new turf" width="524" height="393" loading="lazy"><figcaption>Patio &amp; turf</figcaption></figure>
+      <figure><img src="img/patio-path-turf-fencing.jpg" alt="Patio path, turf and fencing in a new garden" width="480" height="360" loading="lazy"><figcaption>Path, lawn &amp; fence</figcaption></figure>
+      <figure><img src="img/rockery-bed-marina.jpg" alt="Rockery planting bed beside a marina" width="480" height="360" loading="lazy"><figcaption>Rockery bed</figcaption></figure>
+      <figure><img src="img/lawn-and-planting-border.jpg" alt="New lawn with planted border" width="524" height="393" loading="lazy"><figcaption>Lawn &amp; borders</figcaption></figure>
+      <figure><img src="img/show-home-garden-planting.jpg" alt="Show home garden with young tree and planting" width="480" height="360" loading="lazy"><figcaption>Show home garden</figcaption></figure>
+      <figure><img src="img/boulder-water-feature-patio-lawn.jpg" alt="Boulder water feature in a curved patio" width="1600" height="1200" loading="lazy"><figcaption>Water feature</figcaption></figure>
+    </div>
+    <div class="quotes">
+      <blockquote><p>The work was completed to a high standard and your men were polite, hard working and very helpful.</p><cite>John Ashley, Calne</cite></blockquote>
+      <blockquote><p>Thank you for all of your help and supplying the most wonderful turf.</p><cite>Wendy Clack, Westbury</cite></blockquote>
+      <blockquote><p>Thank you so much &ndash; the garden looks beautiful. Hats off to your crew.</p><cite>David Cook, Bath</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Free quotation</span>
+      <h2>Tell us about your project</h2>
+      <p class="lead">Garden, fencing, turf or a whole development: give us a ring or send the details and we'll get back to you.</p>
+      <div class="cards">
+        <a href="tel:01225700585"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Phone</small><strong>01225 700585</strong></span></a>
+        <a href="mailto:sarah@twlandscapes.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>Email</small><strong>sarah@twlandscapes.com</strong></span></a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Yard</small><strong>Unit 10, Indus Acre, Avro Way, Bowerhill, Melksham SN12 6TP</strong></span></div>
+      </div>
+    </div>
+    <form id="quoteForm" novalidate>
+      <h3>Quote request</h3>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Town / postcode<input name="where"></label>
+      <label>What do you need?
+        <select name="job"><option>Garden landscaping</option><option>Fencing</option><option>Turf (supply or lay)</option><option>Public open space / development</option><option>Solar farm</option><option>Not sure &ndash; need advice</option></select>
+      </label>
+      <label>Details<textarea name="msg" placeholder="Size of the area, what you have in mind, timings&hellip;"></textarea></label>
+      <button class="btn btn-green" type="submit">Prepare my quote email</button>
+      <p id="formStatus" role="status" aria-live="polite"></p>
+      <p class="form-note">This opens your email app with a message to sarah@twlandscapes.com &ndash; just press send. Prefer to talk? Call 01225 700585.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><strong style="color:#fff;font-family:var(--fh);font-size:1.4rem">TW Landscapes</strong><p>Landscaping, fencing, turf and public open space specialists with over 25 years' experience. Wiltshire Turf Supplies is a division of TW Landscapes.</p></div>
+      <div><strong style="color:#fff">Contact</strong><br><a href="tel:01225700585">01225 700585</a><br><a href="mailto:sarah@twlandscapes.com">sarah@twlandscapes.com</a></div>
+      <div><strong style="color:#fff">Address</strong><br>Unit 10, Indus Acre, Avro Way<br>Bowerhill, Melksham<br>Wiltshire SN12 6TP</div>
+    </div>
+    <p class="legal">T.W. Landscapes Limited &middot; Registered in England &amp; Wales, company no. 03120251</p>
+  </div>
+</footer>
+<div class="concept">Concept preview prepared for T W Landscapes by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:01225700585">Call now</a>
+  <a class="btn btn-green" href="#contact">Free quote</a>
+</div>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target,s=document.getElementById('formStatus');
+  if(!f.name.value.trim()||!f.phone.value.trim()){s.style.color='#b3261e';s.textContent='Please add your name and phone number.';return;}
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\nEmail: '+f.email.value+'\nTown/postcode: '+f.where.value+'\nJob: '+f.job.value+'\n\n'+f.msg.value;
+  location.href='mailto:sarah@twlandscapes.com?subject='+encodeURIComponent('Quote request – '+f.job.value)+'&body='+encodeURIComponent(body);
+  s.style.color='';s.textContent='Your email app should now open with the message ready. Please press send there. Nothing has been sent yet.';
+});
+</script>
+</body>
+</html>
