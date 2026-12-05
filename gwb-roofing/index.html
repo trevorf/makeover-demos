@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn for GWB Roofing Ltd. Every photo comes from the business's own website (gwbroofing.co.uk); the site has no logo image, so the name is set as text:
+  img/aerial-country-house-flat-roof-lantern.jpg <- https://static.wixstatic.com/media/ba03a4_6109f426a2434df08f6df8be63212550~mv2.jpg
+  img/sedum-green-roof-install.jpg <- https://static.wixstatic.com/media/ba03a4_a4aa5d3d7e9e42c1b77cb7bd154e5b99~mv2_d_5152_3864_s_4_2.jpg
+  img/green-roof-with-rooflights.jpg <- https://static.wixstatic.com/media/ba03a4_ff6d2df639d844bb823c16ac41ad2e8a~mv2.jpg
+  img/single-ply-flat-roof-stone-parapet.jpg <- https://static.wixstatic.com/media/ba03a4_4815445fab80462ba4e4ef5366ec8b07~mv2_d_4896_3672_s_4_2.jpg
+  img/single-ply-roof-rooflight.jpg <- https://static.wixstatic.com/media/ba03a4_6a332f7458604ea6b41710c85a252591~mv2_d_5152_3864_s_4_2.jpg
+  img/natural-slate-gable-roof.jpg <- https://static.wixstatic.com/media/ba03a4_3e191a35f420455a963127aa07d3c89a~mv2.jpg
+  img/clay-tile-hipped-roof.jpg <- https://static.wixstatic.com/media/ba03a4_242006dd8e2c44488c0024bc511c27c1~mv2_d_2592_1944_s_2.jpg
+  img/commercial-roofing-aerial-survey.jpg <- https://static.wixstatic.com/media/ba03a4_2d265cfeb9a94275813bbb525ce7a8e9~mv2.jpg
+  img/apartment-block-flat-roof.jpg <- https://static.wixstatic.com/media/ba03a4_91a0f4db427b48cc856c4a4d5a9caf90~mv2.jpg
+  img/green-roof-solar-panels.jpg <- https://static.wixstatic.com/media/ba03a4_727c7130fced4223bc32f4d299c3c2e4~mv2.jpg
+  img/new-build-slate-roof.jpg <- https://static.wixstatic.com/media/ba03a4_b148f1b0e3344558b0dad5c583db3e09~mv2.jpg
+  img/drone-aerial-roof-survey.jpg <- https://static.wixstatic.com/media/ba03a4_ff6d12ffa93d40ca85ecd27fd2af17f1~mv2.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>GWB Roofing Ltd – website concept</title>
+<meta name="description" content="Family-run commercial and domestic roofing contractor in Brinkworth, near Malmesbury. Single ply flat roofing, green roofs, slating and tiling, leadwork and drone surveys across Wiltshire and beyond.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141b1f;--ink-2:#46525a;--slate:#1b252b;--slate-2:#24323a;
+  --sedum:#7aa33b;--sedum-d:#5d8327;--sedum-l:#eef4e3;--rust:#c8642c;
+  --line:#e3e6e8;--paper:#f5f6f3;--white:#fff;
+  --fh:'Barlow Condensed',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--max:1200px;--r:10px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.62;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--fh);line-height:1.02;margin:0;letter-spacing:.005em;text-transform:uppercase}
+h2{font-size:clamp(2.1rem,6vw,3.3rem);font-weight:700}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sedum-d);margin-bottom:12px}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--rust);border-radius:2px}
+.lead{font-size:1.08rem;color:var(--ink-2);max-width:40em}
+.top{position:sticky;top:0;z-index:30;background:var(--slate);color:#fff;border-bottom:3px solid var(--sedum)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:var(--fh);font-size:1.9rem;font-weight:700;letter-spacing:.04em}
+.brand b span{color:var(--sedum)}
+.brand small{font-size:.62rem;letter-spacing:.12em;white-space:nowrap;text-transform:uppercase;opacity:.75;margin-top:3px}
+.nav{display:none}
+.top-call{display:inline-flex;align-items:center;gap:8px;background:var(--rust);color:#fff;text-decoration:none;font-weight:600;border-radius:6px;padding:10px 14px;font-size:.95rem;white-space:nowrap}
+.top-call svg{width:18px;height:18px}
+.top-call .num{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:6px;font-weight:600;font-size:1.05rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--rust);color:#fff}
+.btn-call:hover{background:#b0551f}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-green{background:var(--sedum-d);color:#fff}
+.btn-green:hover{background:#4c6d1f}
+.hero{position:relative;color:#fff;background:var(--slate);overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,24,.45) 0%,rgba(14,20,24,.75) 55%,rgba(14,20,24,.94) 100%)}
+.hero .wrap{position:relative;padding-top:70px;padding-bottom:54px;display:flex;flex-direction:column;gap:20px;min-height:600px;justify-content:flex-end}
+.tag{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+.tag b{color:#b6d97c}
+.hero h1{font-size:clamp(2.7rem,10vw,5.2rem);font-weight:700;max-width:13em}
+.hero h1 em{font-style:normal;color:#b6d97c}
+.hero p{margin:0;font-size:1.1rem;max-width:36em;color:rgba(255,255,255,.9)}
+.ctas{display:flex;flex-direction:column;gap:12px}
+.hero small{color:rgba(255,255,255,.75);font-size:.92rem}
+.facts{background:var(--sedum-d);color:#fff}
+.facts ul{list-style:none;margin:0 auto;padding:22px 16px;max-width:var(--max);display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.facts li{display:flex;flex-direction:column;line-height:1.2}
+.facts b{font-family:var(--fh);font-size:1.9rem;font-weight:700}
+.facts span{font-size:.9rem;opacity:.95}
+section{padding:72px 0}
+.svc-grid{display:grid;gap:16px;margin-top:34px}
+.svc{border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.svc img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.svc .body{padding:22px 22px 26px}
+.svc h3{font-size:1.65rem;font-weight:700;margin-bottom:8px}
+.svc p{margin:0;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding:0;list-style:none}
+.chips li{font-size:.82rem;font-weight:600;color:var(--sedum-d);background:var(--sedum-l);padding:4px 10px;border-radius:999px}
+.extras{margin-top:20px;padding:20px 22px;border-radius:var(--r);background:var(--paper);color:var(--ink-2)}
+.extras b{color:var(--ink)}
+.green{background:var(--slate);color:#fff}
+.green .grid{display:grid;gap:36px;align-items:center}
+.green .eyebrow{color:#b6d97c}
+.green .lead{color:rgba(255,255,255,.82)}
+.green ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.green li{padding:14px 16px;border-radius:var(--r);background:var(--slate-2);border-left:4px solid var(--sedum)}
+.green li b{display:block;font-family:var(--fh);font-size:1.25rem;letter-spacing:.02em;text-transform:uppercase}
+.green li span{color:rgba(255,255,255,.78);font-size:.95rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r)}
+.pair img:first-child{margin-top:28px}
+.why-grid{display:grid;gap:14px;margin-top:34px}
+.why{padding:24px;border-radius:var(--r);border:1px solid var(--line);background:#fff}
+.why svg{width:34px;height:34px;color:var(--sedum-d);margin-bottom:12px}
+.why h3{font-size:1.45rem;font-weight:700;margin-bottom:6px}
+.why p{margin:0;color:var(--ink-2);font-size:.98rem}
+.team{display:grid;gap:14px;margin-top:26px}
+.person{padding:20px 22px;border-radius:var(--r);background:var(--paper)}
+.person b{font-family:var(--fh);font-size:1.4rem;text-transform:uppercase;display:block}
+.person i{font-style:normal;color:var(--sedum-d);font-weight:600;font-size:.9rem}
+.person p{margin:8px 0 0;color:var(--ink-2);font-size:.97rem}
+.work{background:var(--paper)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:var(--r)}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:8px;bottom:8px;right:8px;background:rgba(14,20,24,.8);color:#fff;font-size:.8rem;padding:5px 10px;border-radius:6px}
+.gallery .wide{grid-column:span 2}
+.gallery .wide img{aspect-ratio:16/9}
+.area .grid{display:grid;gap:28px}
+.counties{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.counties li{padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-weight:600}
+.base{padding:24px;border-radius:var(--r);background:var(--slate);color:#fff}
+.base b{font-family:var(--fh);font-size:1.5rem;text-transform:uppercase;display:block;margin-bottom:6px}
+.base p{margin:0;color:rgba(255,255,255,.85)}
+.contact{background:var(--slate);color:#fff}
+.contact .grid{display:grid;gap:34px}
+.contact .eyebrow{color:#b6d97c}
+.contact .lead{color:rgba(255,255,255,.82)}
+.cards{display:grid;gap:10px;margin-top:24px}
+.cards a,.cards div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:var(--r);background:var(--slate-2);text-decoration:none;border:1px solid rgba(255,255,255,.08)}
+.cards svg{width:26px;height:26px;color:#b6d97c;flex:none}
+.cards small{display:block;color:rgba(255,255,255,.65);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
+.cards strong{font-size:1.06rem;word-break:break-word}
+form{background:#fff;color:var(--ink);border-radius:14px;padding:24px;display:grid;gap:14px}
+form h3{font-size:1.8rem}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid #cfd5d9;border-radius:8px;width:100%;background:#fff}
+textarea{min-height:110px;resize:vertical}
+.form-note{margin:0;font-size:.85rem;color:var(--ink-2)}
+#formStatus{margin:0;font-weight:600;color:var(--sedum-d)}
+footer{background:#10171b;color:rgba(255,255,255,.72);padding:44px 0 110px;font-size:.95rem}
+footer .grid{display:grid;gap:24px}
+footer a{color:#fff}
+footer .legal{margin-top:26px;font-size:.82rem;opacity:.7}
+.concept{background:#fff4c2;color:#4a3b00;text-align:center;font-size:.88rem;padding:10px 16px}
+.concept a{color:inherit;font-weight:600}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(16,23,27,.96)}
+.callbar .btn{min-height:50px;padding:0 10px}
+@media(min-width:700px){
+  .ctas{flex-direction:row}
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .team{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .gallery .wide{grid-column:span 2}
+}
+@media(min-width:1000px){
+  .nav{display:flex;gap:26px;font-size:.95rem}
+  .nav a{text-decoration:none;opacity:.85}
+  .nav a:hover{opacity:1}
+  .top-call .num{display:inline}
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .why-grid{grid-template-columns:repeat(4,1fr)}
+  .green .grid,.contact .grid,.area .grid{grid-template-columns:1.05fr .95fr}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  footer{padding-bottom:44px}
+  footer .grid{grid-template-columns:2fr 1fr 1fr}
+  .callbar{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><b>GWB <span>Roofing</span></b><small>Commercial &middot; Domestic &middot; Green roofs</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a><a href="#green-roofs">Green roofs</a><a href="#about">About</a><a href="#work">Our work</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="top-call" href="tel:01666510977"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call<span class="num">&nbsp;01666 510977</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="hero-bg"><img src="img/aerial-country-house-flat-roof-lantern.jpg" alt="Aerial view of a large country house with a new flat roof and roof lantern by GWB Roofing" width="1600" height="1066" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="tag">Family-run &middot; <b>35+ years</b> in Wiltshire</span>
+    <h1>Commercial &amp; domestic roofing, <em>done properly</em></h1>
+    <p>Single ply flat roofs, green roofs, slating, tiling and leadwork for homes, schools, hospitals and offices across Wiltshire, Gloucestershire, Somerset, Oxfordshire and Berkshire.</p>
+    <div class="ctas">
+      <a class="btn btn-call" href="tel:01666510977"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 01666 510977</a>
+      <a class="btn btn-ghost" href="#contact">Get a free quote</a>
+    </div>
+    <small>Based at Brinkworth, near Malmesbury &middot; info@gwbroofing.co.uk</small>
+  </div>
+</section>
+
+<div class="facts"><ul>
+  <li><b>35+ yrs</b><span>family-run in Wiltshire</span></li>
+  <li><b>40 yrs</b><span>director's roofing experience</span></li>
+  <li><b>5 counties</b><span>covered from Brinkworth</span></li>
+  <li><b>Zero Harm</b><span>health &amp; safety target</span></li>
+</ul></div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">What we offer</span>
+    <h2>Roofing for every kind of building</h2>
+    <p class="lead">From a single extension to a school or hospital roof, our trained crews handle the full job, using leading single ply, slate and tile systems.</p>
+    <div class="svc-grid">
+      <article class="svc">
+        <img src="img/single-ply-flat-roof-stone-parapet.jpg" alt="Grey single ply membrane flat roof finished against a stone parapet" width="1600" height="1200" loading="lazy">
+        <div class="body"><h3>Single ply flat roofing</h3><p>Long-life membrane roofs for extensions, offices and commercial buildings, neatly detailed around parapets and rooflights.</p>
+        <ul class="chips"><li>Sarnafil</li><li>Alkorplan</li><li>Alwitra</li><li>Tri-Flex</li></ul></div>
+      </article>
+      <article class="svc">
+        <img src="img/natural-slate-gable-roof.jpg" alt="Natural slate roof on a stone gable" width="1600" height="1066" loading="lazy">
+        <div class="body"><h3>Slating &amp; tiling</h3><p>Natural slate and stone, plus clay and concrete tiles for new builds, re-roofs and restorations.</p>
+        <ul class="chips"><li>Redland</li><li>Marley</li><li>Slate &amp; stone</li></ul></div>
+      </article>
+      <article class="svc">
+        <img src="img/green-roof-with-rooflights.jpg" alt="Planted green roof with rooflights" width="1600" height="1200" loading="lazy">
+        <div class="body"><h3>Green roofs</h3><p>Ecological sedum and planted roofs that manage rainwater, insulate and look great, alongside solar where needed.</p>
+        <ul class="chips"><li>Sedum</li><li>Biodiverse</li><li>With solar</li></ul></div>
+      </article>
+    </div>
+    <div class="extras"><b>Also:</b> leadwork, composite panels, metal decking and metal profile sheets, insulation, asbestos roofs, and drone roof surveys.</div>
+  </div>
+</section>
+
+<section class="green" id="green-roofs">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Green roofs</span>
+      <h2>Roofs that give something back</h2>
+      <p class="lead">Alongside traditional roofing, GWB installs modern ecological green roofs on homes and commercial buildings.</p>
+      <ul>
+        <li><b>Built on a proper waterproof deck</b><span>Single ply membrane first, then drainage, substrate and planting.</span></li>
+        <li><b>Works with solar</b><span>Green roofs and solar panels side by side on the same roof.</span></li>
+        <li><b>Drone surveys</b><span>Aerial photos to inspect roofs safely, before and after the work.</span></li>
+      </ul>
+    </div>
+    <div class="pair">
+      <img src="img/sedum-green-roof-install.jpg" alt="Sedum green roof installed with gravel border" width="1599" height="1200" loading="lazy">
+      <img src="img/green-roof-solar-panels.jpg" alt="Green roof with solar panels" width="1600" height="1200" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow">Why GWB Roofing</span>
+    <h2>Experienced, competent, safe</h2>
+    <p class="lead">A family-owned and run business that has been operating in Wiltshire for over 35 years, with a list of loyal clients and a trusted workforce.</p>
+    <div class="why-grid">
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg><h3>Every kind of project</h3><p>Residential homes, schools, hospitals, restorations and offices.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><h3>Zero Harm</h3><p>The Building Safety Group advises us, inspects every site and trains every employee.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg><h3>Institute of Roofing</h3><p>Our director is a Fellow of the Institute of Roofing.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><h3>Trained crews</h3><p>Regular health &amp; safety training as part of every employee's CPD.</p></div>
+    </div>
+    <div class="team">
+      <div class="person"><b>Barry Barker</b><i>Director</i><p>A Fellow of the Institute of Roofing with over 40 years of experience in the industry.</p></div>
+      <div class="person"><b>Karen Thomas</b><i>Office Manager</i><p>38 years running offices for roofing contractors and merchants. Your first point of contact.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <span class="eyebrow">Recent work</span>
+    <h2>Commercial &amp; domestic projects</h2>
+    <div class="gallery">
+      <figure class="wide"><img src="img/commercial-roofing-aerial-survey.jpg" alt="Drone view of a large commercial building re-roofed by GWB" width="1600" height="1066" loading="lazy"><figcaption>Commercial re-roof, drone survey</figcaption></figure>
+      <figure><img src="img/single-ply-roof-rooflight.jpg" alt="Single ply flat roof with a rooflight" width="1599" height="1200" loading="lazy"><figcaption>Single ply with rooflight</figcaption></figure>
+      <figure><img src="img/clay-tile-hipped-roof.jpg" alt="New hipped roof in red clay tiles" width="1600" height="1200" loading="lazy"><figcaption>Hipped tiled roof</figcaption></figure>
+      <figure><img src="img/apartment-block-flat-roof.jpg" alt="New apartment block roofed by GWB" width="1600" height="1200" loading="lazy"><figcaption>Apartment block</figcaption></figure>
+      <figure><img src="img/new-build-slate-roof.jpg" alt="New build stone house with slate roof" width="1600" height="1066" loading="lazy"><figcaption>New build, slate</figcaption></figure>
+      <figure class="wide"><img src="img/drone-aerial-roof-survey.jpg" alt="Aerial view of a housing development roof" width="1600" height="1066" loading="lazy"><figcaption>Development roofing, aerial view</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Where we work</span>
+      <h2>Across the South West &amp; Thames Valley</h2>
+      <ul class="counties"><li>Wiltshire</li><li>Gloucestershire</li><li>North Somerset</li><li>Oxfordshire</li><li>Berkshire</li></ul>
+    </div>
+    <div class="base"><b>Our base</b><p>Hillside Farm, Callow Hill, Brinkworth, Chippenham SN15 5EB &ndash; handy for Malmesbury, Swindon, Chippenham and Royal Wootton Bassett.</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Get in touch</span>
+      <h2>Ask for a free quote</h2>
+      <p class="lead">Tell us about the roof and we'll come back to you. For anything urgent, just call.</p>
+      <div class="cards">
+        <a href="tel:01666510977"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Phone</small><strong>01666 510977</strong></span></a>
+        <a href="mailto:info@gwbroofing.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>Email</small><strong>info@gwbroofing.co.uk</strong></span></a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Office</small><strong>Hillside Farm, Callow Hill, Brinkworth SN15 5EB</strong></span></div>
+      </div>
+    </div>
+    <form id="quoteForm" novalidate>
+      <h3>Quote request</h3>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Site town / postcode<input name="where"></label>
+      <label>Type of work
+        <select name="job"><option>Single ply flat roof</option><option>Slating / tiling</option><option>Green roof</option><option>Leadwork</option><option>Metal / composite roof</option><option>Drone roof survey</option><option>Not sure &ndash; need advice</option></select>
+      </label>
+      <label>Details<textarea name="msg" placeholder="Building type, roof size, what's needed&hellip;"></textarea></label>
+      <button class="btn btn-green" type="submit">Prepare my quote email</button>
+      <p id="formStatus" role="status" aria-live="polite"></p>
+      <p class="form-note">This opens your email app with a message to info@gwbroofing.co.uk &ndash; just press send. Prefer to talk? Call 01666 510977.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><strong style="color:#fff;font-family:var(--fh);font-size:1.6rem;text-transform:uppercase">GWB Roofing Ltd</strong><p>Family-run commercial, domestic and green roofing contractor, operating in Wiltshire for over 35 years.</p></div>
+      <div><strong style="color:#fff">Contact</strong><br><a href="tel:01666510977">01666 510977</a><br><a href="mailto:info@gwbroofing.co.uk">info@gwbroofing.co.uk</a></div>
+      <div><strong style="color:#fff">Address</strong><br>Hillside Farm, Callow Hill<br>Brinkworth, Chippenham<br>SN15 5EB</div>
+    </div>
+    <p class="legal">GWB Roofing Limited &middot; Registered in England &amp; Wales, company no. 09461461</p>
+  </div>
+</footer>
+<div class="concept">Concept preview prepared for GWB Roofing by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:01666510977">Call now</a>
+  <a class="btn btn-green" href="#contact">Free quote</a>
+</div>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target,s=document.getElementById('formStatus');
+  if(!f.name.value.trim()||!f.phone.value.trim()){s.style.color='#b3261e';s.textContent='Please add your name and phone number.';return;}
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\nEmail: '+f.email.value+'\nSite town/postcode: '+f.where.value+'\nWork: '+f.job.value+'\n\n'+f.msg.value;
+  location.href='mailto:info@gwbroofing.co.uk?subject='+encodeURIComponent('Quote request – '+f.job.value)+'&body='+encodeURIComponent(body);
+  s.style.color='';s.textContent='Your email app should now open with the message ready. Please press send there. Nothing has been sent yet.';
+});
+</script>
+</body>
+</html>
