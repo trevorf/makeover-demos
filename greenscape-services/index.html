@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn for Greenscape Services Limited. Every photo and the logo come from the business's own website (greenscapeltd.co.uk):
+  img/retirement-courtyard-gardens-st-albans.jpg   <- https://www.greenscapeltd.co.uk/assets/images/large/image_02.jpg
+  img/retirement-patio-borders-st-albans.jpg       <- https://www.greenscapeltd.co.uk/assets/images/large/image_01.jpg
+  img/retirement-entrance-planting-st-albans.jpg   <- https://www.greenscapeltd.co.uk/assets/images/large/image_05.jpg
+  img/parish-open-space-swindon.jpg                <- https://www.greenscapeltd.co.uk/assets/images/large/image_09a.jpg
+  img/novuna-head-office-trowbridge.jpg            <- https://www.greenscapeltd.co.uk/assets/images/large/image_26.jpg
+  img/business-premises-paving-trowbridge.jpg      <- https://www.greenscapeltd.co.uk/assets/images/large/image_30.jpg
+  img/wildflower-walk-rayleigh.jpg                 <- https://www.greenscapeltd.co.uk/assets/images/large/image_36.jpg
+  img/parish-cemetery-swindon.jpg                  <- https://www.greenscapeltd.co.uk/assets/images/large/image_21.jpg
+  img/retirement-lawns-saffron-walden.jpg          <- https://www.greenscapeltd.co.uk/assets/images/large/image_11.jpg
+  img/industrial-estate-swindon.jpg                <- https://www.greenscapeltd.co.uk/assets/images/large/image_40.jpg
+  img/car-showroom-gloucester.jpg                  <- https://www.greenscapeltd.co.uk/assets/images/large/image_25.jpg
+  img/parish-play-area-swindon.jpg                 <- https://www.greenscapeltd.co.uk/assets/images/large/image_07.jpg
+  img/business-park-bristol.jpg                    <- https://www.greenscapeltd.co.uk/assets/images/large/image_41.jpg
+  img/housing-public-space-bishops-stortford.jpg   <- https://www.greenscapeltd.co.uk/assets/images/large/image_17.jpg
+  img/logo.png                                     <- https://www.greenscapeltd.co.uk/assets/images/greenscape_logo.gif (trimmed, white made transparent)
+  Accreditation badges shown as text (Vantify SSIP Verified, Grounds Management Association) as listed on the site.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Greenscape Services Limited – website concept</title>
+<meta name="description" content="Commercial grounds maintenance, gardening and mowing contracts for industrial, commercial and residential sites, from Cardiff to Kent and Birmingham to the South Coast.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17231b;--ink-2:#4a5a4f;--forest:#1f6b2a;--forest-d:#0f2f19;--forest-2:#1a4426;
+  --leaf:#3f9a4f;--leaf-l:#e9f4ea;--stone:#a6cf3f;--stone-l:#f1f7e3;
+  --line:#e2e7e3;--paper:#f7f8f5;--white:#fff;
+  --fh:'Archivo',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--max:1200px;--r:12px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.62;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--stone);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--fh);line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,5.6vw,2.9rem);font-weight:700}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);margin-bottom:12px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--stone)}
+.lead{font-size:1.08rem;color:var(--ink-2);max-width:40em}
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:46px;width:auto}
+.brand span{display:flex;flex-direction:column;line-height:1.05}
+.brand b{font-family:var(--fh);font-size:1.3rem;color:var(--forest)}
+.brand small{font-size:.6rem;letter-spacing:.1em;white-space:nowrap;text-transform:uppercase;color:var(--ink-2)}
+.nav{display:none}
+.top-call{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:10px 16px;font-size:.95rem;white-space:nowrap}
+.top-call svg{width:18px;height:18px}
+.top-call .num{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font-weight:600;font-size:1.05rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--stone);color:var(--ink)}
+.btn-call:hover{background:#b8dd55}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-green{background:var(--forest);color:#fff}
+.btn-green:hover{background:var(--forest-d)}
+.hero{position:relative;color:#fff;background:var(--forest-d);overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,18,.35) 0%,rgba(10,30,18,.7) 55%,rgba(10,30,18,.93) 100%)}
+.hero .wrap{position:relative;padding-top:70px;padding-bottom:54px;display:flex;flex-direction:column;gap:20px;min-height:600px;justify-content:flex-end}
+.tag{display:inline-flex;align-self:flex-start;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+.tag b{color:#cfe98a}
+.hero h1{font-size:clamp(2.4rem,9vw,4.6rem);font-weight:700;max-width:13em}
+.hero h1 em{color:#bfe3b6}
+.hero p{margin:0;font-size:1.1rem;max-width:36em;color:rgba(255,255,255,.9)}
+.ctas{display:flex;flex-direction:column;gap:12px}
+.hero small{color:rgba(255,255,255,.78);font-size:.92rem}
+.facts{background:var(--forest);color:#fff}
+.facts ul{list-style:none;margin:0 auto;padding:22px 16px;max-width:var(--max);display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.facts li{display:flex;flex-direction:column;line-height:1.2}
+.facts b{font-family:var(--fh);font-size:1.6rem}
+.facts span{font-size:.9rem;opacity:.92}
+section{padding:72px 0}
+.svc-grid{display:grid;gap:16px;margin-top:34px}
+.svc{border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc .body{padding:22px 22px 26px}
+.svc h3{font-size:1.4rem;margin-bottom:8px;color:var(--forest)}
+.svc p{margin:0;color:var(--ink-2)}
+.svc.plain{background:var(--stone-l);border-color:#ece2cf}
+.svc.plain .body{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.svc .k{display:block;font-family:var(--fh);font-size:2.4rem;color:var(--stone);line-height:1;margin-bottom:12px}
+.turf{background:var(--forest-d);color:#fff}
+.turf .grid{display:grid;gap:34px;align-items:center}
+.turf .eyebrow{color:#bfe3b6}
+.turf .lead{color:rgba(255,255,255,.84)}
+.ticks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.ticks li{display:flex;gap:12px;align-items:flex-start}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--leaf) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
+.turf figure{margin:0;border-radius:var(--r);overflow:hidden}
+.turf figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.why-grid{display:grid;gap:14px;margin-top:34px}
+.why{padding:24px;border-radius:var(--r);background:var(--paper)}
+.why svg{width:32px;height:32px;color:var(--leaf);margin-bottom:10px}
+.why h3{font-size:1.2rem;margin-bottom:6px}
+.why p{margin:0;color:var(--ink-2);font-size:.98rem}
+.accred{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.accred span{padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:.92rem;color:var(--forest)}
+.work{background:var(--paper)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:10px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:8px;bottom:8px;background:rgba(10,30,18,.8);color:#fff;font-size:.8rem;padding:4px 10px;border-radius:999px}
+.quotes{display:grid;gap:14px;margin-top:34px}
+blockquote{margin:0;padding:26px 24px;border-radius:var(--r);border:1px solid var(--line);background:#fff;position:relative}
+blockquote::before{content:"\201C";font-family:var(--fh);font-size:4rem;line-height:1;color:var(--stone);position:absolute;top:8px;right:18px}
+blockquote p{margin:0 0 12px;font-family:var(--fh);font-size:1.18rem;line-height:1.4}
+blockquote cite{font-style:normal;color:var(--ink-2);font-size:.92rem;font-weight:600}
+.contact{background:var(--forest-d);color:#fff}
+.contact .grid{display:grid;gap:34px}
+.contact .eyebrow{color:#bfe3b6}
+.contact .lead{color:rgba(255,255,255,.84)}
+.cards{display:grid;gap:10px;margin-top:24px}
+.cards a,.cards div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:var(--r);background:var(--forest-2);text-decoration:none}
+.cards svg{width:26px;height:26px;color:#cfe98a;flex:none}
+.cards small{display:block;color:rgba(255,255,255,.7);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em}
+.cards strong{font-size:1.04rem;word-break:break-word}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:24px;display:grid;gap:14px}
+form h3{font-size:1.6rem;color:var(--forest)}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid #cdd6cf;border-radius:10px;width:100%;background:#fff}
+textarea{min-height:110px;resize:vertical}
+.form-note{margin:0;font-size:.85rem;color:var(--ink-2)}
+#formStatus{margin:0;font-weight:600;color:var(--forest)}
+footer{background:#0b2615;color:rgba(255,255,255,.72);padding:44px 0 110px;font-size:.95rem}
+footer .grid{display:grid;gap:24px}
+footer a{color:#fff}
+footer .legal{margin-top:26px;font-size:.82rem;opacity:.7}
+.concept{background:#fff4c2;color:#4a3b00;text-align:center;font-size:.88rem;padding:10px 16px}
+.concept a{color:inherit;font-weight:600}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,38,21,.96)}
+.callbar .btn{min-height:50px;padding:0 10px}
+@media(min-width:700px){
+  .ctas{flex-direction:row}
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:1000px){
+  .nav{display:flex;gap:26px;font-size:.95rem}
+  .nav a{text-decoration:none;color:var(--ink-2)}
+  .nav a:hover{color:var(--forest)}
+  .top-call .num{display:inline}
+  .brand img{height:62px;width:auto}
+  .svc-grid{grid-template-columns:repeat(4,1fr)}
+  .why-grid{grid-template-columns:repeat(4,1fr)}
+  .turf .grid,.contact .grid{grid-template-columns:1.05fr .95fr}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  footer{padding-bottom:44px}
+  footer .grid{grid-template-columns:2fr 1fr 1fr}
+  .callbar{display:none}
+}
+
+.svc-grid.three{}
+@media(min-width:1000px){.svc-grid.three{grid-template-columns:repeat(3,1fr)}}
+.clients{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.clients span{padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-size:.92rem}
+.badges{display:flex;gap:16px;align-items:center;margin-top:22px;flex-wrap:wrap}
+.badges img{height:84px;width:auto;border-radius:8px;border:1px solid var(--line);background:#fff;padding:6px}
+.depots{display:grid;gap:14px;margin-top:30px}
+.depot{padding:22px;border-radius:var(--r);border:1px solid var(--line);background:#fff}
+.depot h3{font-size:1.15rem;color:var(--forest);margin-bottom:6px}
+.depot p{margin:0;color:var(--ink-2)}
+@media(min-width:700px){.depots{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/logo.png" alt="Greenscape Services Limited" width="435" height="150"></a>
+    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#clients">Who we work for</a><a href="#about">About</a><a href="#work">Our sites</a><a href="#contact">Contact</a></nav>
+    <a class="top-call" href="tel:01249892872"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call<span class="num">&nbsp;01249 892872</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="hero-bg"><img src="img/retirement-courtyard-gardens-st-albans.jpg" alt="Maintained courtyard gardens and clipped hedges at a retirement development in St Albans" width="800" height="450" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="tag">Commercial grounds maintenance &middot; <b>30+ years</b></span>
+    <h1>Grounds kept to specification, <em>site after site</em></h1>
+    <p>Grounds maintenance, gardening and mowing contracts for managing agents, care home groups, housing developments and industrial and commercial sites, from Cardiff to Kent.</p>
+    <div class="ctas">
+      <a class="btn btn-call" href="tel:01249892872"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 01249 892872</a>
+      <a class="btn btn-ghost" href="#contact">Request a site quote</a>
+    </div>
+    <small>Vantify SSIP Verified &middot; Grounds Management Association member &middot; COSHH &amp; HSE compliant</small>
+  </div>
+</section>
+
+<div class="facts"><ul>
+  <li><b>30+ yrs</b><span>established grounds contractor</span></li>
+  <li><b>2 depots</b><span>Royal Wootton Bassett &amp; Essex</span></li>
+  <li><b>SSIP</b><span>Vantify Supply Chain Verified</span></li>
+  <li><b>Cardiff&ndash;Kent</b><span>Birmingham to the South Coast</span></li>
+</ul></div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">What we do</span>
+    <h2>Maintenance contracts that run themselves</h2>
+    <p class="lead">Whether the site is large or small, the same attention to detail: regular maintenance, newly planted landscapes through the indemnity period, and remedial visits to bring neglected grounds back to specification.</p>
+    <div class="svc-grid three">
+      <article class="svc">
+        <img src="img/business-park-bristol.jpg" alt="Mown verges and clipped hedging at a business park in Bristol" width="600" height="450" loading="lazy">
+        <div class="body"><h3>Commercial &amp; industrial grounds</h3><p>Grounds maintenance for business parks, offices, warehouses, industrial estates and car showrooms.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/retirement-patio-borders-st-albans.jpg" alt="Patio, borders and hedges at a retirement development in St Albans" width="800" height="450" loading="lazy">
+        <div class="body"><h3>Residential complexes</h3><p>Gardening services for retirement developments, care homes and residential complexes, tailored to each site.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/parish-open-space-swindon.jpg" alt="Mown parish council open space with timber gate in Swindon" width="598" height="450" loading="lazy">
+        <div class="body"><h3>Mowing contracts</h3><p>Scheduled mowing for open spaces, parish council land, cemeteries and housing development public areas.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/housing-public-space-bishops-stortford.jpg" alt="Housing development public space with young trees in Bishop's Stortford" width="450" height="600" loading="lazy">
+        <div class="body"><h3>Indemnity-period care</h3><p>Looking after newly planted landscapes for landscape installers and developers until handover.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/business-premises-paving-trowbridge.jpg" alt="Block paving, lawns and planting at a head office in Trowbridge" width="598" height="450" loading="lazy">
+        <div class="body"><h3>Remedial maintenance</h3><p>Remedial visits to bring poorly maintained sites back up to specification, then keep them there.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/wildflower-walk-rayleigh.jpg" alt="Wildflower walk and pond on a development in Rayleigh" width="800" height="450" loading="lazy">
+        <div class="body"><h3>Hard &amp; soft landscaping</h3><p>Landscaping projects to rejuvenate, repair and enhance existing sites.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="turf" id="clients">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Who we work for</span>
+      <h2>Trusted by agents, installers and estates</h2>
+      <p class="lead">Greenscape works for a number of managing agents, landscape installers, groups of care homes, and residential, industrial and commercial clients.</p>
+      <div class="clients"><span>Managing agents</span><span>Landscape installers</span><span>Care home groups</span><span>Housing developments</span><span>Parish councils</span><span>Business parks</span><span>Car showrooms</span></div>
+      <ul class="ticks">
+        <li>Qualified, experienced and mature workforce</li>
+        <li>Ongoing quality control and reporting at the intervals you need</li>
+        <li>Full compliance with regulations such as COSHH and HSE</li>
+      </ul>
+    </div>
+    <figure><img src="img/novuna-head-office-trowbridge.jpg" alt="Block-paved car park and hedging at a corporate head office in Trowbridge" width="598" height="450" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow">About Greenscape</span>
+    <h2>Hands-on project management</h2>
+    <p class="lead">Established over 30 years ago by Sheila Wade and Richard Ellis. Bruce Wade joined in 2003, bringing customer relationship, project management and planning experience. Clients get peace of mind that their landscape is being managed professionally.</p>
+    <div class="why-grid">
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><h3>Safety first</h3><p>SSIP verified, with a written health, safety and environmental policy.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><h3>Quality reporting</h3><p>Ongoing quality control and reporting at the intervals each contract requires.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><h3>Courteous crews</h3><p>Dedicated personnel who are courteous and reliable on site, around residents and staff.</p></div>
+      <div class="why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Clear communication</h3><p>Maintaining good customer communication is a priority at all times.</p></div>
+    </div>
+    <div class="accred"><span>Vantify SSIP Supply Chain Verified</span><span>Grounds Management Association</span><span>COSHH &amp; HSE compliant</span></div>
+    <div class="depots">
+      <div class="depot"><h3>Head office &middot; Wiltshire</h3><p>Anam Cara, 5 Marlborough Road, Royal Wootton Bassett, Wiltshire SN4 7EJ</p></div>
+      <div class="depot"><h3>Bishop's Stortford depot &middot; Essex</h3><p>County Farm, High Roding, Dunmow, Essex CM6 1NQ</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <span class="eyebrow">Sites we look after</span>
+    <h2>From care homes to car showrooms</h2>
+    <div class="gallery">
+      <figure><img src="img/retirement-entrance-planting-st-albans.jpg" alt="Entrance planting at a retirement development" width="800" height="450" loading="lazy"><figcaption>Retirement development, St Albans</figcaption></figure>
+      <figure><img src="img/retirement-lawns-saffron-walden.jpg" alt="Striped lawns beside a retirement development" width="450" height="600" loading="lazy"><figcaption>Retirement development, Saffron Walden</figcaption></figure>
+      <figure><img src="img/parish-cemetery-swindon.jpg" alt="Mown paths and grass at a parish cemetery" width="600" height="450" loading="lazy"><figcaption>Parish cemetery, Swindon</figcaption></figure>
+      <figure><img src="img/industrial-estate-swindon.jpg" alt="Maintained verges on an industrial estate" width="600" height="450" loading="lazy"><figcaption>Industrial estate, Swindon</figcaption></figure>
+      <figure><img src="img/car-showroom-gloucester.jpg" alt="Mown frontage at a car showroom" width="600" height="450" loading="lazy"><figcaption>Car showroom, Gloucester</figcaption></figure>
+      <figure><img src="img/parish-play-area-swindon.jpg" alt="Mown parish open space and play area" width="598" height="450" loading="lazy"><figcaption>Parish open space, Swindon</figcaption></figure>
+      <figure><img src="img/wildflower-walk-rayleigh.jpg" alt="Wildflower meadow walk and pond" width="800" height="450" loading="lazy"><figcaption>Wildflower walk, Rayleigh</figcaption></figure>
+      <figure><img src="img/business-park-bristol.jpg" alt="Business park verges and hedges" width="600" height="450" loading="lazy"><figcaption>Business park, Bristol</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Site quotation</span>
+      <h2>Tell us about your site</h2>
+      <p class="lead">New contract, retender or a site that needs bringing back to specification: call the office or send the details and Bruce will come back to you.</p>
+      <div class="cards">
+        <a href="tel:01249892872"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Head office</small><strong>01249 892872</strong></span></a>
+        <a href="tel:07980012961"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Bruce Wade, Managing Director</small><strong>07980 012961</strong></span></a>
+        <a href="mailto:bruce@greenscapeltd.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>Email</small><strong>bruce@greenscapeltd.co.uk</strong></span></a>
+        <a href="mailto:admin@greenscapeltd.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>Accounts &amp; admin (Dawn Wade)</small><strong>admin@greenscapeltd.co.uk</strong></span></a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Head office</small><strong>5 Marlborough Road, Royal Wootton Bassett SN4 7EJ</strong></span></div>
+      </div>
+    </div>
+    <form id="quoteForm" novalidate>
+      <h3>Quote request</h3>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Organisation<input name="org" autocomplete="organization"></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Site location<input name="where" placeholder="Town or postcode"></label>
+      <label>Type of site
+        <select name="job"><option>Commercial / industrial</option><option>Residential complex / care home</option><option>Housing development public space</option><option>Parish council / open space</option><option>Remedial visit</option><option>Other</option></select>
+      </label>
+      <label>Details<textarea name="msg" placeholder="Approximate size, current state, visit frequency, contract start&hellip;"></textarea></label>
+      <button class="btn btn-green" type="submit">Prepare my quote email</button>
+      <p id="formStatus" role="status" aria-live="polite"></p>
+      <p class="form-note">This opens your email app with a message to bruce@greenscapeltd.co.uk &ndash; just press send. Prefer to talk? Call 01249 892872.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><strong style="color:#fff;font-family:var(--fh);font-size:1.4rem">Greenscape Services Limited</strong><p>Commercial grounds maintenance, gardening and mowing contracts. Covering Cardiff to London and Kent, and Birmingham to the South Coast.</p></div>
+      <div><strong style="color:#fff">Contact</strong><br><a href="tel:01249892872">01249 892872</a><br><a href="mailto:bruce@greenscapeltd.co.uk">bruce@greenscapeltd.co.uk</a></div>
+      <div><strong style="color:#fff">Depots</strong><br>Royal Wootton Bassett, Wiltshire<br>High Roding, Dunmow, Essex</div>
+    </div>
+    <p class="legal">Greenscape is the trading name of Greenscape Services Ltd &middot; Registered in England &amp; Wales, company no. 04534133</p>
+  </div>
+</footer>
+<div class="concept">Concept preview prepared for Greenscape Services Limited by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:01249892872">Call now</a>
+  <a class="btn btn-green" href="#contact">Get a quote</a>
+</div>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target,s=document.getElementById('formStatus');
+  if(!f.name.value.trim()||!f.phone.value.trim()){s.style.color='#b3261e';s.textContent='Please add your name and phone number.';return;}
+  var body='Name: '+f.name.value+'\nOrganisation: '+f.org.value+'\nPhone: '+f.phone.value+'\nEmail: '+f.email.value+'\nSite: '+f.where.value+'\nType: '+f.job.value+'\n\n'+f.msg.value;
+  location.href='mailto:bruce@greenscapeltd.co.uk?subject='+encodeURIComponent('Grounds maintenance quote – '+f.job.value)+'&body='+encodeURIComponent(body);
+  s.style.color='';s.textContent='Your email app should now open with the message ready. Please press send there. Nothing has been sent yet.';
+});
+</script>
+</body>
+</html>

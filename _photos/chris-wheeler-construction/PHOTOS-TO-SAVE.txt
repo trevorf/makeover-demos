@@ -1,0 +1,13 @@
+Business: Chris Wheeler Construction Ltd
+Website: http://www.chriswheelerconstruction.co.uk/
+Why: every project image on the site is a thumbnail under 200px, so there are no usable job photos. Fencing job photos from Chris Wheeler Construction (cw.cw@btinternet.com) are needed.
+Logo: http://www.chriswheelerconstruction.co.uk/wpimages/wpbf713653_05_06.jpg (header banner, 819x203)
+Photos (thumbnails only, listed for reference):
+http://www.chriswheelerconstruction.co.uk/wpimages/wp0c703e74_05_06.jpg
+http://www.chriswheelerconstruction.co.uk/wpimages/wp0d5edeec_05_06.jpg
+http://www.chriswheelerconstruction.co.uk/wpimages/wp3a4d2c66_05_06.jpg
+http://www.chriswheelerconstruction.co.uk/wpimages/wpaa14adac_05_06.jpg
+http://www.chriswheelerconstruction.co.uk/wpimages/wpebb640c8_05_06.jpg
+http://www.chriswheelerconstruction.co.uk/wpimages/wp5a44f277_06.png
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

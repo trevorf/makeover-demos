@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn for Yew And Me Garden Services Ltd. Every photo comes from the business's own website portfolio (yewandme.co.uk); the site has no separate logo, so the name is set as text:
+  img/striped-lawn-trellis-country-house.jpg    <- https://www.yewandme.co.uk/portfolio/galleries/lawns/images/5.jpg (white border trimmed)
+  img/terraced-lawns-sleeper-retaining.jpg      <- https://www.yewandme.co.uk/portfolio/galleries/lawns/images/6.jpg (white border trimmed)
+  img/formal-garden-gravel-hedging.jpg          <- https://www.yewandme.co.uk/portfolio/galleries/kennard/images/5.jpg (white border trimmed)
+  img/stone-fountain-pool.jpg                   <- https://www.yewandme.co.uk/portfolio/galleries/water/images/2.jpg (white border trimmed)
+  img/box-knot-garden.jpg                       <- https://www.yewandme.co.uk/portfolio/galleries/timber/images/1.jpg (white border trimmed)
+  img/sandstone-stepping-stones-gravel.jpg      <- https://www.yewandme.co.uk/portfolio/galleries/gravel/images/3.jpg (white border trimmed)
+  img/team-gravel-garden-feature.jpg            <- https://www.yewandme.co.uk/portfolio/galleries/gravel/images/5.jpg (white border trimmed)
+  img/brick-sleeper-steps.jpg                   <- https://www.yewandme.co.uk/portfolio/galleries/steps/images/2.jpg (white border trimmed)
+  img/circular-hardwood-deck.jpg                <- https://www.yewandme.co.uk/portfolio/galleries/timber/images/2.jpg (white border trimmed)
+  img/garden-decking-steps.jpg                  <- https://www.yewandme.co.uk/portfolio/galleries/timber/images/3.jpg (white border trimmed)
+  img/slate-patio-feature-gravel.jpg            <- https://www.yewandme.co.uk/portfolio/galleries/patios/images/2.jpg (white border trimmed)
+  img/natural-stone-patio.jpg                   <- https://www.yewandme.co.uk/portfolio/galleries/patios/images/1.jpg (white border trimmed)
+  img/maintained-lawn-cotswold-house.jpg        <- https://www.yewandme.co.uk/portfolio/galleries/maintenance/images/1.jpg (white border trimmed)
+  img/new-lawn-striped-paddock.jpg              <- https://www.yewandme.co.uk/portfolio/galleries/lawns/images/4.jpg (white border trimmed)
+  img/sandstone-steps-path.jpg                  <- https://www.yewandme.co.uk/portfolio/galleries/stone/images/2.jpg (white border trimmed)
+  img/slate-patio-trellis.jpg                   <- https://www.yewandme.co.uk/portfolio/galleries/steps/images/6.jpg (white border trimmed)
+  img/roses-planting.jpg                        <- https://www.yewandme.co.uk/portfolio/galleries/kennard/images/3.jpg (white border trimmed)
+  img/featheredge-fence.jpg                     <- https://www.yewandme.co.uk/portfolio/galleries/timber/images/5.jpg (white border trimmed)
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Yew &amp; Me Garden Services Ltd – website concept</title>
+<meta name="description" content="Garden maintenance, landscaping, tree surgery and garden design from Gastard, Corsham. Established 2001 by Michael Fisher NDH, BSc.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2a20;--ink-2:#4e5d52;--yew:#23402b;--yew-d:#16291b;--yew-2:#2e5238;--clay:#b5653a;--clay-d:#9a5130;--cream:#f7f3ea;--sage:#e6ede2;--line:#e3e0d6;--fh:'Playfair Display',Georgia,serif;--fb:'Source Sans 3',system-ui,sans-serif;--max:1140px;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:var(--fb);font-size:18px;line-height:1.6;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--fh);line-height:1.12;margin:0}
+h2{font-size:clamp(1.9rem,5.4vw,2.8rem)}
+.eyebrow{display:block;font-weight:700;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:10px}
+.lead{font-size:1.1rem;color:var(--ink-2);max-width:40em}
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:var(--fh);font-size:1.6rem;color:var(--yew)}
+.brand b i{color:var(--clay);font-style:normal}
+.brand small{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);margin-top:4px}
+.nav{display:none}
+.top-call{display:inline-flex;align-items:center;gap:8px;background:var(--yew);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:10px 16px;font-size:.95rem;white-space:nowrap}
+.top-call svg{width:18px;height:18px}
+.top-call .num{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font-weight:700;font-size:1.05rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--clay);color:#fff}
+.btn-call:hover{background:var(--clay-d)}
+.btn-line{border-color:var(--yew);color:var(--yew)}
+.btn-line:hover{background:var(--sage)}
+.btn-yew{background:var(--yew);color:#fff}
+.hero{background:var(--cream);padding:40px 0 56px}
+.hero .wrap{display:grid;gap:34px;align-items:center}
+.tag{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.9rem;font-weight:600;color:var(--yew);margin-bottom:16px}
+.hero h1{font-size:clamp(2.3rem,8.4vw,4rem);color:var(--yew-d)}
+.hero h1 em{color:var(--clay)}
+.hero p{margin:18px 0 24px;font-size:1.14rem;color:var(--ink-2);max-width:32em}
+.ctas{display:flex;flex-direction:column;gap:12px}
+.hero small{display:block;margin-top:16px;color:var(--ink-2);font-size:.95rem}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mosaic img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.mosaic img:first-child{grid-column:span 2;aspect-ratio:4/3}
+.facts{background:var(--yew);color:#fff}
+.facts ul{list-style:none;margin:0 auto;padding:22px 16px;max-width:var(--max);display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.facts li{display:flex;flex-direction:column;line-height:1.25}
+.facts b{font-family:var(--fh);font-size:1.5rem}
+.facts span{font-size:.92rem;opacity:.9}
+section{padding:70px 0}
+.svc-grid{display:grid;gap:14px;margin-top:32px}
+.svc{padding:26px 24px;border-radius:var(--r);border:1px solid var(--line);background:#fff}
+.svc svg{width:34px;height:34px;color:var(--clay);margin-bottom:12px}
+.svc h3{font-size:1.35rem;color:var(--yew);margin-bottom:10px}
+.svc ul{margin:0;padding:0 0 0 18px;color:var(--ink-2)}
+.svc li{margin:4px 0}
+.svc .note{margin:12px 0 0;font-size:.92rem;font-weight:600;color:var(--yew-2)}
+.about{background:var(--sage)}
+.about .grid{display:grid;gap:34px;align-items:center}
+.about figure{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.about figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.creds span{padding:8px 15px;border-radius:999px;background:#fff;font-weight:600;font-size:.92rem;color:var(--yew)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:10px}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:8px;bottom:8px;background:rgba(22,41,27,.82);color:#fff;font-size:.8rem;padding:3px 10px;border-radius:999px}
+.extras{background:var(--cream)}
+.extras .grid{display:grid;gap:14px;margin-top:28px}
+.extra{background:#fff;border-radius:var(--r);padding:26px 24px;border:1px solid var(--line)}
+.extra h3{color:var(--yew);font-size:1.3rem;margin-bottom:8px}
+.extra p{margin:0;color:var(--ink-2)}
+.quotes{display:grid;gap:14px;margin-top:30px}
+blockquote{margin:0;padding:26px 24px;border-radius:var(--r);background:var(--cream);position:relative}
+blockquote p{margin:0 0 12px;font-family:var(--fh);font-size:1.15rem;line-height:1.45}
+blockquote cite{font-style:normal;color:var(--clay);font-weight:700;font-size:.92rem}
+.contact{background:var(--yew-d);color:#fff}
+.contact .grid{display:grid;gap:34px}
+.contact .eyebrow{color:#e7a47c}
+.contact .lead{color:rgba(255,255,255,.84)}
+.cards{display:grid;gap:10px;margin-top:24px}
+.cards a,.cards div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:var(--r);background:var(--yew-2);text-decoration:none}
+.cards svg{width:26px;height:26px;color:#e7a47c;flex:none}
+.cards small{display:block;color:rgba(255,255,255,.7);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em}
+.cards strong{font-size:1.04rem;word-break:break-word}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:24px;display:grid;gap:14px}
+form h3{font-size:1.6rem;color:var(--yew)}
+label{display:grid;gap:6px;font-weight:600;font-size:.94rem}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid #cfd6cf;border-radius:10px;width:100%;background:#fff}
+textarea{min-height:110px;resize:vertical}
+.form-note{margin:0;font-size:.86rem;color:var(--ink-2)}
+#formStatus{margin:0;font-weight:700;color:var(--yew)}
+footer{background:#0f1d13;color:rgba(255,255,255,.72);padding:44px 0 110px;font-size:.95rem}
+footer .grid{display:grid;gap:24px}
+footer a{color:#fff}
+footer .legal{margin-top:26px;font-size:.82rem;opacity:.7}
+.concept{background:#fff4c2;color:#4a3b00;text-align:center;font-size:.88rem;padding:10px 16px}
+.concept a{color:inherit;font-weight:700}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,29,19,.96)}
+.callbar .btn{min-height:50px;padding:0 10px}
+.callbar .btn-line{border-color:#fff;color:#fff}
+@media(min-width:700px){
+  .ctas{flex-direction:row}
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .extras .grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:1000px){
+  .nav{display:flex;gap:26px;font-size:.98rem}
+  .nav a{text-decoration:none;color:var(--ink-2)}
+  .nav a:hover{color:var(--yew)}
+  .top-call .num{display:inline}
+  .hero{padding:64px 0 76px}
+  .hero .wrap{grid-template-columns:1.1fr .9fr}
+  .svc-grid{grid-template-columns:repeat(4,1fr)}
+  .about .grid,.contact .grid{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  footer{padding-bottom:44px}
+  footer .grid{grid-template-columns:2fr 1fr 1fr}
+  .callbar{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Yew &amp; Me Garden Services Ltd"><b>Yew <i>&amp;</i> Me</b><small>Garden Services Ltd</small></a>
+    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#about">Michael Fisher</a><a href="#work">Portfolio</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <a class="top-call" href="tel:01249715619"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call<span class="num">&nbsp;01249 715619</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Gastard, Corsham &middot; since 2001</span>
+      <h1>One professional team for <em>your whole garden</em></h1>
+      <p>From day-to-day maintenance and hedge cutting to tree surgery, patios, ponds and full garden design and construction, all from Yew &amp; Me.</p>
+      <div class="ctas">
+        <a class="btn btn-call" href="tel:01249715619"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 01249 715619</a>
+        <a class="btn btn-line" href="#contact">Get a free quote</a>
+      </div>
+      <small>Founded by Michael Fisher NDH, BSc &middot; qualified, fully insured arboriculturalist</small>
+    </div>
+    <div class="mosaic">
+      <img src="img/striped-lawn-trellis-country-house.jpg" alt="Striped lawn and trellis in front of a stone country house" width="346" height="259">
+      <img src="img/stone-fountain-pool.jpg" alt="Tiered stone fountain in a circular pool" width="259" height="346">
+      <img src="img/sandstone-stepping-stones-gravel.jpg" alt="Sandstone stepping stones across a gravel garden" width="346" height="259">
+    </div>
+  </div>
+</section>
+
+<div class="facts"><ul>
+  <li><b>Since 2001</b><span>established in Gastard</span></li>
+  <li><b>NDH, BSc</b><span>qualified horticulturist</span></li>
+  <li><b>Insured</b><span>tree surgery by our arboriculturalist</span></li>
+  <li><b>One team</b><span>maintenance to construction</span></li>
+</ul></div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">Our services</span>
+    <h2>Everything your garden needs</h2>
+    <p class="lead">All work in your garden can be done by one professional company, from one hour once a year to a full-time groundsperson.</p>
+    <div class="svc-grid">
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 20V10M12 20V6M18 20v-8"/></svg><h3>Garden maintenance</h3><ul><li>Grass cutting, from prize lawns to paddocks</li><li>Hedge cutting, incl. tractor-mounted kit</li><li>Pond management and pump servicing</li><li>Patio cleaning and re-pointing</li><li>Teak furniture repair and oiling</li><li>Glass house overhaul and irrigation</li></ul></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-7M7 15h10l-5-12z"/></svg><h3>Tree surgery</h3><ul><li>Felling</li><li>Shaping</li><li>Reducing</li></ul><p class="note">Fully insured and carried out by our qualified arboriculturalist.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg><h3>Hard landscaping</h3><ul><li>Patios in concrete and natural stone</li><li>Decking in hard and soft wood</li><li>Fencing</li><li>Ponds, walls and steps</li></ul></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c0-6 0-10 6-14-6 0-9 2-10 6"/><path d="M12 14c-1-3-4-5-8-5 0 5 3 8 8 8"/></svg><h3>Soft landscaping &amp; design</h3><ul><li>Planting plans (from &pound;200)</li><li>Turfing and lawn seeding</li><li>Hard and soft landscape designs to council-approved standards</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Meet Michael Fisher</span>
+      <h2>A results gardener</h2>
+      <p class="lead">Michael has gardened professionally since 1990, starting with a Bath garden firm while studying horticulture. He set up Yew &amp; Me in 2001, restoring a neglected country-house garden, then a five-acre listed estate in Brislington.</p>
+      <p class="lead">Today he leads a team of four staff and trusted specialist subcontractors. The only acceptable result on any project is total client satisfaction.</p>
+      <div class="creds"><span>National Diploma in Horticulture</span><span>City &amp; Guilds Horticulture</span><span>BSc</span></div>
+    </div>
+    <figure>
+      <img src="img/terraced-lawns-sleeper-retaining.jpg" alt="Terraced lawns with timber retaining walls" width="259" height="346" loading="lazy">
+      <img src="img/brick-sleeper-steps.jpg" alt="Brick and timber steps leading to a cottage door" width="259" height="346" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <span class="eyebrow">Portfolio</span>
+    <h2>Recent gardens</h2>
+    <p class="lead">Patios, stonework, timber, water features, steps and formal gardens, built by the Yew &amp; Me team.</p>
+    <div class="gallery">
+      <figure><img src="img/formal-garden-gravel-hedging.jpg" alt="Formal garden with gravel and box hedging" width="346" height="259" loading="lazy"><figcaption>Formal garden</figcaption></figure>
+      <figure><img src="img/stone-fountain-pool.jpg" alt="Tiered stone fountain in a circular pool" width="259" height="346" loading="lazy"><figcaption>Water feature</figcaption></figure>
+      <figure><img src="img/slate-patio-feature-gravel.jpg" alt="Slate patio set in gravel" width="346" height="259" loading="lazy"><figcaption>Slate patio</figcaption></figure>
+      <figure><img src="img/brick-sleeper-steps.jpg" alt="Brick and timber steps to a cottage door" width="259" height="346" loading="lazy"><figcaption>Garden steps</figcaption></figure>
+      <figure><img src="img/circular-hardwood-deck.jpg" alt="Circular hardwood deck" width="346" height="178" loading="lazy"><figcaption>Circular deck</figcaption></figure>
+      <figure><img src="img/box-knot-garden.jpg" alt="Box knot garden beside a conservatory" width="346" height="259" loading="lazy"><figcaption>Knot garden</figcaption></figure>
+      <figure><img src="img/natural-stone-patio.jpg" alt="Natural stone patio" width="259" height="346" loading="lazy"><figcaption>Stone patio</figcaption></figure>
+      <figure><img src="img/sandstone-steps-path.jpg" alt="Sandstone steps and path" width="346" height="259" loading="lazy"><figcaption>Stone steps</figcaption></figure>
+      <figure><img src="img/new-lawn-striped-paddock.jpg" alt="Newly established striped lawn" width="346" height="259" loading="lazy"><figcaption>New lawn</figcaption></figure>
+      <figure><img src="img/garden-decking-steps.jpg" alt="Garden decking with steps" width="346" height="259" loading="lazy"><figcaption>Decking</figcaption></figure>
+      <figure><img src="img/slate-patio-trellis.jpg" alt="Slate patio with trellis" width="346" height="259" loading="lazy"><figcaption>Patio & trellis</figcaption></figure>
+      <figure><img src="img/featheredge-fence.jpg" alt="New featheredge fence" width="346" height="259" loading="lazy"><figcaption>Fencing</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="extras">
+  <div class="wrap">
+    <span class="eyebrow">Also from Yew &amp; Me</span>
+    <h2>Plants, talks &amp; more</h2>
+    <div class="grid">
+      <div class="extra"><h3>Plant sales</h3><p>Send your plant list and Michael will happily price it up. You'll be pleasantly surprised how competitive it is.</p></div>
+      <div class="extra"><h3>Garden club talks</h3><p>Composting, lawns, hedging, garden DIY, &ldquo;What's in a name?&rdquo; and Christmas fun, or a talk made for your club. From &pound;50 plus mileage.</p></div>
+      <div class="extra"><h3>Work with us</h3><p>Interested in horticulture? Send your CV with your experience, hours, tools and transport to info@yewandme.co.uk.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <span class="eyebrow">Client reviews</span>
+    <h2>What our customers say</h2>
+    <div class="quotes">
+      <blockquote><p>I am so very pleased with the steps you have made for me. I really had not expected them to look so attractive. They have already been much admired.</p><cite>Mrs A, Bath</cite></blockquote>
+      <blockquote><p>Thank you for the excellent work carried out on my garden &ndash; it has made such a great difference.</p><cite>Mrs B</cite></blockquote>
+      <blockquote><p>Thanks for your calm and efficient hard work. We really appreciate all you have done to make Foxdale look so good.</p><cite>Mr &amp; Mrs M</cite></blockquote>
+      <blockquote><p>The tree surgeon did a good neat job and cleared away all the debris. I could never have done that myself.</p><cite>Mrs V M</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Free quote</span>
+      <h2>Tell us about your garden</h2>
+      <p class="lead">Regular maintenance, a tree that needs attention or a whole new garden: give us a ring or send the details.</p>
+      <div class="cards">
+        <a href="tel:01249715619"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Office</small><strong>01249 715619</strong></span></a>
+        <a href="tel:07904519586"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Mobile</small><strong>07904 519586</strong></span></a>
+        <a href="mailto:info@yewandme.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>Email</small><strong>info@yewandme.co.uk</strong></span></a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Address</small><strong>14 The Close, Gastard, Corsham, Wiltshire SN13 9PX</strong></span></div>
+      </div>
+    </div>
+    <form id="quoteForm" novalidate>
+      <h3>Quote request</h3>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Town / postcode<input name="where"></label>
+      <label>What do you need?
+        <select name="job"><option>Garden maintenance</option><option>Hedge or grass cutting</option><option>Tree surgery</option><option>Patio, decking, walls or steps</option><option>Planting plan / garden design</option><option>Plant sales</option><option>Something else</option></select>
+      </label>
+      <label>Details<textarea name="msg" placeholder="Size of garden, what you have in mind, how often&hellip;"></textarea></label>
+      <button class="btn btn-yew" type="submit">Prepare my quote email</button>
+      <p id="formStatus" role="status" aria-live="polite"></p>
+      <p class="form-note">This opens your email app with a message to info@yewandme.co.uk &ndash; just press send. Prefer to talk? Call 01249 715619.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><strong style="color:#fff;font-family:var(--fh);font-size:1.4rem">Yew &amp; Me Garden Services</strong><p>Garden maintenance, tree surgery, landscaping and garden design around Corsham and Wiltshire. Established 2001 by Michael Fisher NDH, BSc.</p></div>
+      <div><strong style="color:#fff">Contact</strong><br><a href="tel:01249715619">01249 715619</a><br><a href="tel:07904519586">07904 519586</a><br><a href="mailto:info@yewandme.co.uk">info@yewandme.co.uk</a></div>
+      <div><strong style="color:#fff">Address</strong><br>14 The Close, Gastard<br>Corsham, Wiltshire<br>SN13 9PX</div>
+    </div>
+    <p class="legal">Yew And Me Garden Services Ltd &middot; Registered in England &amp; Wales, company no. 05481070</p>
+  </div>
+</footer>
+<div class="concept">Concept preview prepared for Yew &amp; Me Garden Services by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</div>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:01249715619">Call now</a>
+  <a class="btn btn-line" href="#contact">Free quote</a>
+</div>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target,s=document.getElementById('formStatus');
+  if(!f.name.value.trim()||!f.phone.value.trim()){s.style.color='#b3261e';s.textContent='Please add your name and phone number.';return;}
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\nEmail: '+f.email.value+'\nTown/postcode: '+f.where.value+'\nJob: '+f.job.value+'\n\n'+f.msg.value;
+  location.href='mailto:info@yewandme.co.uk?subject='+encodeURIComponent('Quote request – '+f.job.value)+'&body='+encodeURIComponent(body);
+  s.style.color='';s.textContent='Your email app should now open with the message ready. Please press send there. Nothing has been sent yet.';
+});
+</script>
+</body>
+</html>
