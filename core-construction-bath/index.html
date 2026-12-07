@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from Core Construction of Bath Ltd's own website:
+  img/logo.png                   <- https://www.coreconstructionofbath.uk/media/images/user-banner-images/39005/WebHeader3-1-1506586031-large.jpeg
+  img/hero-country-house.jpg     <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/Front-A.jpg
+  img/country-house-front.jpg    <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/conkwellafterphoto11.jpg
+  img/country-house-kitchen.jpg  <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/conkwellafterphoto9.jpg
+  img/country-house-terrace.jpg  <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/conkwellafterphoto13.jpg
+  img/oak-frame-garden-room.jpg  <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/W_3.jpg
+  img/oak-frame-interior.jpg     <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/W_4.jpg
+  img/stone-extension.jpg        <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/WN_2.jpg
+  img/cedar-clad-expansion.jpg   <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/M_2.jpg
+  img/full-renovation-2019.jpg   <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/D1.jpg
+  img/renovation-trusses.jpg     <- https://www.coreconstructionofbath.uk/media/images/user-images/39005/16.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Core Construction of Bath – website concept</title>
+<meta name="description" content="Core Construction of Bath Ltd, Trowbridge: new builds, refurbishments, extensions, oak frame and stone work within 30 miles of Bath.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#1C2320;--brand:#1B2A23;--brand-2:#24362D;--accent:#AD2A1E;--accent-d:#8C1F15;
+ --soft:#F4EEE4;--line:#DCD3C4;--muted:#5D665F;--onaccent:#FFFFFF;--warm:#E7C9A2;
+ --fh:'Spectral',Georgia,serif;--fb:'Karla',system-ui,-apple-system,sans-serif;--max:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:17.5px;line-height:1.62;color:var(--ink);background:#fff;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%}
+a{color:inherit}
+header.top a{text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:600;line-height:1.14;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(1.85rem,3vw,2.5rem)}
+.eyebrow{font-family:var(--fb);font-weight:700;font-size:.78rem;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+
+header.top{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:86px}
+.logo{height:34px;width:auto}
+.hnav{display:flex;align-items:center;gap:30px}
+.hnav nav{display:flex;gap:24px;font-weight:700;font-size:.93rem;letter-spacing:.01em}
+.hnav nav a:hover{color:var(--accent)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 24px;border-radius:2px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:background .18s,color .18s}
+.btn-call{background:var(--accent);color:var(--onaccent)}
+.btn-call:hover{background:var(--accent-d)}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:19px;height:19px;flex:none}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:580px;background:var(--brand);color:#fff}
+.hero-text{padding:76px 56px 76px max(24px,calc((100vw - var(--max))/2 + 24px));display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero .eyebrow{color:var(--warm);margin:0}
+.hero h1{font-size:clamp(2.2rem,3.9vw,3.35rem);font-weight:600}
+.hero p{font-size:1.1rem;max-width:33em;margin:0;color:#E2E7E2}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero-img{position:relative;overflow:hidden;margin:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;animation:reveal 1s ease-out both}
+.hero-img figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 18px 14px;color:#fff;font-size:.88rem;background:linear-gradient(transparent,rgba(16,24,20,.78))}
+@keyframes reveal{from{opacity:0;transform:scale(1.05)}to{opacity:1;transform:none}}
+
+.facts{background:var(--accent);color:var(--onaccent)}
+.facts ul{list-style:none;margin:0 auto;padding:20px 24px;max-width:var(--max);display:flex;flex-wrap:wrap;gap:8px 0}
+.facts li{font-weight:700;font-size:.97rem;padding:0 22px;border-left:1px solid rgba(255,255,255,.5);line-height:1.3}
+.facts li:first-child{border-left:0;padding-left:0}
+
+section{padding:92px 0}
+.split{display:grid;grid-template-columns:4fr 7fr;gap:56px}
+.lede{margin:18px 0 0;color:var(--muted);max-width:24em}
+
+.svc{padding:26px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:62px 1fr;gap:4px 14px}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc .n{font-family:var(--fh);font-size:1.05rem;font-weight:700;color:var(--accent);padding-top:5px;letter-spacing:.06em}
+.svc h3{font-size:1.4rem;margin-bottom:7px;font-weight:600}
+.svc p{margin:0;max-width:44em;color:#39423c}
+.svc ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.svc ul li{font-size:.86rem;font-weight:500;background:var(--soft);border:1px solid var(--line);padding:4px 11px;border-radius:2px}
+
+.work{background:var(--soft)}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:34px}
+.work .head p{margin:0;color:var(--muted);max-width:32em}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+figure.ph{margin:0;position:relative;overflow:hidden;background:#ded6c8;grid-column:span 2;aspect-ratio:4/3}
+figure.ph.wide{grid-column:span 3}
+figure.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+figure.ph:hover img{transform:scale(1.035)}
+figure.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:36px 14px 11px;color:#fff;font-size:.9rem;font-weight:500;background:linear-gradient(transparent,rgba(16,24,20,.78))}
+.tag{position:absolute;top:12px;left:12px;background:var(--accent);color:#fff;font-weight:700;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;padding:5px 10px;border-radius:2px}
+
+.about .intro{font-size:1.1rem;max-width:42em;margin:0 0 18px}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.checks li{position:relative;padding-left:30px;line-height:1.42}
+.checks li::before{content:"";position:absolute;left:0;top:.22em;width:19px;height:19px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+
+.area{background:var(--soft);border-top:1px solid var(--line)}
+.area p{margin:0;font-size:1.05rem;color:#39423c}
+.area p strong{color:var(--ink)}
+.area .towns{margin-top:18px;font-size:.98rem;color:var(--muted)}
+
+.contact{background:var(--ink);color:#fff}
+.contact .eyebrow{color:var(--warm)}
+.contact .split{align-items:start}
+.contact ul{list-style:none;padding:0;margin:22px 0 10px}
+.contact li{font-size:1.55rem;font-family:var(--fh);font-weight:600;margin:6px 0}
+.contact li a{text-decoration:none}
+.contact li a:hover{color:var(--warm)}
+.contact li span{font-family:var(--fb);font-weight:400;font-size:.92rem;opacity:.7;margin-left:8px}
+.contact .mail{font-size:1.05rem;margin:0 0 16px;word-break:break-word}
+.addr{opacity:.78;margin:0;font-size:.98rem}
+
+form{display:grid;gap:14px;background:#fff;color:var(--ink);padding:28px;border-radius:2px}
+label{font-weight:700;font-size:.93rem;display:grid;gap:6px}
+input,textarea{font:inherit;font-weight:400;padding:12px 14px;border:1.5px solid #c6c9c4;border-radius:2px;width:100%;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{border-color:var(--accent)}
+textarea{min-height:118px;resize:vertical}
+.formnote{font-size:.88rem;color:var(--muted);margin:0;font-weight:400}
+
+footer{background:#fff;color:#4c544e;font-size:.9rem;padding:28px 0 110px;border-top:1px solid var(--line)}
+footer p{margin:0 0 5px}
+footer a{color:var(--accent)}
+.dock{display:none}
+
+@media (max-width:980px){.hnav nav{display:none}}
+@media (max-width:860px){
+ body{font-size:16.5px}
+ header.top .wrap{min-height:68px;gap:10px}
+ .logo{height:auto;width:min(238px,58vw)}
+ header.top .btn-call span{display:none}
+ header.top .btn-call{padding:0 15px;min-height:46px}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-img{order:-1;aspect-ratio:4/3}
+ .hero-text{padding:38px 24px 46px}
+ .hero h1{font-size:2rem}
+ .hero p{font-size:1.03rem}
+ .ctas .btn{flex:1 1 100%}
+ .split{grid-template-columns:1fr;gap:26px}
+ section{padding:62px 0}
+ .facts li{flex:1 1 50%;border-left:0;padding:3px 14px 3px 0;font-size:.92rem}
+ .gallery{grid-template-columns:repeat(2,1fr);gap:10px}
+ figure.ph,figure.ph.wide{grid-column:span 1;aspect-ratio:4/3}
+ .gallery figure.ph:last-child{grid-column:span 2;aspect-ratio:16/10}
+ figure.ph figcaption{font-size:.79rem;padding:28px 10px 9px}
+ .checks{grid-template-columns:1fr}
+ .svc{grid-template-columns:44px 1fr}
+ .contact li{font-size:1.35rem}
+ form{padding:22px}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 14px rgba(0,0,0,.14);z-index:30}
+ .dock .btn-line{color:var(--ink)}
+}
+@media (max-width:400px){.logo{width:min(214px,54vw)}}
+@media (prefers-reduced-motion:reduce){.hero-img img{animation:none}figure.ph:hover img{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a href="#" aria-label="Core Construction of Bath home"><img class="logo" src="img/logo.png" alt="Core Construction of Bath Ltd" width="2021" height="150"></a>
+ <div class="hnav">
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">Why us</a><a href="#areas">Areas</a><a href="#quote">Contact</a></nav>
+  <a class="btn btn-call" href="tel:+447789867059"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>07789 867 059</span></a>
+ </div>
+</div></header>
+
+<main>
+<div class="hero">
+ <div class="hero-text">
+  <p class="eyebrow">Building contractor · Trowbridge, Wiltshire</p>
+  <h1>Renovations, extensions and new builds within 30 miles of Bath</h1>
+  <p>Core Construction is overseen by Coren Rowlands, with over 20 years of experience in the building industry. Our team of skilled craftsmen delivers the work you require to the highest standard, at an agreed cost and within an agreed time frame.</p>
+  <div class="ctas">
+   <a class="btn btn-call" href="tel:+447789867059">Call 07789 867 059</a>
+   <a class="btn btn-line" href="#quote">Ask about your project</a>
+  </div>
+ </div>
+ <figure class="hero-img"><img src="img/hero-country-house.jpg" alt="Bath stone country house in the Wiltshire countryside after a complete renovation by Core Construction" width="1400" height="1000" fetchpriority="high"><figcaption>Complete renovation of a Bath stone country house, Wiltshire</figcaption></figure>
+</div>
+
+<div class="facts"><ul>
+ <li>Over 20 years in the building industry</li>
+ <li>Overseen by Coren Rowlands</li>
+ <li>A team of skilled craftsmen</li>
+ <li>Agreed cost, agreed time frame</li>
+</ul></div>
+
+<section id="services"><div class="wrap split">
+ <div>
+  <p class="eyebrow">What we do</p>
+  <h2>From a garden room to a whole country house</h2>
+  <p class="lede">Our general services cover new builds, refurbishments, extensions, oak frame, commercial and special projects.</p>
+ </div>
+ <div>
+  <div class="svc"><span class="n">01</span><div><h3>New builds</h3><p>New build work taken on by our own team of skilled craftsmen, to the standard you require, at an agreed cost and within an agreed time frame.</p></div></div>
+  <div class="svc"><span class="n">02</span><div><h3>Refurbishments</h3><p>Complete renovations of older and period properties — including the full renovation of a Bath stone country house in the Wiltshire countryside, a project we are very proud of, and a full renovation and extension completed in 2019.</p></div></div>
+  <div class="svc"><span class="n">03</span><div><h3>Extensions</h3><p>Double storey extensions built in stone to sit with the house they join, and more unusual work: on one old stone house we lowered the floor and raised the roof of a single storey section to make it two storeys, finished in cedar cladding to match the rear of the house.</p>
+   <ul><li>Double storey stone extension</li><li>Cedar clad expansion</li><li>Garage converted to an annex</li></ul></div></div>
+  <div class="svc"><span class="n">04</span><div><h3>Oak frame</h3><p>Oak frame garden rooms, raised and glazed on site, with a lantern rooflight over the room and full width glazed doors opening onto the garden.</p></div></div>
+  <div class="svc"><span class="n">05</span><div><h3>Commercial</h3><p>Commercial building work is part of our general services. Tell us what you have in mind and we will tell you how we can help.</p></div></div>
+  <div class="svc"><span class="n">06</span><div><h3>Special projects</h3><p>One-off projects that do not fit a standard spec. The most recent was a particularly difficult renovation, taken room by room from bare stone and open fireplaces back to a finished house.</p>
+   <ul><li>Timber and zinc roofed glazed garden room</li><li>Garden works</li><li>New stone driveways</li></ul></div></div>
+ </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <div class="head">
+  <div><p class="eyebrow">Recent work</p><h2>Projects we are proud of</h2></div>
+  <p>Every photograph below is from Core Construction's own portfolio — country house renovation, oak frame, stone extensions and a full renovation completed in 2019.</p>
+ </div>
+ <div class="gallery">
+  <figure class="ph wide"><img src="img/country-house-front.jpg" alt="Front elevation of a renovated Bath stone country house with gravel drive and formal planting" width="1400" height="1000" loading="lazy"><span class="tag">Country house</span><figcaption>Complete renovation of a Bath stone country house, Wiltshire</figcaption></figure>
+  <figure class="ph wide"><img src="img/country-house-kitchen.jpg" alt="New kitchen with dark blue island, stone floor and hanging pan rack in the renovated country house" width="1600" height="1143" loading="lazy"><figcaption>New kitchen, country house renovation</figcaption></figure>
+  <figure class="ph"><img src="img/country-house-terrace.jpg" alt="Stone terrace and wide stone steps leading down to the garden at the country house" width="1400" height="1000" loading="lazy"><figcaption>Stone terrace and steps</figcaption></figure>
+  <figure class="ph"><img src="img/oak-frame-interior.jpg" alt="Inside an oak frame garden room with lantern rooflight and full width glazed doors onto the garden" width="1600" height="1200" loading="lazy"><span class="tag">Oak frame</span><figcaption>Inside the oak frame garden room</figcaption></figure>
+  <figure class="ph"><img src="img/oak-frame-garden-room.jpg" alt="Oak frame garden room with flat roof and paved terrace at the rear of a brick and stone house" width="1500" height="1125" loading="lazy"><figcaption>Oak frame garden room</figcaption></figure>
+  <figure class="ph wide"><img src="img/stone-extension.jpg" alt="Newly completed double storey Bath stone extension with sash windows and stone quoins" width="1600" height="1200" loading="lazy"><figcaption>Double storey stone extension, nearing completion</figcaption></figure>
+  <figure class="ph wide"><img src="img/cedar-clad-expansion.jpg" alt="Old stone house with a new double storey cedar clad section replacing a single storey wing" width="1600" height="1200" loading="lazy"><figcaption>Floor lowered, roof raised and cedar clad</figcaption></figure>
+  <figure class="ph wide"><img src="img/full-renovation-2019.jpg" alt="House after full renovation and extension with new stone driveway and timber garden room" width="1024" height="768" loading="lazy"><figcaption>Full renovation and extension, completed 2019</figcaption></figure>
+  <figure class="ph wide"><img src="img/renovation-trusses.jpg" alt="Finished room with restored oak roof trusses, plank door and cast iron radiator after a difficult renovation" width="1600" height="1200" loading="lazy"><span class="tag">Special project</span><figcaption>A difficult renovation, finished</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap split">
+ <div><p class="eyebrow">Why Core Construction</p><h2>Pride in professional craftsmanship</h2></div>
+ <div>
+  <p class="intro">At Core Construction we take pride in our professional craftsmanship, overseen by Coren Rowlands with over 20 years of experience in the building industry. Our team of skilled craftsmen is here to deliver the work that you require to the highest standard.</p>
+  <ul class="checks">
+   <li>Over 20 years of experience in the building industry</li>
+   <li>Every project overseen by Coren Rowlands</li>
+   <li>A team of skilled craftsmen</li>
+   <li>Work delivered to the highest standard</li>
+   <li>An agreed cost before work starts</li>
+   <li>An agreed time frame for the work</li>
+   <li>Happy to talk through a project you are only considering</li>
+   <li>Core Construction of Bath Ltd, company no. 09467532</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="area" id="areas"><div class="wrap split">
+ <div><p class="eyebrow">Where we work</p><h2>Thirty miles around Bath</h2></div>
+ <div>
+  <p>We are based in <strong>Trowbridge</strong> and cover the area <strong>30 miles around Bath</strong>.</p>
+  <p class="towns">That takes in Bath, Bradford on Avon, Bristol, Box, Calne, Castle Combe, Chippenham, Corsham, Devizes, Frome, Keynsham, Melksham, Midsomer Norton, Radstock, Shepton Mallet, Trowbridge, Warminster, Wells, Westbury and the villages in between.</p>
+ </div>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap split">
+ <div>
+  <p class="eyebrow">Get in touch</p>
+  <h2>Tell us about your project</h2>
+  <ul><li><a href="tel:+447789867059">07789 867 059</a> <span>Mobile</span></li></ul>
+  <p class="mail"><a href="mailto:info@coreconstructionofbath.uk">info@coreconstructionofbath.uk</a></p>
+  <p class="addr">Core Construction of Bath Ltd, Trowbridge, Wiltshire BA14 8BG</p>
+ </div>
+ <form id="qf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>What are you planning?<textarea name="msg" required placeholder="e.g. a two storey stone extension on a cottage near Bradford on Avon"></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with your enquiry addressed to info@coreconstructionofbath.uk, ready to send. Or call 07789 867 059.</p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <p>© Core Construction of Bath Ltd. Registered in England and Wales, company no. 09467532. Trowbridge, Wiltshire BA14 8BG.</p>
+ <p>Concept preview prepared for Core Construction of Bath by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p>
+</div></footer>
+
+<nav class="dock" aria-label="Quick contact">
+ <a class="btn btn-call" href="tel:+447789867059">Call now</a>
+ <a class="btn btn-line" href="#quote">Get a quote</a>
+</nav>
+
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var body='Name: '+f.elements['name'].value+'\nPhone: '+f.elements['phone'].value+'\n\n'+f.elements['msg'].value;
+location.href='mailto:info@coreconstructionofbath.uk?subject='+encodeURIComponent('Building enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
