@@ -1,0 +1,12 @@
+Business: Truestead Construction Ltd (kitchens, bathrooms, bespoke joinery and general construction, Tetbury)
+Website: https://truesteadconstruction.co.uk/  ("Website Coming Soon" holding page)
+
+The holding page carries only the logo, so there are no project photos to work from. As a brand new
+company (incorporated 4 March 2026) this would be their first real website, so photos of finished
+kitchens, bathrooms and joinery will need to come from the business.
+
+Logo: https://truesteadconstruction.co.uk/truestead-logo.png
+
+Photos: none available on the website.
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

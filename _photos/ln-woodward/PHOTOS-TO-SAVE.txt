@@ -1,0 +1,13 @@
+Business: L & N Woodward Ltd (Fairford, Gloucestershire)
+Website: http://lnwoodward.co.uk/  (a single "We are rebuilding our site" holding page)
+
+There are no project photos on the site at all - only the logo and a header strip. Photos of their
+carpentry, joinery and refurbishment work will have to come from the business itself (or from their
+social media, with their permission).
+
+Logo: http://lnwoodward.co.uk/logo.png
+Header strip: http://lnwoodward.co.uk/header.png
+
+Photos: none available on the website.
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

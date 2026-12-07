@@ -1,0 +1,36 @@
+Business: Bath Style Limited (Chippenham registered office; trades from Unit 8a Greenway Farm, Wick, Bristol BS30 5RL)
+Website: http://bathstyle.com/
+
+The site has about 40 of their own project photos, but the largest versions are only 373x361 pixels
+(EXIF shows a FinePix S304 from 2004), far too small for a demo hero or gallery. Larger originals
+from the business would be best. Note the registered office is Chippenham but they trade from Bristol.
+
+Logo: http://bathstyle.com/assets/bs-mb-left.gif
+
+Photos (largest versions on the site, all ~373px):
+http://bathstyle.com/assets/bs-pic-01-l.jpg
+http://bathstyle.com/assets/bs-pic-02-l.jpg
+http://bathstyle.com/assets/bs-pic-06-l.jpg
+http://bathstyle.com/assets/bs-pic-16-lansdown-park-042-l.jpg
+http://bathstyle.com/assets/bs-pic-16-lansdown-park-043-l.jpg
+http://bathstyle.com/assets/bs-pic-20-thecircus-030-l.jpg
+http://bathstyle.com/assets/bs-pic-aoc-002-l.jpg
+http://bathstyle.com/assets/bs-pic-aoc-030-l.jpg
+http://bathstyle.com/assets/bs-pic-aoc-034-l.jpg
+http://bathstyle.com/assets/bs-pic-aoc-038-l.jpg
+http://bathstyle.com/assets/bs-pic-duck-02-l.jpg
+http://bathstyle.com/assets/bs-pic-duck-04-l.jpg
+http://bathstyle.com/assets/bs-pic-duck-05-l.jpg
+http://bathstyle.com/assets/bs-pic-duck-07-l.jpg
+http://bathstyle.com/assets/bs-pic-duck-08-l.jpg
+http://bathstyle.com/assets/bs-pic-duck-09-l.jpg
+http://bathstyle.com/assets/bs-pic-gen-03-l.jpg
+http://bathstyle.com/assets/bs-pic-gen-04-l.jpg
+http://bathstyle.com/assets/bs-pic-gen-05-l.jpg
+http://bathstyle.com/assets/bs-pic-gen-06-l.jpg
+http://bathstyle.com/assets/bs-pic-gen-07-l.jpg
+http://bathstyle.com/assets/bs-pic-gen-08-l.jpg
+http://bathstyle.com/assets/bs-pic-gen-09-l.jpg
+http://bathstyle.com/assets/bs-pic-gen-10-l.jpg
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.

@@ -1,0 +1,11 @@
+Business: C. J. Hooper Limited (building maintenance and construction, Chippenham)
+Website: http://cjhooper.co.uk/  (one screen of contact details, no services or gallery)
+
+There are no images on the site at all - not even a logo. Everything will have to come from the
+business: a few photos of recent jobs, and a logo if they have one.
+
+Logo: none on the site.
+
+Photos: none available on the website.
+
+Save these images into this folder (any file names; put 'logo' in the logo's name). The next run builds the demo.
