@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Photos and logo taken from Rose Cottage Carpentry's own website:
+  img/logo.png                    <- http://rosecottagecarpentry.co.uk/img/logo.png
+  img/hero-garden-studio.jpg      <- http://rosecottagecarpentry.co.uk/gallery/gc/gc20.jpg
+  img/oak-staircase.jpg           <- http://rosecottagecarpentry.co.uk/gallery/sc/sc10.jpg
+  img/bespoke-kitchen.jpg         <- http://rosecottagecarpentry.co.uk/gallery/bk/bk06.jpg
+  img/witney-cottage-frame.jpg    <- http://rosecottagecarpentry.co.uk/gallery/wc/wc21.jpg
+  img/oak-frame-barn.jpg          <- http://rosecottagecarpentry.co.uk/gallery/of/of08.jpg
+  img/oak-carport.jpg             <- http://rosecottagecarpentry.co.uk/gallery/cp/cp03.jpg
+  img/garden-office.jpg           <- http://rosecottagecarpentry.co.uk/gallery/do/do13.jpg
+  img/studio-interior.jpg         <- http://rosecottagecarpentry.co.uk/gallery/gc/gc18.jpg
+  img/oak-roof-frame.jpg          <- http://rosecottagecarpentry.co.uk/gallery/gc/gc26.jpg
+  img/bespoke-french-doors.jpg    <- http://rosecottagecarpentry.co.uk/gallery/bd/bd12.jpg
+  img/fitted-alcove-shelving.jpg  <- http://rosecottagecarpentry.co.uk/gallery/bf/bf09.jpg
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rose Cottage Carpentry – website concept</title>
+<meta name="description" content="Rose Cottage Carpentry, Sutton near Witney: bespoke kitchens, staircases, oak frame buildings, carports and full project management across Oxfordshire.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#2B1F16;--deep:#3A2A1C;--deeper:#241A12;--accent:#9A5522;--accent-d:#7E4318;
+ --soft:#F6EFE4;--cream:#FCF8F2;--line:rgba(43,31,22,.14);--muted:#6B5B4C;--onaccent:#FFFFFF;
+ --fh:'Bitter',Georgia,serif;--fb:'Karla',system-ui,-apple-system,sans-serif;--max:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:17.5px;line-height:1.62;color:var(--ink);background:var(--cream)}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.14;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(1.85rem,3vw,2.5rem)}
+.eyebrow{font-weight:700;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+
+/* header */
+header.top{background:var(--cream);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+header.top a{text-decoration:none}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:92px}
+.logo{height:56px;width:auto}
+.hnav{display:flex;align-items:center;gap:28px}
+.hnav nav{display:flex;gap:24px;font-weight:700;font-size:.95rem}
+.hnav nav a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:var(--fb);transition:background .2s,color .2s}
+.btn-call{background:var(--accent);color:var(--onaccent)}
+.btn-call:hover{background:var(--accent-d)}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.btn-line:hover{background:rgba(154,85,34,.1)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{background:var(--deep);color:#fff;display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch}
+.hero-text{padding:76px 56px 76px max(24px,calc((100vw - var(--max))/2 + 24px));display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero .eyebrow{color:#E8B88C;margin:0}
+.hero h1{font-size:clamp(2.15rem,3.8vw,3.3rem)}
+.hero p{font-size:1.12rem;max-width:33em;margin:0;color:rgba(255,255,255,.88)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.hero-img{position:relative;overflow:hidden;margin:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;animation:reveal 1s ease-out both}
+.hero-img figcaption{position:absolute;left:14px;bottom:14px;background:rgba(36,26,18,.84);color:#fff;font-size:.82rem;padding:6px 12px;border-radius:999px}
+@keyframes reveal{from{opacity:0;transform:scale(1.05)}to{opacity:1;transform:none}}
+
+/* facts */
+.facts{background:var(--deeper);color:#F3E7D8}
+.facts ul{list-style:none;margin:0 auto;padding:20px 24px;max-width:var(--max);display:flex;flex-wrap:wrap;gap:8px 0}
+.facts li{font-weight:700;font-size:.97rem;padding:2px 22px;border-left:1px solid rgba(243,231,216,.35);line-height:1.35}
+.facts li:first-child{border-left:0;padding-left:0}
+
+section{padding:92px 0}
+.split{display:grid;grid-template-columns:4fr 7fr;gap:52px}
+.lede{margin:16px 0 0;color:var(--muted);max-width:24em}
+
+/* services */
+.svc{padding:24px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:54px 1fr;gap:4px 16px}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc .n{font-family:var(--fh);font-size:1.05rem;color:var(--accent);padding-top:5px}
+.svc h3{font-size:1.38rem;margin-bottom:6px}
+.svc p{margin:0;max-width:44em;color:#4a3b2e}
+.svc ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.svc ul li{font-size:.86rem;background:var(--soft);padding:5px 12px;border-radius:999px}
+
+/* work */
+.work{background:var(--soft)}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.work .head p{margin:0;color:var(--muted);max-width:30em}
+figure.ph{margin:0;position:relative;overflow:hidden;border-radius:6px;background:#d8cdbd;aspect-ratio:4/3}
+figure.ph img{width:100%;height:100%;object-fit:cover}
+figure.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;color:#fff;font-size:.92rem;font-weight:500;background:linear-gradient(transparent,rgba(26,18,12,.78))}
+.banner{aspect-ratio:8/3;margin-bottom:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+/* why */
+.why p{font-size:1.1rem;max-width:40em;margin:0 0 16px}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.checks li{position:relative;padding-left:30px;line-height:1.45}
+.checks li::before{content:"";position:absolute;left:0;top:.25em;width:19px;height:19px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+
+/* quotes */
+.quotes{background:var(--deep);color:#fff}
+.quotes .eyebrow{color:#E8B88C}
+.lead-quote{margin:34px 0 28px;padding:30px 32px;background:rgba(255,255,255,.06);border-left:4px solid var(--accent);border-radius:4px}
+.lead-quote p{font-family:var(--fh);font-weight:600;font-size:1.22rem;line-height:1.5;margin:0 0 16px}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.qgrid blockquote{margin:0;padding:24px;background:rgba(255,255,255,.05);border-top:3px solid var(--accent);border-radius:4px}
+.qgrid blockquote p{font-family:var(--fh);font-weight:600;font-size:1.04rem;line-height:1.5;margin:0 0 14px}
+cite{font-style:normal;opacity:.78;font-size:.93rem;display:block}
+
+/* area */
+.area{font-size:1.08rem;margin:0;color:#4a3b2e}
+.area strong{color:var(--ink)}
+.places{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.places li{font-size:.88rem;background:var(--soft);padding:5px 12px;border-radius:999px}
+
+/* contact */
+.contact{background:var(--deeper);color:#fff}
+.contact .eyebrow{color:#E8B88C}
+.contact .split{align-items:start}
+.contact ul{list-style:none;padding:0;margin:22px 0 10px}
+.contact li{font-size:1.5rem;font-family:var(--fh);font-weight:700;margin:8px 0}
+.contact li a{text-decoration:none}
+.contact li span{font-family:var(--fb);font-weight:400;font-size:.9rem;opacity:.68;margin-left:8px;letter-spacing:.02em}
+.contact .mail{font-size:1.05rem;margin:0 0 18px;word-break:break-word}
+.addr{opacity:.78;line-height:1.5;margin:0;font-size:.98rem}
+form{display:grid;gap:14px;background:var(--cream);color:var(--ink);padding:28px;border-radius:8px}
+form h3{font-size:1.25rem;margin-bottom:-2px}
+label{font-weight:700;font-size:.93rem;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border:1.5px solid #cdbfae;border-radius:5px;width:100%;background:#fff;color:var(--ink)}
+textarea{min-height:118px;resize:vertical}
+.formnote{font-size:.87rem;color:var(--muted);margin:0}
+
+footer{background:var(--cream);color:#5c4d40;font-size:.9rem;padding:28px 0 110px;border-top:1px solid var(--line)}
+footer p{margin:0 0 5px}
+.dock{display:none}
+
+@media (max-width:980px){.hnav nav{display:none}}
+@media (max-width:860px){
+ body{font-size:16.5px}
+ header.top .wrap{min-height:70px}
+ .logo{height:40px}
+ header.top .btn-call span{display:none}
+ header.top .btn-call{padding:0 16px;min-height:46px}
+ .hero{grid-template-columns:1fr}
+ .hero-img{order:-1;aspect-ratio:4/3}
+ .hero-text{padding:36px 24px 44px}
+ .hero h1{font-size:2rem}
+ .facts li{flex:1 1 50%;border-left:0;padding:3px 14px 3px 0;font-size:.92rem}
+ section{padding:60px 0}
+ .split{grid-template-columns:1fr;gap:26px}
+ .svc{grid-template-columns:40px 1fr}
+ .banner{aspect-ratio:16/9;margin-bottom:10px}
+ .gallery{grid-template-columns:1fr 1fr;gap:10px}
+ .gallery .wide{grid-column:span 2}
+ figure.ph figcaption{font-size:.8rem;padding:26px 10px 9px}
+ .checks{grid-template-columns:1fr}
+ .qgrid{grid-template-columns:1fr;gap:16px}
+ .lead-quote{padding:24px}
+ .lead-quote p{font-size:1.08rem}
+ .contact li{font-size:1.32rem}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--cream);box-shadow:0 -2px 14px rgba(43,31,22,.18);z-index:30}
+ .dock .btn-line{color:var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){.hero-img img{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+ <a href="#" aria-label="Rose Cottage Carpentry home"><img class="logo" src="img/logo.png" alt="Rose Cottage Carpentry and Building Contractors Ltd" width="778" height="150"></a>
+ <div class="hnav">
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#why">Why us</a><a href="#quote">Contact</a></nav>
+  <a class="btn btn-call" href="tel:+441865884083"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>01865 884083</span></a>
+ </div>
+</div></header>
+
+<main>
+
+<div class="hero">
+ <div class="hero-text">
+  <p class="eyebrow">Family-run carpenters &amp; builders · Sutton, Witney</p>
+  <h1>Bespoke kitchens, staircases and oak frame buildings, made in Oxfordshire</h1>
+  <p>Rose Cottage Carpentry have been constructing in Oxfordshire for over 25 years. Every carpenter is apprenticeship-served to advanced craft level, and we can manage your whole project &mdash; from plans to paint.</p>
+  <div class="ctas"><a class="btn btn-call" href="tel:+441865884083">Call 01865 884083</a><a class="btn btn-line" href="#quote">Free, no-obligation quote</a></div>
+ </div>
+ <figure class="hero-img"><img src="img/hero-garden-studio.jpg" alt="Cedar-clad garden studio with shingle roof and green-painted windows, built in a leafy garden at Hungerford" width="1200" height="900" fetchpriority="high"><figcaption>Garden studio, Hungerford</figcaption></figure>
+</div>
+
+<div class="facts"><ul>
+ <li>Family run, over 25 years</li>
+ <li>Apprenticeship-served craftsmen</li>
+ <li>Within 25 miles of Witney</li>
+ <li>Free, no-obligation quotations</li>
+</ul></div>
+
+<section id="services"><div class="wrap split">
+ <div>
+  <p class="eyebrow">What we do</p>
+  <h2>From a single staircase to a whole oak-framed building</h2>
+  <p class="lede">A friendly, reliable service, delivering quality work at a value-for-money price.</p>
+ </div>
+ <div>
+  <div class="svc"><span class="n">01</span><div>
+   <h3>Bespoke kitchens</h3>
+   <p>Hand-made kitchens designed around the room they go in, from painted shaker cabinetry and islands to deep pan drawers and tall oven housings. We also fit premade kitchens if that suits your budget better.</p>
+  </div></div>
+  <div class="svc"><span class="n">02</span><div>
+   <h3>Staircases</h3>
+   <p>Staircases made and fitted to measure, in oak and softwood, including newels, strings, spindles and handrails for new builds, conversions and replacement stairs.</p>
+  </div></div>
+  <div class="svc"><span class="n">03</span><div>
+   <h3>Oak frame buildings &amp; carports</h3>
+   <p>Oak frame buildings, cart barns, carports, garages and garden studios &mdash; frame, cladding, roof and joinery, raised on site by our own carpenters.</p>
+  </div></div>
+  <div class="svc"><span class="n">04</span><div>
+   <h3>Bespoke doors, furniture &amp; storage</h3>
+   <p>Front doors, internal doors, French doors and gates made for the opening they fill, plus fitted wardrobes, bookcases, alcove shelving and bespoke storage solutions.</p>
+  </div></div>
+  <div class="svc"><span class="n">05</span><div>
+   <h3>Extensions, conversions &amp; renovations</h3>
+   <p>Loft conversions, garage conversions, extensions, refurbishments and renovations &mdash; including bespoke timber outhouses and garden rooms.</p>
+  </div></div>
+  <div class="svc"><span class="n">06</span><div>
+   <h3>Carpentry and finishing throughout</h3>
+   <p>All the work that finishes a job properly:</p>
+   <ul>
+    <li>Flooring</li><li>Skirting &amp; architraves</li><li>First &amp; second fix carpentry</li><li>Internal doors</li>
+    <li>Bathrooms</li><li>Tiling</li><li>Decking</li><li>Pergolas &amp; pagodas</li>
+    <li>Garden patios, paths &amp; retaining walls</li>
+   </ul>
+  </div></div>
+  <div class="svc"><span class="n">07</span><div>
+   <h3>Full project management</h3>
+   <p>Using a selected team of professional tradesmen, we can manage your entire project. From plans to paint.</p>
+  </div></div>
+ </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <div class="head">
+  <div><p class="eyebrow">Recent work</p><h2>Some of what we have built</h2></div>
+  <p>Kitchens, staircases, oak frames and garden buildings across Oxfordshire and the surrounding counties.</p>
+ </div>
+
+ <figure class="ph banner"><img src="img/oak-staircase.jpg" alt="Oak staircase with turned newel posts rising past full-height windows in a new oak-framed home" width="1200" height="450" loading="lazy"><figcaption>Oak staircase in a new oak-framed home</figcaption></figure>
+
+ <div class="gallery">
+  <figure class="ph"><img src="img/bespoke-kitchen.jpg" alt="Bespoke painted kitchen with island, stone worktop, built-in ovens and open shelving" width="1200" height="900" loading="lazy"><figcaption>Bespoke kitchen with island</figcaption></figure>
+  <figure class="ph"><img src="img/oak-frame-barn.jpg" alt="Stone barn with new oak frame glazed doors and boarded shutters opening onto a lawn" width="1200" height="900" loading="lazy"><figcaption>Oak frame doors and shutters</figcaption></figure>
+  <figure class="ph"><img src="img/witney-cottage-frame.jpg" alt="Timber-framed cottage extension with white infill panels, stone plinth and leaded windows at Witney" width="1200" height="900" loading="lazy"><figcaption>Witney Cottage</figcaption></figure>
+  <figure class="ph"><img src="img/oak-carport.jpg" alt="Oak carport with shingle hipped roof and open bays beside a parked car" width="960" height="720" loading="lazy"><figcaption>Oak carport</figcaption></figure>
+  <figure class="ph"><img src="img/garden-office.jpg" alt="Cedar-clad garden office with timber veranda and glazed doors in a town garden" width="1200" height="900" loading="lazy"><figcaption>Denchworth Office</figcaption></figure>
+  <figure class="ph"><img src="img/oak-roof-frame.jpg" alt="Green oak roof trusses and rafters seen from below during construction" width="1200" height="900" loading="lazy"><figcaption>Oak roof frame going up</figcaption></figure>
+  <figure class="ph"><img src="img/studio-interior.jpg" alt="Finished studio interior with timber-lined walls, roof lights and a bespoke arched double door" width="1200" height="900" loading="lazy"><figcaption>Hungerford Studio, inside</figcaption></figure>
+  <figure class="ph"><img src="img/bespoke-french-doors.jpg" alt="Bespoke painted French doors set in a dark weatherboarded wall framed by climbing roses" width="1200" height="900" loading="lazy"><figcaption>Bespoke French doors</figcaption></figure>
+  <figure class="ph wide"><img src="img/fitted-alcove-shelving.jpg" alt="Sitting room with fitted alcove shelving and cupboards either side of a stone fireplace" width="1200" height="909" loading="lazy"><figcaption>Fitted alcove shelving and cupboards</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="quotes"><div class="wrap">
+ <p class="eyebrow">What clients say</p>
+ <h2>Craftsmanship in the village</h2>
+ <blockquote class="lead-quote">
+  <p>&ldquo;Our front door was old, draughty and not in keeping with our period house. Phil has produced a beautiful, bespoke oak door that looks stunning, fits the house properly, is insulated and is exactly what we wanted. The door, and the new frame and panelling above, have transformed the entrance to the house: next will be the back door which is also rotting. Best is that Phil is happy to discuss exactly what is needed, and make the door precisely for each space. It&rsquo;s wonderful that we have such craftsmanship in our village&rdquo;</p>
+  <cite>Professor David Thomas</cite>
+ </blockquote>
+ <div class="qgrid">
+  <blockquote><p>&ldquo;It is rare to find a tradesman who is willing to go the extra yard to complete on time and to a very high standard. Many thanks Phil&rdquo;</p><cite>Interior Designer, Bampton</cite></blockquote>
+  <blockquote><p>&ldquo;We entrusted Phil with our project while we took our annual holiday. The kitchen was finished by our return and the house was spotless. Great job Phil&rdquo;</p><cite>Private Client, Witney</cite></blockquote>
+  <blockquote><p>&ldquo;My project evolved as we went along. Thanks Phil for being flexible and staying positive&rdquo;</p><cite>Private Client, Oxford</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="why" id="why"><div class="wrap split">
+ <div><p class="eyebrow">Why Rose Cottage</p><h2>We care about the work we do</h2></div>
+ <div>
+  <p>A family run, friendly and reliable service with over 25 years experience working with wood means we know how to bring your ideas to life in the most cost effective way.</p>
+  <ul class="checks">
+   <li>Family run business, constructing in Oxfordshire for over 25 years</li>
+   <li>All carpenters apprenticeship-served to advanced craft level</li>
+   <li>Finely honed skills and appropriate material selection on every job</li>
+   <li>A selected team of professional tradesmen for the whole project</li>
+   <li>Quality work at a value-for-money price</li>
+   <li>Free, no-obligation quotations</li>
+  </ul>
+ </div>
+</div></section>
+
+<section><div class="wrap split">
+ <div><p class="eyebrow">Where we work</p><h2>Within 25 miles of Witney</h2></div>
+ <div>
+  <p class="area">We are based at <strong>Sutton, near Witney</strong>, and work within a 25 mile radius, delivering a quality service at a value for money price.</p>
+  <ul class="places">
+   <li>Witney</li><li>Sutton</li><li>Oxford</li><li>Bampton</li><li>Burford</li><li>Carterton</li>
+   <li>Eynsham</li><li>Woodstock</li><li>Abingdon</li><li>Faringdon</li><li>Chipping Norton</li><li>Wantage</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap split">
+ <div>
+  <p class="eyebrow">Free, no-obligation quotation</p>
+  <h2>Tell us about your project</h2>
+  <ul>
+   <li><a href="tel:+441865884083">01865 884083</a> <span>Landline</span></li>
+   <li><a href="tel:+447879448474">07879 448474</a> <span>Mobile</span></li>
+  </ul>
+  <p class="mail"><a href="mailto:info@rosecottagecarpentry.co.uk">info@rosecottagecarpentry.co.uk</a></p>
+  <p class="addr">1 Rose Cottage, Sutton Lane<br>Sutton, Witney<br>Oxfordshire OX29 5RY</p>
+ </div>
+ <form id="qf" novalidate>
+  <h3>Ask for a quote</h3>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>What would you like made or built?<textarea name="msg" required placeholder="e.g. a bespoke oak staircase for a barn conversion near Witney"></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with your enquiry addressed to info@rosecottagecarpentry.co.uk, ready to send. Or call 01865 884083.</p>
+ </form>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+ <p>&copy; Rose Cottage Carpentry and Building Contractors Limited. Registered in England and Wales, company no. 07565598. 1 Rose Cottage, Sutton Lane, Sutton, Witney OX29 5RY.</p>
+ <p>Concept preview prepared for Rose Cottage Carpentry by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p>
+</div></footer>
+
+<nav class="dock" aria-label="Quick contact">
+ <a class="btn btn-call" href="tel:+441865884083">Call now</a>
+ <a class="btn btn-line" href="#quote">Get a quote</a>
+</nav>
+
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var body='Name: '+f.elements['name'].value+'\nPhone: '+f.elements['phone'].value+'\n\n'+f.elements['msg'].value;
+location.href='mailto:info@rosecottagecarpentry.co.uk?subject='+encodeURIComponent('Carpentry enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
