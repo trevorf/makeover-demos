@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<!-- Concept by Trevelyn. Logo, badges and photos taken from Derrick and Son Limited's own website (derrickandsonltd.com):
+  img/logo.png                      <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552425851136-Q8PHIYTIT0KBHO4VEFVL/Derrick_Logo_DarkBlue_v1-01.png?format=750w
+  img/fmb-badge.png                 <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1571251549487-ARBC3SK0M7KCDR26VMWC/fmb-logo.png?format=1000w
+  img/trustmark-badge.png           <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1571255100643-9894CWHXOQT3212SDQNH/trustmark-logo-resized.jpg?format=1000w
+  img/hero.jpg                      <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428099958-KYOWRYGUVXKF8H4N7JST/IMG_1045.jpg?format=1500w
+  img/atrium-porch.jpg              <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1684316683790-G46ETBTKVMO2ZRNDRJGW/image-asset.jpg?format=1500w
+  img/garden-extension-terrace.jpg  <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428090885-XLLAOO0ZS99GAIBFL5F0/IMG_0222.jpg?format=1500w
+  img/cottage-extension.jpg         <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428106518-YX8FT72X9C5XWBHMS6KJ/IMG_1219.jpg?format=1500w
+  img/lantern-interior.jpg          <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428096535-OLRGKO3A5PAZ4VKOA66U/IMG_1058.jpg?format=1500w
+  img/living-glazing.jpg            <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428111084-CFP7S26T698CKIOHSGFI/IMG_1309.jpg?format=1500w
+  img/stone-extension-doors.jpg     <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428121133-8XAVTDJYO8A7BKIA52JO/IMG_1632.jpg?format=1500w
+  img/oak-brick-extension.jpg       <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428141155-9MHKLH3ITSIQ1EEW6Y53/IMG_4113.jpg?format=1500w
+  img/oak-gable-extension.jpg       <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428152867-NLJVCVI3RVC98VWUIHP9/IMG_4834.jpg?format=1500w
+  img/living-room-finished.jpg      <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428163877-Q8OKB6T23D9FUQWJGCCD/IMG_6442.jpg?format=1500w
+  img/new-build-house.jpg           <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428173523-KYQ6F96ZDZZ2G9M996IR/IMG_7008.jpg?format=1500w
+  img/oak-porch-annexe.jpg          <- https://images.squarespace-cdn.com/content/v1/5c882330ca525b62e2e8ff4d/1552428185466-S4RUF77FWDJPGMOAW775/IMG_7470.jpg?format=1500w
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Derrick Builders – website concept</title>
+<meta name="description" content="Derrick and Son Limited, Burbage near Marlborough: new builds, extensions, renovations and alterations, listed building work, roofing and kitchen and bathroom installations.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#1E2622;--brand:#1E3A31;--accent:#8A6318;--accent-d:#6E4E12;--glow:#DCB55F;
+ --soft:#F4F0E7;--line:rgba(30,38,34,.14);--muted:#5B6560;--onaccent:#fff;
+ --fh:'Bitter',Georgia,serif;--fb:'Karla',system-ui,-apple-system,sans-serif;--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);font-size:17.5px;line-height:1.62;color:var(--ink);background:#fff;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.14;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(1.85rem,3vw,2.5rem)}
+.eyebrow{font-weight:700;font-size:.76rem;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:86px}
+.brandmark{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brandmark img{height:46px;width:auto}
+.brandmark .sub{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;border-left:1px solid var(--line);padding-left:12px;line-height:1.3;max-width:9em}
+.hnav{display:flex;align-items:center;gap:26px}
+.hnav nav{display:flex;gap:22px;font-weight:700;font-size:.95rem}
+.hnav nav a{text-decoration:none}
+.hnav nav a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 22px;border-radius:2px;font-weight:700;text-decoration:none;font-size:1rem;font-family:var(--fb);border:2px solid transparent;cursor:pointer;transition:background .18s,color .18s}
+.btn-call{background:var(--accent);color:var(--onaccent)}
+.btn-call:hover{background:var(--accent-d)}
+.btn-line{border-color:currentColor;background:transparent;color:inherit}
+.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:19px;height:19px;flex:none}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.02fr 1fr;background:var(--brand);color:#fff}
+.hero-text{padding:76px 52px 76px max(20px,calc((100vw - var(--max))/2 + 20px));display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero .eyebrow{color:var(--glow);margin:0}
+.hero h1{font-size:clamp(2.15rem,3.7vw,3.25rem)}
+.hero p{margin:0;font-size:1.12rem;max-width:33em;color:rgba(255,255,255,.88)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.hero-img{position:relative;overflow:hidden;margin:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;animation:rise 1s ease-out both}
+@keyframes rise{from{opacity:0;transform:scale(1.05)}to{opacity:1;transform:none}}
+
+/* facts */
+.facts{background:var(--soft);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;max-width:var(--max);padding:20px;display:flex;flex-wrap:wrap;gap:8px 0}
+.facts li{font-weight:700;font-size:.97rem;padding:2px 20px;border-left:2px solid var(--accent);line-height:1.35}
+.facts li:first-child{padding-left:0;border-left:0}
+
+section{padding:88px 0}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:52px}
+.lede{margin:16px 0 0;color:var(--muted);max-width:24em}
+
+/* services */
+.svc{display:grid;grid-template-columns:54px 1fr;gap:2px 14px;padding:22px 0;border-top:1px solid var(--line)}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc .n{font-family:var(--fh);font-size:1.05rem;color:var(--accent);padding-top:5px}
+.svc h3{font-size:1.35rem;margin-bottom:5px}
+.svc p{margin:0;color:#434d48;max-width:44em}
+.svcnote{margin:26px 0 0;color:var(--muted);max-width:40em}
+
+/* work */
+.work{background:var(--soft)}
+.work .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.work .head p{margin:0;color:var(--muted);max-width:32em}
+figure.ph{margin:0;position:relative;overflow:hidden;background:#dcd8cf;aspect-ratio:4/3}
+figure.ph img{width:100%;height:100%;object-fit:cover}
+figure.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 11px;color:#fff;font-size:.9rem;line-height:1.35;background:linear-gradient(transparent,rgba(16,26,21,.78))}
+figure.ph.feature{margin-bottom:16px;aspect-ratio:3/2}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery figure.ph{aspect-ratio:4/3}
+.gallery figure.tall{aspect-ratio:3/4;grid-row:span 2}
+
+/* trust */
+.trust{background:#fff;padding:52px 0}
+.trust .inner{display:flex;align-items:center;gap:34px;flex-wrap:wrap;border:1px solid var(--line);padding:26px 28px}
+.trust img.fmb{height:84px;width:56px;object-fit:contain}
+.trust img.tm{height:52px;width:87px;object-fit:contain}
+.trust p{margin:0;max-width:34em;color:#434d48}
+.trust p strong{font-family:var(--fh)}
+
+/* why */
+.checks{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.checks li{position:relative;padding-left:30px;line-height:1.45}
+.checks li::before{content:"";position:absolute;left:0;top:.22em;width:19px;height:19px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+.about p{font-size:1.1rem;margin:0 0 16px;max-width:42em}
+
+/* testimonials */
+.quotes{background:var(--brand);color:#fff}
+.quotes .eyebrow{color:var(--glow)}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px;align-items:start}
+blockquote{margin:0;padding:28px;background:rgba(255,255,255,.055);border-top:3px solid var(--glow)}
+blockquote .proj{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--glow);font-weight:700;margin:0 0 12px}
+blockquote p{margin:0 0 14px;font-size:1.03rem;color:rgba(255,255,255,.93)}
+blockquote p.big{font-family:var(--fh);font-weight:600;font-size:1.14rem;line-height:1.45}
+cite{font-style:normal;font-size:.93rem;color:rgba(255,255,255,.72)}
+
+/* area */
+.area p{font-size:1.06rem;color:#434d48;margin:0 0 14px;max-width:42em}
+.area strong{color:var(--ink)}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .split{align-items:start}
+.contact .eyebrow{color:var(--glow)}
+.contact ul{list-style:none;padding:0;margin:22px 0 14px}
+.contact li{margin:8px 0}
+.contact li a{text-decoration:none;font-family:var(--fh);font-weight:700;font-size:1.55rem}
+.contact li a:hover{color:var(--glow)}
+.contact li .lbl{display:block;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);font-weight:700;margin-bottom:2px}
+.contact .mail a{font-size:1.1rem;word-break:break-word}
+.addr{color:rgba(255,255,255,.75);margin:18px 0 0;line-height:1.55}
+.hours{color:rgba(255,255,255,.75);margin:10px 0 0}
+form{display:grid;gap:14px;background:#fff;color:var(--ink);padding:26px;border-radius:2px}
+form h3{font-size:1.3rem;margin-bottom:2px}
+label{display:grid;gap:6px;font-weight:700;font-size:.93rem}
+input,textarea{font:inherit;padding:12px 13px;border:1.5px solid #c6ccc8;border-radius:2px;width:100%;background:#fff;color:var(--ink)}
+textarea{min-height:118px;resize:vertical}
+.formnote{margin:0;font-size:.87rem;color:var(--muted);line-height:1.5}
+
+footer{background:#fff;color:#4d5651;font-size:.9rem;padding:26px 0 30px;border-top:1px solid var(--line)}
+footer p{margin:0 0 5px}
+footer a{color:var(--accent)}
+
+.dock{display:none}
+@media (max-width:1000px){.hnav nav{display:none}}
+@media (max-width:860px){
+ body{font-size:16.5px}
+ header.top .wrap{min-height:68px}
+ .brandmark img{height:36px}
+ .brandmark .sub{display:none}
+ header.top .btn-call span{display:none}
+ header.top .btn-call{padding:0 16px;min-height:46px}
+ .hero{grid-template-columns:1fr}
+ .hero-img{order:-1;aspect-ratio:4/3}
+ .hero-text{padding:34px 20px 42px}
+ .hero h1{font-size:1.95rem}
+ .hero p{font-size:1.04rem}
+ section{padding:56px 0}
+ .split{grid-template-columns:1fr;gap:26px}
+ .facts li{flex:1 1 50%;border-left:0;border-top:2px solid var(--accent);padding:6px 14px 6px 0}
+ .facts li:first-child{padding-left:0}
+ figure.ph.feature{aspect-ratio:4/3;margin-bottom:12px}
+ .gallery{grid-template-columns:1fr 1fr;gap:12px}
+ .gallery figure.tall{aspect-ratio:3/4;grid-row:span 1}
+ figure.ph figcaption{font-size:.79rem;padding:26px 10px 9px}
+ .checks{grid-template-columns:1fr}
+ .qgrid{grid-template-columns:1fr;gap:16px}
+ .svc{grid-template-columns:38px 1fr}
+ .trust .inner{gap:18px 24px;padding:20px}
+ .contact li a{font-size:1.4rem}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 14px rgba(0,0,0,.14)}
+ .dock .btn{min-height:50px;padding:0 10px;font-size:.97rem}
+ .dock .btn-line{color:var(--ink)}
+ footer{padding-bottom:104px}
+}
+@media (prefers-reduced-motion:reduce){.hero-img img{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+ <a class="brandmark" href="#top" aria-label="Derrick Builders home">
+  <img src="img/logo.png" alt="Derrick Builders" width="600" height="170">
+  <span class="sub">Derrick and Son Ltd</span>
+ </a>
+ <div class="hnav">
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="#testimonials">Testimonials</a><a href="#quote">Contact</a></nav>
+  <a class="btn btn-call" href="tel:+447854667154"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>07854 667154</span></a>
+ </div>
+</div></header>
+
+<main id="top">
+
+<div class="hero">
+ <div class="hero-text">
+  <p class="eyebrow">Builders · Burbage, near Marlborough</p>
+  <h1>New builds, extensions and renovations across Wiltshire and Oxfordshire</h1>
+  <p>As a highly experienced team we can take on virtually any building challenge, from new builds to renovations of your existing home. We are here to help you maximise your home and enjoy the time you spend in it.</p>
+  <div class="ctas">
+   <a class="btn btn-call" href="tel:+447854667154">Call 07854 667154</a>
+   <a class="btn btn-line" href="#quote">Ask for a quote</a>
+  </div>
+ </div>
+ <figure class="hero-img"><img src="img/hero.jpg" alt="Stone house with a wide glazed single-storey extension looking onto a lawn, built by Derrick and Son" width="1500" height="1125" fetchpriority="high"></figure>
+</div>
+
+<div class="facts"><ul>
+ <li>Realistic timescales</li>
+ <li>Quotes that spell out every aspect of the work</li>
+ <li>Federation of Master Builders member</li>
+ <li>Mon–Fri, 8am–5pm</li>
+</ul></div>
+
+<section id="services"><div class="wrap split">
+ <div>
+  <p class="eyebrow">What we do</p>
+  <h2>Our services include, but are not limited to</h2>
+  <p class="lede">From a single room to a whole house, we manage the work and the trades so you only deal with us.</p>
+ </div>
+ <div>
+  <div class="svc"><span class="n">01</span><div><h3>New builds</h3><p>Complete new homes, taken on from groundworks through to the finished building.</p></div></div>
+  <div class="svc"><span class="n">02</span><div><h3>Extensions</h3><p>Single and two-storey extensions, garden rooms and open-plan kitchen and living spaces, with glazed gables, roof lanterns and sliding doors where you want the light.</p></div></div>
+  <div class="svc"><span class="n">03</span><div><h3>All types of renovations and alterations</h3><p>Reworking the house you already have: knocking through, re-planning rooms, new floors, stairs, bathrooms and finishes.</p></div></div>
+  <div class="svc"><span class="n">04</span><div><h3>Listed building work</h3><p>Sympathetic work to listed and period properties, in stone, brick, flint and oak.</p></div></div>
+  <div class="svc"><span class="n">05</span><div><h3>Roofing, including single ply systems</h3><p>Pitched and flat roofs, including single ply membrane systems for flat and low-pitch roofs.</p></div></div>
+  <div class="svc"><span class="n">06</span><div><h3>Kitchen and bathroom installations</h3><p>Fitting kitchens and bathrooms, with the plumbing, electrics and plastering handled as part of the job.</p></div></div>
+  <p class="svcnote">For more information on any of our services, and whether or not your requirements are something we can help with, please get in touch.</p>
+ </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <div class="head">
+  <div><p class="eyebrow">Recent work</p><h2>A look at what we build</h2></div>
+  <p>Photographs from Derrick and Son projects: extensions, new builds, renovations and the finished rooms inside them.</p>
+ </div>
+
+ <figure class="ph feature">
+  <img src="img/atrium-porch.jpg" alt="Stone house with a two-storey extension to the left, a central glass atrium and a bespoke oak framed porch" width="1050" height="1050" loading="lazy">
+  <figcaption>Two storey extension on the left with a new glass atrium installed centrally. A bespoke oak framed porch also built for this customer.</figcaption>
+ </figure>
+
+ <div class="gallery">
+  <figure class="ph"><img src="img/cottage-extension.jpg" alt="Glazed single-storey extension added to the rear of a stone cottage" width="1500" height="1125" loading="lazy"><figcaption>Glazed extension to a stone cottage</figcaption></figure>
+  <figure class="ph tall"><img src="img/garden-extension-terrace.jpg" alt="Brick house with a dark-framed glazed extension and a sleeper-edged terrace and steps" width="1050" height="1400" loading="lazy"><figcaption>Glazed extension with a new terrace and steps</figcaption></figure>
+  <figure class="ph"><img src="img/new-build-house.jpg" alt="Newly built detached house in brick with gabled dormers" width="1500" height="1125" loading="lazy"><figcaption>New build house</figcaption></figure>
+  <figure class="ph"><img src="img/lantern-interior.jpg" alt="Open-plan room with a large glass roof lantern above and full-height glazing to the garden" width="1200" height="1600" loading="lazy"><figcaption>Roof lantern over an open-plan room</figcaption></figure>
+  <figure class="ph"><img src="img/oak-gable-extension.jpg" alt="Rear extension with a full-height oak-framed glazed gable" width="1500" height="1125" loading="lazy"><figcaption>Oak-framed glazed gable</figcaption></figure>
+  <figure class="ph tall"><img src="img/oak-brick-extension.jpg" alt="Two-storey rear extension in brick with timber cladding and a roof window" width="1200" height="1600" loading="lazy"><figcaption>Two-storey rear extension, brick and timber cladding</figcaption></figure>
+  <figure class="ph"><img src="img/living-room-finished.jpg" alt="Finished living room with a roof lantern, wood floor and doors opening to the garden" width="1024" height="682" loading="lazy"><figcaption>The same kind of space, finished and in use</figcaption></figure>
+  <figure class="ph"><img src="img/oak-porch-annexe.jpg" alt="Single-storey brick annexe with roof windows and a bespoke oak-framed porch" width="1200" height="900" loading="lazy"><figcaption>Brick annexe with an oak-framed porch</figcaption></figure>
+  <figure class="ph"><img src="img/stone-extension-doors.jpg" alt="Stone-faced extension with large sliding doors and steps down to the garden" width="900" height="1200" loading="lazy"><figcaption>Stone-faced extension with sliding doors</figcaption></figure>
+  <figure class="ph"><img src="img/living-glazing.jpg" alt="New living room with steel-look glazing to the garden and a glass lantern above" width="1200" height="1600" loading="lazy"><figcaption>Steel-look glazing and a glass lantern</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="trust"><div class="wrap">
+ <div class="inner">
+  <img class="fmb" src="img/fmb-badge.png" alt="Federation of Master Builders, established 1941" width="200" height="300">
+  <img class="tm" src="img/trustmark-badge.png" alt="TrustMark – Government Endorsed Quality" width="400" height="240">
+  <p><strong>Federation of Master Builders member.</strong> These are the accreditation marks Derrick and Son display on their own website.</p>
+ </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap split">
+ <div><p class="eyebrow">About Derrick Builders</p><h2>One team, from the first quote to the last coat</h2></div>
+ <div>
+  <p>We provide realistic timescales and quotes which make sure you are clear about all aspects of the work. We pride ourselves on any work we complete, ensuring it is done to the highest standard and to your complete satisfaction.</p>
+  <ul class="checks">
+   <li>Realistic timescales, agreed before we start</li>
+   <li>Quotes that set out every aspect of the work</li>
+   <li>New builds through to listed building work</li>
+   <li>Our own network of electricians, plumbers and plasterers</li>
+   <li>Member of the Federation of Master Builders</li>
+   <li>Working hours Monday to Friday, 8am to 5pm</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="quotes" id="testimonials"><div class="wrap">
+ <p class="eyebrow">Testimonials</p>
+ <h2>What customers have said</h2>
+ <div class="qgrid">
+  <blockquote>
+   <p class="proj">Kitchen extension · Yatton Keynell, near Chippenham · October 2018</p>
+   <p class="big">“I am really pleased with Max and his team who completed the building work associated with our fabulous apropos extension. Max’s approach to the work made it a pleasure to have him and his team working in our home, they all have a real ‘get on with it attitude’ and were entirely helpful at each stage of the project.”</p>
+   <p>“Max kept to dates that we had discussed and the inevitable disruption was kept to a minimum throughout the entire project. Building materials were stored tidily and, (most importantly) my plants in the garden were not damaged! … I would have no hesitation in recommending Derrick &amp; Son Ltd.”</p>
+   <cite>Ruth Paton, 29th November 2018</cite>
+  </blockquote>
+  <blockquote>
+   <p class="proj">Kitchen extension, annex, workshop and office · Sutton Courtenay, South Oxfordshire · July 2018 – February 2019</p>
+   <p class="big">“Competent and professional, Max and Phil were a pleasure to work with. Easy to liaise with, they delivered a generally high standard of work, and were supported by a network of quality subcontractors.”</p>
+   <p>“Should we have another project to do we wouldn’t hesitate in giving Max a call.”</p>
+   <cite>Andrew King, 15th April 2019</cite>
+  </blockquote>
+ </div>
+</div></section>
+
+<section class="area"><div class="wrap split">
+ <div><p class="eyebrow">Where we work</p><h2>Marlborough, Wiltshire and the surrounding counties</h2></div>
+ <div>
+  <p>We are based at <strong>20 Bourne Way, Burbage, Marlborough SN8 3FS</strong>, and work on homes across Wiltshire and into neighbouring counties.</p>
+  <p>Recent projects on this page include a kitchen extension at <strong>Yatton Keynell near Chippenham</strong> and an extension, annex, workshop and office space at <strong>Sutton Courtenay in South Oxfordshire</strong>. If you are somewhere in between, call and ask.</p>
+ </div>
+</div></section>
+
+<section class="contact" id="quote"><div class="wrap split">
+ <div>
+  <p class="eyebrow">Get in touch</p>
+  <h2>Tell us what you would like to build</h2>
+  <ul>
+   <li><span class="lbl">Max Derrick</span><a href="tel:+447854667154">07854 667154</a></li>
+   <li class="mail"><span class="lbl">Email</span><a href="mailto:max@derrickandsonltd.co.uk">max@derrickandsonltd.co.uk</a></li>
+  </ul>
+  <p class="addr">Derrick and Son Limited<br>20 Bourne Way, Burbage<br>Marlborough, SN8 3FS<br>United Kingdom</p>
+  <p class="hours">Monday to Friday, 8am — 5pm</p>
+ </div>
+ <form id="qf" novalidate>
+  <h3>Ask for a quote</h3>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>Where is the property?<input name="place" autocomplete="address-level2" placeholder="e.g. Pewsey, Wiltshire"></label>
+  <label>What would you like done?<textarea name="msg" required placeholder="e.g. single-storey kitchen extension with a roof lantern"></textarea></label>
+  <button class="btn btn-call" type="submit">Email my enquiry</button>
+  <p class="formnote">This opens your email app with the enquiry addressed to max@derrickandsonltd.co.uk, ready for you to send. Or call 07854 667154.</p>
+ </form>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+ <p>© 2026 Derrick and Son Limited · UK registered company no. 09349629 · 20 Bourne Way, Burbage, Marlborough SN8 3FS</p>
+ <p>Concept preview prepared for Derrick and Son by <a href="https://trevelyn.co.uk">Trevelyn</a>. Not the official website.</p>
+</div></footer>
+
+<nav class="dock" aria-label="Quick contact">
+ <a class="btn btn-call" href="tel:+447854667154">Call now</a>
+ <a class="btn btn-line" href="#quote">Ask for a quote</a>
+</nav>
+
+<script>
+document.getElementById('qf').addEventListener('submit',function(ev){
+ ev.preventDefault();
+ var f=ev.target;
+ var body='Name: '+f.elements['name'].value+'\nPhone: '+f.elements['phone'].value+'\nLocation: '+f.elements['place'].value+'\n\n'+f.elements['msg'].value;
+ location.href='mailto:max@derrickandsonltd.co.uk?subject='+encodeURIComponent('Building enquiry from '+(f.elements['name'].value||'the website'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
